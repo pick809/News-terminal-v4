@@ -1,7 +1,707 @@
 {
- "updated_at": "2026-11-30T15:31:52.141565+00:00",
+ "updated_at": "2026-12-01T06:02:17.505924+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9873973",
+   "title": "Netherlands S&P Global November manufacturing PMI at 56.0, up from 55.0 in October",
+   "link": "https://www.financialjuice.com/News/9873973/Netherlands-SP-Global-November-manufacturing-PMI-at-560-up-from-550-in-October.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 06:00:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873972",
+   "title": "Russia S&P Global November manufacturing PMI at 48.9 vs 49.9 in October",
+   "link": "https://www.financialjuice.com/News/9873972/Russia-SP-Global-November-manufacturing-PMI-at-489-vs-499-in-October.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 06:00:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873971",
+   "title": "Eisenkot, Trump discussed Iran, disarming Hamas, and other matters: Eisenkot's office",
+   "link": "https://www.financialjuice.com/News/9873971/Eisenkot-Trump-discussed-Iran-disarming-Hamas-and-other-matters-Eisenkots-office.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 05:59:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873970",
+   "title": "Israel's Eisenkot spoke by phone with Trump: Eisenkot's office",
+   "link": "https://www.financialjuice.com/News/9873970/Israels-Eisenkot-spoke-by-phone-with-Trump-Eisenkots-office.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 05:58:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873951",
+   "title": "Russian defence ministry: Russian forces strike cargo ship in Black Sea",
+   "link": "https://www.financialjuice.com/News/9873951/Russian-defence-ministry-Russian-forces-strike-cargo-ship-in-Black-Sea.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 05:23:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873916",
+   "title": "Nscale’s China AI deals under scrutiny amid new US chip regulations: FT",
+   "link": "https://www.financialjuice.com/News/9873916/Nscales-China-AI-deals-under-scrutiny-amid-new-US-chip-regulations-FT.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 05:02:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873913",
+   "title": "South Korea, Japan renew $10 billion currency swap agreement for three years: South Korea's finance ministry",
+   "link": "https://www.financialjuice.com/News/9873913/South-Korea-Japan-renew-10-billion-currency-swap-agreement-for-three-years-South-Koreas-finance-ministry.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 05:00:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873912",
+   "title": "India HSBC and S&P Global November final manufacturing PMI at 55.7, above forecast 55.3",
+   "link": "https://www.financialjuice.com/News/9873912/India-HSBC-and-SP-Global-November-final-manufacturing-PMI-at-557-above-forecast-553.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 05:00:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873825",
+   "title": "South Korea unification ministry official: North Korea leader Kim expected to reach Beijing around 3 pm",
+   "link": "https://www.financialjuice.com/News/9873825/South-Korea-unification-ministry-official-North-Korea-leader-Kim-expected-to-reach-Beijing-around-3-pm.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 02:57:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873824",
+   "title": "Saudi-led coalition: efforts to target civilians will be met firmly",
+   "link": "https://www.financialjuice.com/News/9873824/Saudi-led-coalition-efforts-to-target-civilians-will-be-met-firmly.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 02:52:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873823",
+   "title": "Saudi-led coalition: intercepts and destroys six drones targeting eastern region",
+   "link": "https://www.financialjuice.com/News/9873823/Saudi-led-coalition-intercepts-and-destroys-six-drones-targeting-eastern-region.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 02:50:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873822",
+   "title": "Saudi-led coalition: two missiles fired by Yemen's Houthis towards Riyadh region intercepted and destroyed",
+   "link": "https://www.financialjuice.com/News/9873822/Saudi-led-coalition-two-missiles-fired-by-Yemens-Houthis-towards-Riyadh-region-intercepted-and-destroyed.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 02:49:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873785",
+   "title": "Microsoft on Outlook issue in US: service restored to healthy state and problem resolved",
+   "link": "https://www.financialjuice.com/News/9873785/Microsoft-on-Outlook-issue-in-US-service-restored-to-healthy-state-and-problem-resolved.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 02:17:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873687",
+   "title": "Ratingdog China general manufacturing PMI at 51.6 in November, forecast 51.5",
+   "link": "https://www.financialjuice.com/News/9873687/Ratingdog-China-general-manufacturing-PMI-at-516-in-November-forecast-515.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:45:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873686",
+   "title": "Chinese Manufacturing  PMI Actual 51.6 (Forecast 51.4, Previous 52.0)",
+   "link": "https://www.financialjuice.com/News/9873686/Chinese-Manufacturing--PMI-Actual-516-Forecast-514-Previous-520.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:45:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873685",
+   "title": "China finance ministry auctions 2-month deposits at 1.35% yield: statement",
+   "link": "https://www.financialjuice.com/News/9873685/China-finance-ministry-auctions-2-month-deposits-at-135-yield-statement.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:40:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873684",
+   "title": "Microsoft: some users in the US might experience mail flow delays in Outlook",
+   "link": "https://www.financialjuice.com/News/9873684/Microsoft-some-users-in-the-US-might-experience-mail-flow-delays-in-Outlook.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:39:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873672",
+   "title": "Canadian government: unauthorized activity detected in networks over past several weeks appears linked to cyber threat",
+   "link": "https://www.financialjuice.com/News/9873672/Canadian-government-unauthorized-activity-detected-in-networks-over-past-several-weeks-appears-linked-to-cyber-threat.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:26:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873671",
+   "title": "China central bank injects record amount through daily overnight reverse repos - source calculation",
+   "link": "https://www.financialjuice.com/News/9873671/China-central-bank-injects-record-amount-through-daily-overnight-reverse-repos---source-calculation.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:24:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873670",
+   "title": "China central bank pumps 1.397 trillion yuan via overnight reverse repos at 1.25%: statement",
+   "link": "https://www.financialjuice.com/News/9873670/China-central-bank-pumps-1397-trillion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:21:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873669",
+   "title": "South Korea president Lee: interest rate change unavoidable to stabilize prices",
+   "link": "https://www.financialjuice.com/News/9873669/South-Korea-president-Lee-interest-rate-change-unavoidable-to-stabilize-prices.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:19:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873665",
+   "title": "China sets yuan mid-point at strongest level since July 11, 2022",
+   "link": "https://www.financialjuice.com/News/9873665/China-sets-yuan-mid-point-at-strongest-level-since-July-11-2022.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 01:16:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873627",
+   "title": "Australian Private House Approvals Actual -2.5% (Forecast -, Previous -5.3%)",
+   "link": "https://www.financialjuice.com/News/9873627/Australian-Private-House-Approvals-Actual--25-Forecast---Previous--53.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873626",
+   "title": "Australian Current Account Balance Actual -37.7B (Forecast -, Previous -27.2B)",
+   "link": "https://www.financialjuice.com/News/9873626/Australian-Current-Account-Balance-Actual--377B-Forecast---Previous--272B.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873634",
+   "title": "Australia private sector house approvals drop 2.5% m/m in October, seasonally adjusted",
+   "link": "https://www.financialjuice.com/News/9873634/Australia-private-sector-house-approvals-drop-25-mm-in-October-seasonally-adjusted.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873633",
+   "title": "Australia Oct building approvals fall 1.1% m/m, seasonally adjusted",
+   "link": "https://www.financialjuice.com/News/9873633/Australia-Oct-building-approvals-fall-11-mm-seasonally-adjusted.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873632",
+   "title": "Australia Q3 current account deficit A$37.7 billion, seasonally adjusted (Poll: deficit A$24.9 billion)",
+   "link": "https://www.financialjuice.com/News/9873632/Australia-Q3-current-account-deficit-A377-billion-seasonally-adjusted-Poll-deficit-A249-billion.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873631",
+   "title": "Australia net exports drag on Q3 GDP by 0.9 percentage points: poll was -0.2 percentage points",
+   "link": "https://www.financialjuice.com/News/9873631/Australia-net-exports-drag-on-Q3-GDP-by-09-percentage-points-poll-was--02-percentage-points.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873630",
+   "title": "South Korea S&P Global November manufacturing PMI at 52.4 vs 51.3 in October",
+   "link": "https://www.financialjuice.com/News/9873630/South-Korea-SP-Global-November-manufacturing-PMI-at-524-vs-513-in-October.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873629",
+   "title": "Taiwan S&P Global November manufacturing PMI at 55.7 versus 54.9 in October",
+   "link": "https://www.financialjuice.com/News/9873629/Taiwan-SP-Global-November-manufacturing-PMI-at-557-versus-549-in-October.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873628",
+   "title": "Japan s&p global november final manufacturing PMI at 53.6 vs flash 53.7",
+   "link": "https://www.financialjuice.com/News/9873628/Japan-sp-global-november-final-manufacturing-PMI-at-536-vs-flash-537.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873625",
+   "title": "Australian Building Approvals Actual -1.1% (Forecast -3.6%, Previous 5.1%)",
+   "link": "https://www.financialjuice.com/News/9873625/Australian-Building-Approvals-Actual--11-Forecast--36-Previous-51.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873624",
+   "title": "S. Korean Manufacturing PMI Actual 52.4 (Forecast -, Previous 51.3)",
+   "link": "https://www.financialjuice.com/News/9873624/S-Korean-Manufacturing-PMI-Actual-524-Forecast---Previous-513.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873623",
+   "title": "Japanese Mfg PMI Actual 53.6 (Forecast -, Previous 53.7)",
+   "link": "https://www.financialjuice.com/News/9873623/Japanese-Mfg-PMI-Actual-536-Forecast---Previous-537.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:30:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873622",
+   "title": "US Southern Command: strike on vessel in Caribbean kills six people",
+   "link": "https://www.financialjuice.com/News/9873622/US-Southern-Command-strike-on-vessel-in-Caribbean-kills-six-people.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:25:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873621",
+   "title": "China PBOC likely to set yuan midpoint at 6.6574 per dollar: estimate",
+   "link": "https://www.financialjuice.com/News/9873621/China-PBOC-likely-to-set-yuan-midpoint-at-66574-per-dollar-estimate.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:23:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873592",
+   "title": "S. Korea November imports surge 42.4% y/y, beating poll of 38.9%",
+   "link": "https://www.financialjuice.com/News/9873592/S-Korea-November-imports-surge-424-yy-beating-poll-of-389.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:00:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873591",
+   "title": "S.Korea Nov exports rise 100.2% y/y, poll forecast 96.8%",
+   "link": "https://www.financialjuice.com/News/9873591/SKorea-Nov-exports-rise-1002-yy-poll-forecast-968.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:00:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873590",
+   "title": "S. Korea Nov Trade Surplus at provisional $48.61 billion vs $42.65 billion in Oct",
+   "link": "https://www.financialjuice.com/News/9873590/S-Korea-Nov-Trade-Surplus-at-provisional-4861-billion-vs-4265-billion-in-Oct.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:00:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873589",
+   "title": "S. Korean Exports Prelim Actual 100.2% (Forecast 99.4%, Previous 93.9%)",
+   "link": "https://www.financialjuice.com/News/9873589/S-Korean-Exports-Prelim-Actual-1002-Forecast-994-Previous-939.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:00:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873588",
+   "title": "S. Korean Imports Prelim Actual 42.4% (Forecast 39.5%, Previous 36.0%)",
+   "link": "https://www.financialjuice.com/News/9873588/S-Korean-Imports-Prelim-Actual-424-Forecast-395-Previous-360.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:00:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873587",
+   "title": "S. Korean Trade Balance Prelim Actual 48.609B (Forecast 48.366B, Previous 42.65B)",
+   "link": "https://www.financialjuice.com/News/9873587/S-Korean-Trade-Balance-Prelim-Actual-48609B-Forecast-48366B-Previous-4265B.aspx?xy=rss",
+   "pubDate": "Tue, 01 Dec 2026 00:00:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873586",
+   "title": "Apple identifies at least 481 trade secrets allegedly stolen in OpenAI talent raid",
+   "link": "https://www.financialjuice.com/News/9873586/Apple-identifies-at-least-481-trade-secrets-allegedly-stolen-in-OpenAI-talent-raid.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:55:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873585",
+   "title": "US health secretary: i'm pleased to announce dr. Sara Brenner will soon become acting FDA commissioner",
+   "link": "https://www.financialjuice.com/News/9873585/US-health-secretary-im-pleased-to-announce-dr-Sara-Brenner-will-soon-become-acting-FDA-commissioner.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:55:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873584",
+   "title": "Japan firms’ Jul-Sep sales rise 5.9% year/year: MOF",
+   "link": "https://www.financialjuice.com/News/9873584/Japan-firms-Jul-Sep-sales-rise-59-yearyear-MOF.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:50:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873583",
+   "title": "Japan's corporate capital expenditure rises 2.2% quarter on quarter in July-September: MOF",
+   "link": "https://www.financialjuice.com/News/9873583/Japans-corporate-capital-expenditure-rises-22-quarter-on-quarter-in-July-September-MOF.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:50:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873582",
+   "title": "Japan firms' recurring profits rise 12% in July-September year/year: MOF",
+   "link": "https://www.financialjuice.com/News/9873582/Japan-firms-recurring-profits-rise-12-in-July-September-yearyear-MOF.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:50:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873581",
+   "title": "Japan July-September corporate capital spending rises 5.4% year/year: MOF",
+   "link": "https://www.financialjuice.com/News/9873581/Japan-July-September-corporate-capital-spending-rises-54-yearyear-MOF.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:50:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873555",
+   "title": "Japanese Unemployment Rate Actual 2.4% (Forecast 2.4%, Previous 2.4%)",
+   "link": "https://www.financialjuice.com/News/9873555/Japanese-Unemployment-Rate-Actual-24-Forecast-24-Previous-24.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:30:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873557",
+   "title": "Japan October seasonally adjusted jobless rate 2.4%: govt (Poll: 2.4%)",
+   "link": "https://www.financialjuice.com/News/9873557/Japan-October-seasonally-adjusted-jobless-rate-24-govt-Poll-24.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:30:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873556",
+   "title": "Japan Oct jobs-applicants ratio steady at 1.19, unchanged from Sept government data",
+   "link": "https://www.financialjuice.com/News/9873556/Japan-Oct-jobs-applicants-ratio-steady-at-119-unchanged-from-Sept-government-data.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:30:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873554",
+   "title": "Japanese Jobs/Applicants Ratio Actual 1.19 (Forecast 1.19, Previous 1.19)",
+   "link": "https://www.financialjuice.com/News/9873554/Japanese-JobsApplicants-Ratio-Actual-119-Forecast-119-Previous-119.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:30:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873540",
+   "title": "Anthropic: view results as a limited indicator that flaws in structured lattices may be discovered in future",
+   "link": "https://www.financialjuice.com/News/9873540/Anthropic-view-results-as-a-limited-indicator-that-flaws-in-structured-lattices-may-be-discovered-in-future.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:07:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873539",
+   "title": "Anthropic: findings based on unreleased Claude models; advises ongoing shift to post-quantum cryptography",
+   "link": "https://www.financialjuice.com/News/9873539/Anthropic-findings-based-on-unreleased-Claude-models-advises-ongoing-shift-to-post-quantum-cryptography.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:06:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873538",
+   "title": "Anthropic: these findings reduce our long-term confidence in structured lattices used by both schemes",
+   "link": "https://www.financialjuice.com/News/9873538/Anthropic-these-findings-reduce-our-long-term-confidence-in-structured-lattices-used-by-both-schemes.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:06:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873537",
+   "title": "Anthropic releases theoretical lattice cryptography papers: results lack practical impact on current security systems",
+   "link": "https://www.financialjuice.com/News/9873537/Anthropic-releases-theoretical-lattice-cryptography-papers-results-lack-practical-impact-on-current-security-systems.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:06:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873527",
+   "title": "Anthropic: publishes theoretical studies on lattice cryptography",
+   "link": "https://www.financialjuice.com/News/9873527/Anthropic-publishes-theoretical-studies-on-lattice-cryptography.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:05:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873526",
+   "title": "Lts lack practical, real-world impact on current security systems",
+   "link": "https://www.financialjuice.com/News/9873526/Lts-lack-practical-real-world-impact-on-current-security-systems.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:05:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873523",
+   "title": "OpenAI tells researchers to avoid cryptography-breaking math - The Information",
+   "link": "https://www.financialjuice.com/News/9873523/OpenAI-tells-researchers-to-avoid-cryptography-breaking-math---The-Information.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 23:04:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873507",
+   "title": "S&P Dow Jones Indices: Crypto-mining firms to shift from application software to internet services and infrastructure",
+   "link": "https://www.financialjuice.com/News/9873507/SP-Dow-Jones-Indices-Crypto-mining-firms-to-shift-from-application-software-to-internet-services-and-infrastructure.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 22:43:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873506",
+   "title": "S&P Dow Jones Indices: new sub-industry to be created for foundation model and platform providers in software industry",
+   "link": "https://www.financialjuice.com/News/9873506/SP-Dow-Jones-Indices-new-sub-industry-to-be-created-for-foundation-model-and-platform-providers-in-software-industry.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 22:42:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873482",
+   "title": "Thames Water creditors increase funding package to over £1bn to tackle past failings: Sky News",
+   "link": "https://www.financialjuice.com/News/9873482/Thames-Water-creditors-increase-funding-package-to-over-1bn-to-tackle-past-failings-Sky-News.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 22:09:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873481",
+   "title": "Nvidia CEO Jensen Huang: Interview with congressional committees Tuesday will be under oath, House Foreign Affairs Committee spokesperson says",
+   "link": "https://www.financialjuice.com/News/9873481/Nvidia-CEO-Jensen-Huang-Interview-with-congressional-committees-Tuesday-will-be-under-oath-House-Foreign-Affairs-Committee-spokesperson-says.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 22:06:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873463",
+   "title": "Australian Manufacturing PMI Final Actual 49.1 (Forecast -, Previous 48.7)",
+   "link": "https://www.financialjuice.com/News/9873463/Australian-Manufacturing-PMI-Final-Actual-491-Forecast---Previous-487.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 22:00:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873420",
+   "title": "North Korean leader Kim Jong Un departed for his visit to China - KCNA",
+   "link": "https://www.financialjuice.com/News/9873420/North-Korean-leader-Kim-Jong-Un-departed-for-his-visit-to-China---KCNA.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 21:12:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873396",
+   "title": "MOC Imbalance",
+   "link": "https://www.financialjuice.com/News/9873396/MOC-Imbalance.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:50:30 GMT",
+   "desc": "S&amp;P 500: +2030 mln Nasdaq 100: +1749 mln Dow 30: +880 mln Mag 7: +1581 mln"
+  },
+  {
+   "id": "9873395",
+   "title": "BofA sees $10-to-$20 oil premium in 2027 as world refills tanks $BAC",
+   "link": "https://www.financialjuice.com/News/9873395/BofA-sees-10-to-20-oil-premium-in-2027-as-world-refills-tanks-BAC.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:49:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873380",
+   "title": "Tuesday FX Options Expiries",
+   "link": "https://www.financialjuice.com/News/9873380/Tuesday-FX-Options-Expiries.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:41:30 GMT",
+   "desc": "EUR/USD: 1.0900 (EU1.84b), 1.1376 (EU1b), 1.1000 (EU1.08b) USD/JPY: 157.00 ($1.43b), 158.75 ($504.3m), 158.00 ($485m) AUD/USD: 0.6860 (AUD650m), 0.7500 (AUD520m), 0.8000 (AUD487.5m) EUR/GBP: 0.8350 (EU999.8m), 0.8625 (EU401.2m), 0.8710 (EU338.7m) USD/CAD: 1.3830 ($1.26b), 1.4300 ($494.4m), 1.4050 ($349.1m) USD/MXN: 18.43 ($506m), 19.00 ($479.6m), 18.83 ($383.7m) USD/BRL: 4.9000 ($540m), 4.8700 ($340m), 5.1000 ($340m)"
+  },
+  {
+   "id": "9873376",
+   "title": "US Treasury Secretary Bessent UK's Chancellor Healey discussed advancing shared economic priorities",
+   "link": "https://www.financialjuice.com/News/9873376/US-Treasury-Secretary-Bessent-UKs-Chancellor-Healey-discussed-advancing-shared-economic-priorities.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:32:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873375",
+   "title": "US Treasury: US Treasury Secretary Bessent and UK's Chancellor Healey discussed opportunities for US farmers and workers.",
+   "link": "https://www.financialjuice.com/News/9873375/US-Treasury-US-Treasury-Secretary-Bessent-and-UKs-Chancellor-Healey-discussed-opportunities-for-US-farmers-and-workers.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:31:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873374",
+   "title": "CFTC Positions in the Week Ended November 24th, 2026",
+   "link": "https://www.financialjuice.com/News/9873374/CFTC-Positions-in-the-Week-Ended-November-24th-2026.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:31:18 GMT",
+   "desc": "Speculators increase CBOT US 5-year Treasury futures net short position by 4,424 contracts to 1,293,474 Speculators increase CBOT US 10-year Treasury futures net short position by 47,683 contracts to 1,096,582 Speculators trim CBOT US 2-year Treasury futures net short position by 35,847 contracts to 947,772 Speculators increase CBOT US UltraBond Treasury futures net short position by 17,113 contracts to 386,756 Speculators switch CBOT US Treasury bonds futures to a net long position of 35,485 contracts (vs. 3,347 net shorts a week ago) Equity fund speculators trim S&amp;P 500 CME net short position by 13,593 contracts to 197,038 Bitcoin net long position is 2,519 contracts Swiss franc posts net short position of -4,035 contracts Equity fund managers raise S&amp;P 500 CME net long position by 16,658 contracts to 908,206 British pound net short position is -36,613 contracts Euro net short position is -122,904 contracts Japanese yen net long position is 139,718 contracts"
+  },
+  {
+   "id": "9873373",
+   "title": "US Treasury Secretary Bessent and UK's Healey met today - Treasury Department",
+   "link": "https://www.financialjuice.com/News/9873373/US-Treasury-Secretary-Bessent-and-UKs-Healey-met-today---Treasury-Department.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:30:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873353",
+   "title": "US Official: Every new Chinese restriction gives us companies another reason to reconsider exposure to China",
+   "link": "https://www.financialjuice.com/News/9873353/US-Official-Every-new-Chinese-restriction-gives-us-companies-another-reason-to-reconsider-exposure-to-China.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:04:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873352",
+   "title": "US Official: US advisory is 'entirely compatible’ with the stable US-China relationship that Trump seeks.",
+   "link": "https://www.financialjuice.com/News/9873352/US-Official-US-advisory-is-entirely-compatible-with-the-stable-US-China-relationship-that-Trump-seeks.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:04:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873351",
+   "title": "US Official: US will share advisory warning of China business risks with other governments",
+   "link": "https://www.financialjuice.com/News/9873351/US-Official-US-will-share-advisory-warning-of-China-business-risks-with-other-governments.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:03:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873350",
+   "title": "Senior US State Department Official: US firms, executives face greater risks from cumulative China decrees, including penalties for complying with US sanctions",
+   "link": "https://www.financialjuice.com/News/9873350/Senior-US-State-Department-Official-US-firms-executives-face-greater-risks-from-cumulative-China-decrees-including-penalties-for-complying-with-US-sanctions.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:03:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873349",
+   "title": "US Advisory: China used rules to block cooperation with the EU probes of NuTech and JD.com.",
+   "link": "https://www.financialjuice.com/News/9873349/US-Advisory-China-used-rules-to-block-cooperation-with-the-EU-probes-of-NuTech-and-JDcom.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:03:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873348",
+   "title": "US Advisory: China measures threaten foreign ownership of physical and intellectual property.",
+   "link": "https://www.financialjuice.com/News/9873348/US-Advisory-China-measures-threaten-foreign-ownership-of-physical-and-intellectual-property.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:03:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873347",
+   "title": "US Advisory: China rules could force firms to choose between complying with Chinese law and US regulations",
+   "link": "https://www.financialjuice.com/News/9873347/US-Advisory-China-rules-could-force-firms-to-choose-between-complying-with-Chinese-law-and-US-regulations.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:03:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873346",
+   "title": "US Advisory: China could impose entry or exit restrictions on some foreign executives and employees.",
+   "link": "https://www.financialjuice.com/News/9873346/US-Advisory-China-could-impose-entry-or-exit-restrictions-on-some-foreign-executives-and-employees.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:03:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873344",
+   "title": "US Advisory: China decrees could subject foreign firms' Chinese assets to seizure or freeze",
+   "link": "https://www.financialjuice.com/News/9873344/US-Advisory-China-decrees-could-subject-foreign-firms-Chinese-assets-to-seizure-or-freeze.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:02:59 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873343",
+   "title": "US Advisory: Compliance with US sanctions and export controls risks penalties in China.",
+   "link": "https://www.financialjuice.com/News/9873343/US-Advisory-Compliance-with-US-sanctions-and-export-controls-risks-penalties-in-China.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:02:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873341",
+   "title": "US Advisory: Chinese decrees could penalize foreign firms for moving supply chains out of China",
+   "link": "https://www.financialjuice.com/News/9873341/US-Advisory-Chinese-decrees-could-penalize-foreign-firms-for-moving-supply-chains-out-of-China.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:02:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873334",
+   "title": "US Advisory: Economic decrees issued by Beijing this year mark a ‘significant deterioration’ in the investment climate.",
+   "link": "https://www.financialjuice.com/News/9873334/US-Advisory-Economic-decrees-issued-by-Beijing-this-year-mark-a-significant-deterioration-in-the-investment-climate.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:02:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873332",
+   "title": "US Government agencies issue joint advisory warning US businesses of risks of operating in China- US State Department",
+   "link": "https://www.financialjuice.com/News/9873332/US-Government-agencies-issue-joint-advisory-warning-US-businesses-of-risks-of-operating-in-China--US-State-Department.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 20:02:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873328",
+   "title": "Brent crude futures settle at $95.66/bbl, up 22 cents, 0.23%",
+   "link": "https://www.financialjuice.com/News/9873328/Brent-crude-futures-settle-at-9566bbl-up-22-cents-023.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:50:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873313",
+   "title": "SpaceX, Booz Allen Hamilton, Firefly Aerospace and other firms cut from Golden Dome space missile defense $SPCX",
+   "link": "https://www.financialjuice.com/News/9873313/SpaceX-Booz-Allen-Hamilton-Firefly-Aerospace-and-other-firms-cut-from-Golden-Dome-space-missile-defense-SPCX.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:43:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873308",
+   "title": "NYMEX Natural Gas January futures settle at $3.3830/MMBTU",
+   "link": "https://www.financialjuice.com/News/9873308/NYMEX-Natural-Gas-January-futures-settle-at-33830MMBTU.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:31:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873307",
+   "title": "NYMEX diesel Dec. futures settle at $3.6458 a gallon",
+   "link": "https://www.financialjuice.com/News/9873307/NYMEX-diesel-Dec-futures-settle-at-36458-a-gallon.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:31:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873306",
+   "title": "NYMEX gasoline Dec. futures settle at $2.4342 a gallon",
+   "link": "https://www.financialjuice.com/News/9873306/NYMEX-gasoline-Dec-futures-settle-at-24342-a-gallon.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:31:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873305",
+   "title": "NYMEX WTI crude Jan. futures settle at $82.40 a barrel, down 68 cents, 0.82%",
+   "link": "https://www.financialjuice.com/News/9873305/NYMEX-WTI-crude-Jan-futures-settle-at-8240-a-barrel-down-68-cents-082.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:30:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873284",
+   "title": "Russian cargo ship Baltic Leader last tracked about 180 km off Egyptian coast on November 11th, European security source - two maritime sources",
+   "link": "https://www.financialjuice.com/News/9873284/Russian-cargo-ship-Baltic-Leader-last-tracked-about-180-km-off-Egyptian-coast-on-November-11th-European-security-source---two-maritime-sources.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:15:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873279",
+   "title": "Russian cargo ship Baltic Leader, likely struck by small attack craft and drones of unknown origin, likely sank - Three Sources",
+   "link": "https://www.financialjuice.com/News/9873279/Russian-cargo-ship-Baltic-Leader-likely-struck-by-small-attack-craft-and-drones-of-unknown-origin-likely-sank---Three-Sources.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 19:15:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873264",
+   "title": "OpenAI: Propose that progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place",
+   "link": "https://www.financialjuice.com/News/9873264/OpenAI-Propose-that-progress-beyond-successive-capability-thresholds-should-require-demonstrating-that-sufficient-safeguards-are-in-place.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 18:51:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873263",
+   "title": "OpenAI: We would rather never build superintelligence than build it in a way that surrenders humanity’s control over its own future",
+   "link": "https://www.financialjuice.com/News/9873263/OpenAI-We-would-rather-never-build-superintelligence-than-build-it-in-a-way-that-surrenders-humanitys-control-over-its-own-future.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 18:51:30 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873262",
+   "title": "OpenAI proposes principles, including evolving limits on how smart superintelligence becomes relative to people",
+   "link": "https://www.financialjuice.com/News/9873262/OpenAI-proposes-principles-including-evolving-limits-on-how-smart-superintelligence-becomes-relative-to-people.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 18:51:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873249",
+   "title": "Anthropic to announce it has cracked encryption designed to protect against quantum computers - The Guardian $ANT",
+   "link": "https://www.financialjuice.com/News/9873249/Anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers---The-Guardian-ANT.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 18:39:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873224",
+   "title": "Nvidia board not planning sweeping changes at this time - Person familiar with board's thinking $NVDA",
+   "link": "https://www.financialjuice.com/News/9873224/Nvidia-board-not-planning-sweeping-changes-at-this-time---Person-familiar-with-boards-thinking-NVDA.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 18:03:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873189",
+   "title": "Nvidia's CEO Huang to still testify to the leaders of the House Committees - Politico. $NVDA",
+   "link": "https://www.financialjuice.com/News/9873189/Nvidias-CEO-Huang-to-still-testify-to-the-leaders-of-the-House-Committees---Politico-NVDA.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 17:24:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9873188",
+   "title": "The US House Intel Committee has been dropped from the Jensen Huang hearing - Politico. $NVDA",
+   "link": "https://www.financialjuice.com/News/9873188/The-US-House-Intel-Committee-has-been-dropped-from-the-Jensen-Huang-hearing---Politico-NVDA.aspx?xy=rss",
+   "pubDate": "Mon, 30 Nov 2026 17:21:20 GMT",
+   "desc": ""
+  },
   {
    "id": "9873029",
    "title": "Broadcom named Top Pick by Morgan Stanley. $AVGO",
@@ -139300,706 +140000,6 @@
    "title": "Trump suggests 22 ships passed through Hormuz last night",
    "link": "https://www.financialjuice.com/News/9737128/Trump-suggests-22-ships-passed-through-Hormuz-last-night.aspx?xy=rss",
    "pubDate": "Wed, 26 Aug 2026 13:15:38 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737119",
-   "title": "Trump reiterates: The US blockade in Hormuz is working.",
-   "link": "https://www.financialjuice.com/News/9737119/Trump-reiterates-The-US-blockade-in-Hormuz-is-working.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 13:14:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737118",
-   "title": "Trump on Iran's Ayatollah: I don't think he's dead.",
-   "link": "https://www.financialjuice.com/News/9737118/Trump-on-Irans-Ayatollah-I-dont-think-hes-dead.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 13:13:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737117",
-   "title": "Trump: Something may come out of the CIA director's visit to Russia - Glenn Beck program.",
-   "link": "https://www.financialjuice.com/News/9737117/Trump-Something-may-come-out-of-the-CIA-directors-visit-to-Russia---Glenn-Beck-program.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 13:12:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737116",
-   "title": "$Meta agrees to pay $2.20 billion to California as part of deaL - Court filing",
-   "link": "https://www.financialjuice.com/News/9737116/Meta-agrees-to-pay-220-billion-to-California-as-part-of-deaL---Court-filing.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 13:11:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737113",
-   "title": "Meta agree to settle claims that platforms harmed children - Court Filing.",
-   "link": "https://www.financialjuice.com/News/9737113/Meta-agree-to-settle-claims-that-platforms-harmed-children---Court-Filing.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 13:02:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737084",
-   "title": "US Sentiment: AUD Rises with RBA Rate Hike Odds, NVDA Earnings - FJElite",
-   "link": "https://www.financialjuice.com/News/9737084/US-Sentiment-AUD-Rises-with-RBA-Rate-Hike-Odds-NVDA-Earnings---FJElite.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 13:00:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737082",
-   "title": "Effective Fed Funds Rate 3.63% August 25 vs 3.63% August 24.",
-   "link": "https://www.financialjuice.com/News/9737082/Effective-Fed-Funds-Rate-363-August-25-vs-363-August-24.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:59:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737081",
-   "title": "Iran and Oman are still working on the details of an agreement over the Strait of Hormuz - Senior Iranian Source.",
-   "link": "https://www.financialjuice.com/News/9737081/Iran-and-Oman-are-still-working-on-the-details-of-an-agreement-over-the-Strait-of-Hormuz---Senior-Iranian-Source.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:56:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737080",
-   "title": "Senior Iranian Source: An agreement with Oman over the Strait of Hormuz has not yet been finalised.",
-   "link": "https://www.financialjuice.com/News/9737080/Senior-Iranian-Source-An-agreement-with-Oman-over-the-Strait-of-Hormuz-has-not-yet-been-finalised.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:54:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737060",
-   "title": "Ukraine’s President Zelenskiy: Ukraine is now in contacts with the US, discussing ways to achieve peace",
-   "link": "https://www.financialjuice.com/News/9737060/Ukraines-President-Zelenskiy-Ukraine-is-now-in-contacts-with-the-US-discussing-ways-to-achieve-peace.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:36:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737059",
-   "title": "Alibaba releases a smaller, cost-effective Qwen AI model $BABA",
-   "link": "https://www.financialjuice.com/News/9737059/Alibaba-releases-a-smaller-cost-effective-Qwen-AI-model-BABA.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:35:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737058",
-   "title": "US short-term interest-rate futures slightly trim earlier gains after economic data",
-   "link": "https://www.financialjuice.com/News/9737058/US-short-term-interest-rate-futures-slightly-trim-earlier-gains-after-economic-data.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:34:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737057",
-   "title": "Credit Agricole Indicators - FJElite",
-   "link": "https://www.financialjuice.com/News/9737057/Credit-Agricole-Indicators---FJElite.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:33:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737024",
-   "title": "US PCE Prices Prelim Actual 5.3% (Forecast -, Previous 5.1%)",
-   "link": "https://www.financialjuice.com/News/9737024/US-PCE-Prices-Prelim-Actual-53-Forecast---Previous-51.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:31:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737023",
-   "title": "US GDP Deflator SA Prelim Actual 6.4% (Forecast -, Previous 6.3%)",
-   "link": "https://www.financialjuice.com/News/9737023/US-GDP-Deflator-SA-Prelim-Actual-64-Forecast---Previous-63.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:31:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737022",
-   "title": "US GDP Price Index Actual 6.4% (Forecast 6.2%, Previous 6.2%)",
-   "link": "https://www.financialjuice.com/News/9737022/US-GDP-Price-Index-Actual-64-Forecast-62-Previous-62.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737021",
-   "title": "US Real Personal Consumption MoM Actual 0% (Forecast 0%, Previous 0.4%)",
-   "link": "https://www.financialjuice.com/News/9737021/US-Real-Personal-Consumption-MoM-Actual-0-Forecast-0-Previous-04.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737020",
-   "title": "US GDP QoQ 2nd Estimate Actual 1.5% (Forecast 1.5%, Previous 1.5%)",
-   "link": "https://www.financialjuice.com/News/9737020/US-GDP-QoQ-2nd-Estimate-Actual-15-Forecast-15-Previous-15.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737019",
-   "title": "US Core PCE Prices Prelim Actual 3.6% (Forecast 3.4%, Previous 3.4%)",
-   "link": "https://www.financialjuice.com/News/9737019/US-Core-PCE-Prices-Prelim-Actual-36-Forecast-34-Previous-34.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737018",
-   "title": "US Core PCE Price Index YoY Actual 3.3% (Forecast 3.3%, Previous 3.3%)",
-   "link": "https://www.financialjuice.com/News/9737018/US-Core-PCE-Price-Index-YoY-Actual-33-Forecast-33-Previous-33.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737017",
-   "title": "US Personal Income MoM Actual 0.4% (Forecast 0.2%, Previous 0.2%)",
-   "link": "https://www.financialjuice.com/News/9737017/US-Personal-Income-MoM-Actual-04-Forecast-02-Previous-02.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737016",
-   "title": "US Consumer Spending MoM Actual 0.2% (Forecast 0.1%, Previous 0.3%)",
-   "link": "https://www.financialjuice.com/News/9737016/US-Consumer-Spending-MoM-Actual-02-Forecast-01-Previous-03.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737015",
-   "title": "US Core PCE Price Index MoM Actual 0.2% (Forecast 0.2%, Previous 0.1%)",
-   "link": "https://www.financialjuice.com/News/9737015/US-Core-PCE-Price-Index-MoM-Actual-02-Forecast-02-Previous-01.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737014",
-   "title": "US PCE Price Index YoY Actual 3.7% (Forecast 3.6%, Previous 3.7%)",
-   "link": "https://www.financialjuice.com/News/9737014/US-PCE-Price-Index-YoY-Actual-37-Forecast-36-Previous-37.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:05 GMT",
-   "desc": "new TradingView.chart({width:\"100%\",height:\"400\",chart:\"9skgevzd\",container_id:\"desc_{{NewsID}}\"});"
-  },
-  {
-   "id": "9737013",
-   "title": "US PCE Price Index MoM Actual 0.2% (Forecast 0.1%, Previous -0.1%)",
-   "link": "https://www.financialjuice.com/News/9737013/US-PCE-Price-Index-MoM-Actual-02-Forecast-01-Previous--01.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737012",
-   "title": "US Core Durable Goods Actual 0.4% (Forecast 0.6%, Previous 0.7%, Revised 1.1%)",
-   "link": "https://www.financialjuice.com/News/9737012/US-Core-Durable-Goods-Actual-04-Forecast-06-Previous-07-Revised-11.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737011",
-   "title": "US Durable Goods Actual 1.1% (Forecast 0.5%, Previous 0.5%)",
-   "link": "https://www.financialjuice.com/News/9737011/US-Durable-Goods-Actual-11-Forecast-05-Previous-05.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:30:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9737010",
-   "title": "UBS on Bond Market - FJElite",
-   "link": "https://www.financialjuice.com/News/9737010/UBS-on-Bond-Market---FJElite.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:27:16 GMT",
-   "desc": "30-year US Treasury yields have broken out to their highest levels since 2007, prompting intervention from the Treasury. We see four fundamental drivers weighing on long-end risk premiums: Fed uncertainty, Al-related debt issuance, fiscal pressures, and a more price-sensitive investor base. Long-end yields should stabilize from here, even if we see limited catalysts for a sharp reversal lower; we maintain a preference for short- to intermediate-tenor Treasuries and markets outside the US for duration exposure."
-  },
-  {
-   "id": "9737009",
-   "title": "Goldman Sachs on BoJ Upcoming Rate Decision - FJElite",
-   "link": "https://www.financialjuice.com/News/9737009/Goldman-Sachs-on-BoJ-Upcoming-Rate-Decision---FJElite.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:24:23 GMT",
-   "desc": "Over the past two years, the BOJ has maintained a moderate pace of rate hikes of roughly once every six months. This is quite moderate compared with that of other central banks, and with the core CPI inflation rate having risen to the 3% level during this time, it has been widely noted that this could lead to an inflation overshoot (Le., the BOJ falling “behind the curve”). In response, the BOJ has maintained a cautious stance toward rapid rate hikes, stating that current inflation is temporary owing to factors such as higher import prices, and that the longer-term underlying trend is still a little below 2% (e.g., Committee on Financial Affairs, the Upper House, June 3,2025). That said, since the start of this year, the BOJ has changed its assessment of the underlying inflation rate. After stating in the April 2026 Outlook Report that “...underlying CPI inflation [is] approaching 2 percent...” (Exhibit 1)1. the June 2026 statement mentioned the risk of underlying inflation exceeding 2%. This was repeated in the July Outlook Report."
-  },
-  {
-   "id": "9736987",
-   "title": "US PCE Crib Sheet - FJElite",
-   "link": "https://www.financialjuice.com/News/9736987/US-PCE-Crib-Sheet---FJElite.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:06:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736976",
-   "title": "Secured overnight financing rate: 3.66% August 25th vs 3.65% August 24th",
-   "link": "https://www.financialjuice.com/News/9736976/Secured-overnight-financing-rate-366-August-25th-vs-365-August-24th.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 12:00:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736974",
-   "title": "Iran's Revolutionary Guards spokesperson: The strait will not be opened if the US does not accept our conditions.",
-   "link": "https://www.financialjuice.com/News/9736974/Irans-Revolutionary-Guards-spokesperson-The-strait-will-not-be-opened-if-the-US-does-not-accept-our-conditions.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:48:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736973",
-   "title": "Iran's revolutionary guards spokesperson: The US is obstructing the negotiation process between Oman and Iran, which has caused it to be delayed",
-   "link": "https://www.financialjuice.com/News/9736973/Irans-revolutionary-guards-spokesperson-The-US-is-obstructing-the-negotiation-process-between-Oman-and-Iran-which-has-caused-it-to-be-delayed.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:47:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736972",
-   "title": "Iran's Revolutionary Guards Spokesperson: Agreements include the share of Iran and Oman in the Strait's revenues - Tasnim.",
-   "link": "https://www.financialjuice.com/News/9736972/Irans-Revolutionary-Guards-Spokesperson-Agreements-include-the-share-of-Iran-and-Oman-in-the-Straits-revenues---Tasnim.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:46:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736957",
-   "title": "Iran's revolutionary guards spokesperson: Agreements have been made on the share of Iran and Oman in the waters of the Strait of Hormuz during talks between the two countries - Tasnim",
-   "link": "https://www.financialjuice.com/News/9736957/Irans-revolutionary-guards-spokesperson-Agreements-have-been-made-on-the-share-of-Iran-and-Oman-in-the-waters-of-the-Strait-of-Hormuz-during-talks-between-the-two-countries---Tasnim.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:46:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736930",
-   "title": "Iran, Oman agreed on share of Hormuz revenues - IRGC",
-   "link": "https://www.financialjuice.com/News/9736930/Iran-Oman-agreed-on-share-of-Hormuz-revenues---IRGC.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:27:45 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736929",
-   "title": "Germany’s Chancellor Merz: All incentives for early retirement must be avoided",
-   "link": "https://www.financialjuice.com/News/9736929/Germanys-Chancellor-Merz-All-incentives-for-early-retirement-must-be-avoided.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:27:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736928",
-   "title": "Germany’s Chancellor Merz: Expect no change to Germany's top credit rating",
-   "link": "https://www.financialjuice.com/News/9736928/Germanys-Chancellor-Merz-Expect-no-change-to-Germanys-top-credit-rating.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:23:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736927",
-   "title": "Germany's Merz: We have absolutely no difficulty refinancing on the capital markets, and I don't see any coming either",
-   "link": "https://www.financialjuice.com/News/9736927/Germanys-Merz-We-have-absolutely-no-difficulty-refinancing-on-the-capital-markets-and-I-dont-see-any-coming-either.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:22:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736926",
-   "title": "German finance minister: The turmoil we are seeing in the bond markets is related to the war in Iran",
-   "link": "https://www.financialjuice.com/News/9736926/German-finance-minister-The-turmoil-we-are-seeing-in-the-bond-markets-is-related-to-the-war-in-Iran.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:20:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736911",
-   "title": "Germany’s Chancellor Merz has asked the cabinet to work on proposals for EU trade with China.",
-   "link": "https://www.financialjuice.com/News/9736911/Germanys-Chancellor-Merz-has-asked-the-cabinet-to-work-on-proposals-for-EU-trade-with-China.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:13:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736910",
-   "title": "Germany’s Chancellor Merz: German industry has changed its stance on trade imbalances",
-   "link": "https://www.financialjuice.com/News/9736910/Germanys-Chancellor-Merz-German-industry-has-changed-its-stance-on-trade-imbalances.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:13:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736909",
-   "title": "German Finance Minister: In the next cabinet meeting, I will be presenting the income tax reform.",
-   "link": "https://www.financialjuice.com/News/9736909/German-Finance-Minister-In-the-next-cabinet-meeting-I-will-be-presenting-the-income-tax-reform.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:04:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736908",
-   "title": "German Finance Minister: After one year, 50 billion EUR of the 500 billion EUR special budget has already been allocated",
-   "link": "https://www.financialjuice.com/News/9736908/German-Finance-Minister-After-one-year-50-billion-EUR-of-the-500-billion-EUR-special-budget-has-already-been-allocated.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:03:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736907",
-   "title": "German Finance Minister: Based on the special budget, we will increase investment in research and development by 60% in 2027 from 2026",
-   "link": "https://www.financialjuice.com/News/9736907/German-Finance-Minister-Based-on-the-special-budget-we-will-increase-investment-in-research-and-development-by-60-in-2027-from-2026.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:03:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736891",
-   "title": "US MBA 30-Yr Mortgage Rate Actual 6.78% (Forecast -, Previous 6.77%)",
-   "link": "https://www.financialjuice.com/News/9736891/US-MBA-30-Yr-Mortgage-Rate-Actual-678-Forecast---Previous-677.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:01:22 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736890",
-   "title": "US MBA Mortgage Applications Actual -1% (Forecast -, Previous -0.4%)",
-   "link": "https://www.financialjuice.com/News/9736890/US-MBA-Mortgage-Applications-Actual--1-Forecast---Previous--04.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 11:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736872",
-   "title": "Canada's PM Carney set to address the EU Parliament in mid-September, expected to attend Von der Leyen's Strasbourg speech",
-   "link": "https://www.financialjuice.com/News/9736872/Canadas-PM-Carney-set-to-address-the-EU-Parliament-in-mid-September-expected-to-attend-Von-der-Leyens-Strasbourg-speech.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 10:44:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736857",
-   "title": "Iran: Qatar has told Tehran it is unaware of the fate of Iranian pilots, urge Doha to step up efforts to determine their fate - Tasnim",
-   "link": "https://www.financialjuice.com/News/9736857/Iran-Qatar-has-told-Tehran-it-is-unaware-of-the-fate-of-Iranian-pilots-urge-Doha-to-step-up-efforts-to-determine-their-fate---Tasnim.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 10:24:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736829",
-   "title": "UK CBI Distributive Trades Actual -48 (Forecast -35, Previous -26)",
-   "link": "https://www.financialjuice.com/News/9736829/UK-CBI-Distributive-Trades-Actual--48-Forecast--35-Previous--26.aspx",
-   "pubDate": "Wed, 26 Aug 2026 10:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736820",
-   "title": "German 15 Yr Bid-to-Cover Actual 2 (Forecast -, Previous 1.8)",
-   "link": "https://www.financialjuice.com/News/9736820/German-15-Yr-Bid-to-Cover-Actual-2-Forecast---Previous-18.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:35:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736819",
-   "title": "German 15 Yr Bund Yield Actual 3.5% (Forecast -, Previous 3.46%)",
-   "link": "https://www.financialjuice.com/News/9736819/German-15-Yr-Bund-Yield-Actual-35-Forecast---Previous-346.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:35:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736789",
-   "title": "SNB Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736789/SNB-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:05:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736788",
-   "title": "RBNZ Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736788/RBNZ-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:05:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736787",
-   "title": "RBA Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736787/RBA-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:04:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736786",
-   "title": "BoJ Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736786/BoJ-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:04:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736785",
-   "title": "BoC Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736785/BoC-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:04:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736784",
-   "title": "BoE Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736784/BoE-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:03:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736783",
-   "title": "ECB Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736783/ECB-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:03:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736782",
-   "title": "Fed Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9736782/Fed-Interest-Rate-Probabilities.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:03:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736781",
-   "title": "Commodities Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9736781/Commodities-Implied-Volatility.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:02:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736780",
-   "title": "FX Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9736780/FX-Implied-Volatility.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:02:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736779",
-   "title": "US Index Futures Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9736779/US-Index-Futures-Implied-Volatility.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:02:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736773",
-   "title": "Top S&P 500 Stock Names Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9736773/Top-SP-500-Stock-Names-Implied-Volatility.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:01:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736761",
-   "title": "120-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9736761/120-Day-Correlation-Matrix.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:01:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736760",
-   "title": "90-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9736760/90-Day-Correlation-Matrix.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:00:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736759",
-   "title": "60-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9736759/60-Day-Correlation-Matrix.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:00:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736750",
-   "title": "30-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9736750/30-Day-Correlation-Matrix.aspx",
-   "pubDate": "Wed, 26 Aug 2026 09:00:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736746",
-   "title": "Credit Ágricole: Gold - FJElite",
-   "link": "https://www.financialjuice.com/News/9736746/Credit-%c3%81gricole-Gold---FJElite.aspx",
-   "pubDate": "Wed, 26 Aug 2026 08:45:57 GMT",
-   "desc": "Gold has emerged as one of the key beneficiaries from the USD sell-off triggered by the US Treasury’s recent attempts to curb the rise of long­dated UST yields. These efforts included an FX intervention in support of the JPY - which among other things was meant to keep Japanese policy rates low and Japanese investors invested in USTs. We also got signals that the US Treasury would buy long-dated bonds with: (1) the proceeds from sales of short-dated US paper (‘Operation Treasury twist’); or (2) the funds from its account at the Fed (TGA). The above developments made worse the risk-reward trade-off for UST investors amid rising US debt levels and burnished the appeal of XAU as safe-haven asset. The policy announcements have threatened to flood the market with USD-cash, fanned US inflation fears and lowered US real yields, in a boost to gold as a currency-debasement hedge. If the FOMC further lowers the average duration of its bond holdings as part of its balance sheet overhaul, a ‘Fed operation twist’ could flatten the UST yield curve some more and make short-USD hedges more profitable, in a blow to the USD vs XAU. Gold should benefit from market fears that the Trump administration will continue to weaponise the USD too. The newest US economic sanctions against Iran and the latest trade tensions between the US and Canada have recently fanned such concerns. We have already seen some EM central banks increase their gold purchases, including central banks of energy importers that sold their XAU-reserves aggressively in search of USD liquidity at the start of the Iran war. The de-dollarisation theme could stage a return as a result, in a boost to XAU. We remain long XAU/USD as a trade idea and continue to forecast gold to appreciate to USD5000 by the end of year &amp; extend its gains in 2027. We have recently launched Goldilocks, our dashboard dedicated to XAU, on the Red Mount Analytics platform. With the help of this dashboard, you can analyse: (1)the gold price action; (2) the evolution of gold fundamentals; and (3) demand for gold from private investors and central banks."
-  },
-  {
-   "id": "9736742",
-   "title": "ING: The USD - FJElite",
-   "link": "https://www.financialjuice.com/News/9736742/ING-The-USD---FJElite.aspx",
-   "pubDate": "Wed, 26 Aug 2026 08:44:38 GMT",
-   "desc": "A week after US Treasury Secretary Scott Bessent&#39;s intervention in the US Treasury market, longer-dated yields are some 10-15bp lower. In defending that intervention last week, Bessent claimed that, as Treasury Secretary, he has &#39;asymmetric information’- i.e. more information than the market. Whether such information includes the path to de-escalation talks in the Middle East remains to be seen, but it is clear that an 8% swing lower in oil prices since last week has helped. Here, Pakistani-brokered peace talks seem to be grabbing the market&#39;s attention. The next test for the long-end comes from today&#39;s release of US PCE inflation data, tomorrow&#39;s $44bn 7-year note auction and then Friday&#39;s Jackson Hole speech from Fed Chair Kevin Warsh. Lower yields have seen interest volatility dip again and feed into lower volatility in FX and equities. Carry remains king and, overnight, one of the popular carry trade targets in the G10 space - the Australian dollar - got a boost when July CPI surprised on the upside. This has increased the chances of a Reserve Bank of Australia rate hike in November. Back to the dollar. A benign US core PCE print at 0.2% month-on-month should keep the dollar relatively steady today, though the benign risk environment could see some mild dollar losses. 99.00/10 may well cap the topside for DXY and we favour a drift back to the recent lows at 98.60."
-  },
-  {
-   "id": "9736741",
-   "title": "MUFG: The AUD - FJElite",
-   "link": "https://www.financialjuice.com/News/9736741/MUFG-The-AUD---FJElite.aspx",
-   "pubDate": "Wed, 26 Aug 2026 08:37:11 GMT",
-   "desc": "The Australian dollar was roughly stable yesterday with different crosscurrents keeping the FX moves limited. From an energy perspective, natural gas prices fell between 3- 4% in Europe and that from a terms of trade perspective is negative for AUD given Australia is the second largest global exporter of LNG. In addition, the escalation of tensions between China and the US carry risks for Australia and any deterioration in China growth expectations on a breakdown in the trade truce between China and the US would weigh on AUD. But the minutes from the August RBA meeting were also released yesterday and the contents certainly point to the RBA being closer to a rate hike than currently implied by market pricing. Our current view is that the RBA can hold off from hiking this year.&nbsp; A full rate hike in Australia is not priced until Feb 2027 but the minutes from the August RBA meeting suggests the risk of another hike sooner are higher. &quot;Several members&quot; judged that it was “quite possible&quot; that inflation risks would be realised and require further monetary tightening. A pre-emptive rate hike was considered at the meeting given these views. That would have been a considerable surprise given pricing the day before the meeting on 11,h August indicated zero probability of a rate hike. It suggests a tendency of the market to underprice RBA rate hike risks. Today the monthly CPI data was released, and the data has reinforced the view that the RBA could prove more active than was priced in the market. The July CPI showed smaller than expected moderation with the annual CPI rate slowing from 3.8% to 3.5%, versus an expected 3.3%. Fuel costs increased but this was offset by an easing in household electricity bills - the fuel cost jumped relates to the unwinding of substantial fuel-tax rebates. The focus of the RBA is likely to be on the trimmed mean YoY rate which failed to slow as was expected, remaining unchanged at 3.6%. The data suggests RBA inflation concerns will continue. That points to AUD continuing to perform well in current market conditions. However, the risks are starting to shift we are mindful of AUD starting to look stretched. The AUD/USD rate is starting to look over-extended relative to the 2-year AU-US swap spread. That can continue, but any disruption to risk that results in a spike in FX vol would likely see AUD suffer more than most."
-  },
-  {
-   "id": "9736725",
-   "title": "Europe Sentiment: Eyes On NVIDIA - FJElite",
-   "link": "https://www.financialjuice.com/News/9736725/Europe-Sentiment-Eyes-On-NVIDIA---FJElite.aspx",
-   "pubDate": "Wed, 26 Aug 2026 08:27:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736724",
-   "title": "Fitch Ratings: China deflation eases but weak domestic demand could weigh on prices.",
-   "link": "https://www.financialjuice.com/News/9736724/Fitch-Ratings-China-deflation-eases-but-weak-domestic-demand-could-weigh-on-prices.aspx",
-   "pubDate": "Wed, 26 Aug 2026 08:18:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736701",
-   "title": "ICC's Akane: Expect Japan government to boost aid to reduce impact of U.S. sanctions",
-   "link": "https://www.financialjuice.com/News/9736701/ICCs-Akane-Expect-Japan-government-to-boost-aid-to-reduce-impact-of-US-sanctions.aspx",
-   "pubDate": "Wed, 26 Aug 2026 08:09:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736678",
-   "title": "Swiss ZEW Expectations Actual 12.1 (Forecast -, Previous 10.0)",
-   "link": "https://www.financialjuice.com/News/9736678/Swiss-ZEW-Expectations-Actual-121-Forecast---Previous-100.aspx",
-   "pubDate": "Wed, 26 Aug 2026 08:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736677",
-   "title": "Saudi Aramco offers Arab medium, heavy crude oil for September loading to Asian refiners - Sources",
-   "link": "https://www.financialjuice.com/News/9736677/Saudi-Aramco-offers-Arab-medium-heavy-crude-oil-for-September-loading-to-Asian-refiners---Sources-.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 07:54:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736676",
-   "title": "Tankers load 4 mln bbls of Saudi Crude in ship-to-ship transfer off Oman, cargoes heading for China - Shipping Data.",
-   "link": "https://www.financialjuice.com/News/9736676/Tankers-load-4-mln-bbls-of-Saudi-Crude-in-ship-to-ship-transfer-off-Oman-cargoes-heading-for-China---Shipping-Data.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 07:47:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736653",
-   "title": "Japan aims to provide support with extra shipping costs.",
-   "link": "https://www.financialjuice.com/News/9736653/Japan-aims-to-provide-support-with-extra-shipping-costs.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 07:41:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736652",
-   "title": "Japan to support construction of pipelines on non-Hormuz routes.",
-   "link": "https://www.financialjuice.com/News/9736652/Japan-to-support-construction-of-pipelines-on-non-Hormuz-routes.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 07:41:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736651",
-   "title": "Japan plans to diversify oil procurement - Cabinet Office",
-   "link": "https://www.financialjuice.com/News/9736651/Japan-plans-to-diversify-oil-procurement---Cabinet-Office.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 07:40:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736604",
-   "title": "Currency Strength Chart: Strongest: AUD, JPY, USD, EUR, GBP, CAD, CHF, NZD - Weakest",
-   "link": "https://www.financialjuice.com/News/9736604/Currency-Strength-Chart-Strongest-AUD-JPY-USD-EUR-GBP-CAD-CHF-NZD---Weakest.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 07:01:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736593",
-   "title": "Deepseek rev as of July roughly tenfold of FY25 rev - The Information",
-   "link": "https://www.financialjuice.com/News/9736593/Deepseek-rev-as-of-July-roughly-tenfold-of-FY25-rev---The-Information.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 06:54:22 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736528",
-   "title": "Swedish PPI MoM Actual 0.1% (Forecast -, Previous 0.1%)",
-   "link": "https://www.financialjuice.com/News/9736528/Swedish-PPI-MoM-Actual-01-Forecast---Previous-01.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 06:01:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736527",
-   "title": "Swedish PPI YoY Actual 6.4% (Forecast -, Previous 7.4%)",
-   "link": "https://www.financialjuice.com/News/9736527/Swedish-PPI-YoY-Actual-64-Forecast---Previous-74.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 06:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736514",
-   "title": "ANZ bank now sees RBA raising the cash rate by 25bps in November",
-   "link": "https://www.financialjuice.com/News/9736514/ANZ-bank-now-sees-RBA-raising-the-cash-rate-by-25bps-in-November.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:40:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736505",
-   "title": "ECB's Schnabel: Inflation likely to top 2% for extended period.",
-   "link": "https://www.financialjuice.com/News/9736505/ECBs-Schnabel-Inflation-likely-to-top-2-for-extended-period.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:16:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736491",
-   "title": "ECB's Schnabel: Economy looks to be gaining further momentum.",
-   "link": "https://www.financialjuice.com/News/9736491/ECBs-Schnabel-Economy-looks-to-be-gaining-further-momentum.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:16:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736490",
-   "title": "ECB's Schnabel: Natural gas situation particularly concerning.",
-   "link": "https://www.financialjuice.com/News/9736490/ECBs-Schnabel-Natural-gas-situation-particularly-concerning.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:16:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736489",
-   "title": "ECB's Schnabel: Extent of tightening to depend on incoming data.",
-   "link": "https://www.financialjuice.com/News/9736489/ECBs-Schnabel-Extent-of-tightening-to-depend-on-incoming-data.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:16:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736488",
-   "title": "ECB's Schnabel: Market seems to understand ECB reaction function well.",
-   "link": "https://www.financialjuice.com/News/9736488/ECBs-Schnabel-Market-seems-to-understand-ECB-reaction-function-well.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:15:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736487",
-   "title": "ECB's Schnabel: The ECB must prevent second-round effects early on.",
-   "link": "https://www.financialjuice.com/News/9736487/ECBs-Schnabel-The-ECB-must-prevent-second-round-effects-early-on.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:15:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736484",
-   "title": "SoftBank considers bond sale up to $20 billion for OpenAI funding",
-   "link": "https://www.financialjuice.com/News/9736484/SoftBank-considers-bond-sale-up-to-20-billion-for-OpenAI-funding.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 05:06:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736441",
-   "title": "Russia downs 426 drones overnight: Russian news agencies cite defence ministry",
-   "link": "https://www.financialjuice.com/News/9736441/Russia-downs-426-drones-overnight-Russian-news-agencies-cite-defence-ministry.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 04:27:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736428",
-   "title": "Retired teacher Dan J. Sullivan to move on to general election for US Senate in Alaska: NBC projects",
-   "link": "https://www.financialjuice.com/News/9736428/Retired-teacher-Dan-J-Sullivan-to-move-on-to-general-election-for-US-Senate-in-Alaska-NBC-projects.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 04:14:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736427",
-   "title": "Five commodity ships pass Strait of Hormuz on Tuesday, well below 10-day average of 15, data shows",
-   "link": "https://www.financialjuice.com/News/9736427/Five-commodity-ships-pass-Strait-of-Hormuz-on-Tuesday-well-below-10-day-average-of-15-data-shows.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 04:12:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736426",
-   "title": "Japan econ minister Kiuchi: expects consumer prices to gradually increase amid Middle East situation",
-   "link": "https://www.financialjuice.com/News/9736426/Japan-econ-minister-Kiuchi-expects-consumer-prices-to-gradually-increase-amid-Middle-East-situation.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 04:12:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736387",
-   "title": "China finance ministry offers 3-month bills with 1.0899% yield: traders",
-   "link": "https://www.financialjuice.com/News/9736387/China-finance-ministry-offers-3-month-bills-with-10899-yield-traders.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 03:37:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736338",
-   "title": "Microsoft 365 confirms issue affecting Microsoft Teams service in Asia-Pacific region resolved",
-   "link": "https://www.financialjuice.com/News/9736338/Microsoft-365-confirms-issue-affecting-Microsoft-Teams-service-in-Asia-Pacific-region-resolved.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 02:25:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736337",
-   "title": "Asian Development Bank: issues ¥20 billion yen bonds to fund water infrastructure projects",
-   "link": "https://www.financialjuice.com/News/9736337/Asian-Development-Bank-issues-20-billion-yen-bonds-to-fund-water-infrastructure-projects.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 02:09:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9736336",
-   "title": "Wildberries warehouse in Russia's Tambov region ablaze after drone strike: local governor",
-   "link": "https://www.financialjuice.com/News/9736336/Wildberries-warehouse-in-Russias-Tambov-region-ablaze-after-drone-strike-local-governor.aspx?xy=rss",
-   "pubDate": "Wed, 26 Aug 2026 02:05:08 GMT",
    "desc": ""
   }
  ]
