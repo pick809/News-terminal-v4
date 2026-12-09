@@ -1,7 +1,707 @@
 {
- "updated_at": "2026-12-08T16:12:37.240290+00:00",
+ "updated_at": "2026-12-09T01:52:05.593391+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9885853",
+   "title": "S.Korea central bank says sells two-year monetary stabilization bonds at 3.760% yield",
+   "link": "https://www.financialjuice.com/News/9885853/SKorea-central-bank-says-sells-two-year-monetary-stabilization-bonds-at-3760-yield.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:40:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885852",
+   "title": "Japan chief cabinet secretary Kihara: up to BoJ to determine monetary policy details",
+   "link": "https://www.financialjuice.com/News/9885852/Japan-chief-cabinet-secretary-Kihara-up-to-BoJ-to-determine-monetary-policy-details.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:38:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885851",
+   "title": "Japan chief cabinet secretary Kihara: will oversee forex market following Japan-US statement",
+   "link": "https://www.financialjuice.com/News/9885851/Japan-chief-cabinet-secretary-Kihara-will-oversee-forex-market-following-Japan-US-statement.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:36:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885850",
+   "title": "Japan chief cabinet secretary Kihara: expect BoJ to implement suitable monetary policy to sustainably, stably achieve 2% inflation target, collaborating closely with government",
+   "link": "https://www.financialjuice.com/News/9885850/Japan-chief-cabinet-secretary-Kihara-expect-BoJ-to-implement-suitable-monetary-policy-to-sustainably-stably-achieve-2-inflation-target-collaborating-closely-with-government.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:35:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885849",
+   "title": "Japan chief cabinet secretary Kihara: BoJ monetary policy not aimed at forex market",
+   "link": "https://www.financialjuice.com/News/9885849/Japan-chief-cabinet-secretary-Kihara-BoJ-monetary-policy-not-aimed-at-forex-market.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:34:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885848",
+   "title": "Japan chief cabinet secretary Kihara: closely monitoring forex moves with heightened urgency",
+   "link": "https://www.financialjuice.com/News/9885848/Japan-chief-cabinet-secretary-Kihara-closely-monitoring-forex-moves-with-heightened-urgency.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:34:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885847",
+   "title": "Japan chief cabinet secretary Kihara: will not comment on currency fluctuations",
+   "link": "https://www.financialjuice.com/News/9885847/Japan-chief-cabinet-secretary-Kihara-will-not-comment-on-currency-fluctuations.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:34:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885846",
+   "title": "Japan chief cabinet secretary Kihara: currency fluctuations driven by multiple factors",
+   "link": "https://www.financialjuice.com/News/9885846/Japan-chief-cabinet-secretary-Kihara-currency-fluctuations-driven-by-multiple-factors.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:33:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885845",
+   "title": "Saudi civil defence: Riyadh tower attack wounds seven Saudis, six foreign residents",
+   "link": "https://www.financialjuice.com/News/9885845/Saudi-civil-defence-Riyadh-tower-attack-wounds-seven-Saudis-six-foreign-residents.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:33:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885837",
+   "title": "Saudi civil defence: 13 injured in projectile strike on Riyadh tower",
+   "link": "https://www.financialjuice.com/News/9885837/Saudi-civil-defence-13-injured-in-projectile-strike-on-Riyadh-tower.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:31:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885823",
+   "title": "Chinese CPI MoM Actual -0.2% (Forecast -, Previous 0.0%)",
+   "link": "https://www.financialjuice.com/News/9885823/Chinese-CPI-MoM-Actual--02-Forecast---Previous-00.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:31:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885820",
+   "title": "Chinese PPI YoY Actual 5.3% (Forecast 5.2%, Previous 5.7%)",
+   "link": "https://www.financialjuice.com/News/9885820/Chinese-PPI-YoY-Actual-53-Forecast-52-Previous-57.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:30:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885825",
+   "title": "China November CPI declines 0.2% from prior month in line with poll",
+   "link": "https://www.financialjuice.com/News/9885825/China-November-CPI-declines-02-from-prior-month-in-line-with-poll.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:30:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885824",
+   "title": "China: November food CPI down 3.7% from a year earlier; non-food CPI up 1.6%",
+   "link": "https://www.financialjuice.com/News/9885824/China-November-food-CPI-down-37-from-a-year-earlier-non-food-CPI-up-16.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:30:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885822",
+   "title": "China November producer prices fall 0.3% month-on-month",
+   "link": "https://www.financialjuice.com/News/9885822/China-November-producer-prices-fall-03-month-on-month.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:30:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885821",
+   "title": "China November consumer price index rises 0.6% from year ago in line with poll",
+   "link": "https://www.financialjuice.com/News/9885821/China-November-consumer-price-index-rises-06-from-year-ago-in-line-with-poll.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:30:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885819",
+   "title": "Chinese CPI YoY Actual 0.6% (Forecast 0.6%, Previous 0.7%)",
+   "link": "https://www.financialjuice.com/News/9885819/Chinese-CPI-YoY-Actual-06-Forecast-06-Previous-07.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:30:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885818",
+   "title": "China cbank pumps 242.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "link": "https://www.financialjuice.com/News/9885818/China-cbank-pumps-2425-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:21:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885803",
+   "title": "RBNZ minutes: inflation forecast to return within target band by mid-2027",
+   "link": "https://www.financialjuice.com/News/9885803/RBNZ-minutes-inflation-forecast-to-return-within-target-band-by-mid-2027.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:04:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885802",
+   "title": "RBNZ minutes: excess capacity continues in economy",
+   "link": "https://www.financialjuice.com/News/9885802/RBNZ-minutes-excess-capacity-continues-in-economy.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:04:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885801",
+   "title": "Rbnz minutes: domestic financial conditions stay relatively accommodative",
+   "link": "https://www.financialjuice.com/News/9885801/Rbnz-minutes-domestic-financial-conditions-stay-relatively-accommodative.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:03:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885800",
+   "title": "RBNZ minutes: judged financial stability concerns did not limit this monetary policy decision",
+   "link": "https://www.financialjuice.com/News/9885800/RBNZ-minutes-judged-financial-stability-concerns-did-not-limit-this-monetary-policy-decision.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:03:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885799",
+   "title": "RBNZ minutes: further hikes likely if inflation pressures develop as expected",
+   "link": "https://www.financialjuice.com/News/9885799/RBNZ-minutes-further-hikes-likely-if-inflation-pressures-develop-as-expected.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:03:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885798",
+   "title": "RBNZ minutes: committee observed rise would lift OCR near central estimate of long-term neutral rate",
+   "link": "https://www.financialjuice.com/News/9885798/RBNZ-minutes-committee-observed-rise-would-lift-OCR-near-central-estimate-of-long-term-neutral-rate.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:03:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885797",
+   "title": "RBNZ minutes: central projection indicates more tightening soon, timing and scale of increases remain uncertain",
+   "link": "https://www.financialjuice.com/News/9885797/RBNZ-minutes-central-projection-indicates-more-tightening-soon-timing-and-scale-of-increases-remain-uncertain.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:02:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885784",
+   "title": "RBNZ minutes: committee agrees to raise OCR by 25 basis points to 3 percent",
+   "link": "https://www.financialjuice.com/News/9885784/RBNZ-minutes-committee-agrees-to-raise-OCR-by-25-basis-points-to-3-percent.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:02:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885783",
+   "title": "RBNZ minutes: members agree further hikes likely if inflation pressures develop as expected",
+   "link": "https://www.financialjuice.com/News/9885783/RBNZ-minutes-members-agree-further-hikes-likely-if-inflation-pressures-develop-as-expected.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:02:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885780",
+   "title": "RBNZ: labour market weak with high unemployment and modest wage growth limiting inflation pressure",
+   "link": "https://www.financialjuice.com/News/9885780/RBNZ-labour-market-weak-with-high-unemployment-and-modest-wage-growth-limiting-inflation-pressure.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:02:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885779",
+   "title": "RBNZ: inflation expectations at longer horizons stay near 2%, wage growth remains contained",
+   "link": "https://www.financialjuice.com/News/9885779/RBNZ-inflation-expectations-at-longer-horizons-stay-near-2-wage-growth-remains-contained.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:02:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885778",
+   "title": "RBNZ: earlier OCR hikes gradually reflecting in borrowing costs for households and companies",
+   "link": "https://www.financialjuice.com/News/9885778/RBNZ-earlier-OCR-hikes-gradually-reflecting-in-borrowing-costs-for-households-and-companies.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885777",
+   "title": "RBNZ: inflation forecast to hit 4.3% in December quarter before easing into target range by mid-2027",
+   "link": "https://www.financialjuice.com/News/9885777/RBNZ-inflation-forecast-to-hit-43-in-December-quarter-before-easing-into-target-range-by-mid-2027.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885776",
+   "title": "RBNZ: Risks to global economy remain significant, New Zealand recovery may be stronger or weaker than expected",
+   "link": "https://www.financialjuice.com/News/9885776/RBNZ-Risks-to-global-economy-remain-significant-New-Zealand-recovery-may-be-stronger-or-weaker-than-expected.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885775",
+   "title": "rbnz: projects OCR at 3.47% in June 2028, 3.49% in December 2028",
+   "link": "https://www.financialjuice.com/News/9885775/rbnz-projects-OCR-at-347-in-June-2028-349-in-December-2028.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885774",
+   "title": "RBNZ: Committee judges 25 basis point OCR hike at this meeting appropriate to guard against higher near-term inflation risk",
+   "link": "https://www.financialjuice.com/News/9885774/RBNZ-Committee-judges-25-basis-point-OCR-hike-at-this-meeting-appropriate-to-guard-against-higher-near-term-inflation-risk.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885773",
+   "title": "RBNZ forecasts OCR at 3.42% in December 2027",
+   "link": "https://www.financialjuice.com/News/9885773/RBNZ-forecasts-OCR-at-342-in-December-2027.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885772",
+   "title": "RBNZ forecasts OCR at 3.23% in June 2027",
+   "link": "https://www.financialjuice.com/News/9885772/RBNZ-forecasts-OCR-at-323-in-June-2027.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885771",
+   "title": "rbnz: future hikes depend on medium-term inflation outlook",
+   "link": "https://www.financialjuice.com/News/9885771/rbnz-future-hikes-depend-on-medium-term-inflation-outlook.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885770",
+   "title": "RBNZ: additional hikes in OCR likely needed",
+   "link": "https://www.financialjuice.com/News/9885770/RBNZ-additional-hikes-in-OCR-likely-needed.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885769",
+   "title": "Reserve Bank of New Zealand sets official cash rate at 3.0%",
+   "link": "https://www.financialjuice.com/News/9885769/Reserve-Bank-of-New-Zealand-sets-official-cash-rate-at-30.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885768",
+   "title": "OCR rises 25 basis points to 3%",
+   "link": "https://www.financialjuice.com/News/9885768/OCR-rises-25-basis-points-to-3.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885767",
+   "title": "New Zealand Reserve Bank lifts OCR to 3.00%",
+   "link": "https://www.financialjuice.com/News/9885767/New-Zealand-Reserve-Bank-lifts-OCR-to-300.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885766",
+   "title": "monetary policy committee today agrees to lift official cash rate by 25 basis points to 3 percent",
+   "link": "https://www.financialjuice.com/News/9885766/monetary-policy-committee-today-agrees-to-lift-official-cash-rate-by-25-basis-points-to-3-percent.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:01:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885763",
+   "title": "New Zealand Cash Rate Actual 3.00% (Forecast 3%, Previous 2.75%)",
+   "link": "https://www.financialjuice.com/News/9885763/New-Zealand-Cash-Rate-Actual-300-Forecast-3-Previous-275.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 01:00:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885762",
+   "title": "Taiwan overnight interbank rate starts at 0.814% versus 0.805% in prior session opening",
+   "link": "https://www.financialjuice.com/News/9885762/Taiwan-overnight-interbank-rate-starts-at-0814-versus-0805-in-prior-session-opening.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 00:52:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885750",
+   "title": "IMF: board approves $203 million under new extended credit facility for Niger",
+   "link": "https://www.financialjuice.com/News/9885750/IMF-board-approves-203-million-under-new-extended-credit-facility-for-Niger.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 00:43:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885730",
+   "title": "China PBOC set yuan midpoint at 6.6698 per dollar: estimate",
+   "link": "https://www.financialjuice.com/News/9885730/China-PBOC-set-yuan-midpoint-at-66698-per-dollar-estimate.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 00:22:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885710",
+   "title": "Venezuela's interim president Delcy Rodriguez appoints Ricardo Gomez as new electricity minister",
+   "link": "https://www.financialjuice.com/News/9885710/Venezuelas-interim-president-Delcy-Rodriguez-appoints-Ricardo-Gomez-as-new-electricity-minister.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:48:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885709",
+   "title": "US Senate blocks attempt to halt Trump’s Saudi civilian nuclear deal",
+   "link": "https://www.financialjuice.com/News/9885709/US-Senate-blocks-attempt-to-halt-Trumps-Saudi-civilian-nuclear-deal.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:47:59 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885679",
+   "title": "Saudi-led coalition: tower suffers significant damage",
+   "link": "https://www.financialjuice.com/News/9885679/Saudi-led-coalition-tower-suffers-significant-damage.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:26:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885678",
+   "title": "Saudi-led coalition: air defences intercept and destroy two Houthi ballistic missiles targeting Riyadh",
+   "link": "https://www.financialjuice.com/News/9885678/Saudi-led-coalition-air-defences-intercept-and-destroy-two-Houthi-ballistic-missiles-targeting-Riyadh.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:24:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885659",
+   "title": "S. Korea revises Q3 private consumption q/q to -0.2% from earlier estimate of -0.2%, central bank",
+   "link": "https://www.financialjuice.com/News/9885659/S-Korea-revises-Q3-private-consumption-qq-to--02-from-earlier-estimate-of--02-central-bank.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885658",
+   "title": "Tankan: Japan manufacturers’ March index projected at 21, non-manufacturers at 30",
+   "link": "https://www.financialjuice.com/News/9885658/Tankan-Japan-manufacturers-March-index-projected-at-21-non-manufacturers-at-30.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885657",
+   "title": "S. Korea revises Q3 GDP growth to 3.5% y/y vs 3.4% earlier estimate: central bank",
+   "link": "https://www.financialjuice.com/News/9885657/S-Korea-revises-Q3-GDP-growth-to-35-yy-vs-34-earlier-estimate-central-bank.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885656",
+   "title": "S.Korea revises Q3 facilities investment to +4.6% q/q versus earlier 4.1% estimate: central bank",
+   "link": "https://www.financialjuice.com/News/9885656/SKorea-revises-Q3-facilities-investment-to-46-qq-versus-earlier-41-estimate-central-bank.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885655",
+   "title": "Tankan: Japan manufacturers index rises 23 in December vs 27 in November",
+   "link": "https://www.financialjuice.com/News/9885655/Tankan-Japan-manufacturers-index-rises-23-in-December-vs-27-in-November.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885654",
+   "title": "Tankan: Japan non-manufacturing index steady at +35 in December",
+   "link": "https://www.financialjuice.com/News/9885654/Tankan-Japan-non-manufacturing-index-steady-at-35-in-December.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885653",
+   "title": "S. Korea revises Q3 GDP up 1.1% q/q vs 1.0% estimated earlier: central bank",
+   "link": "https://www.financialjuice.com/News/9885653/S-Korea-revises-Q3-GDP-up-11-qq-vs-10-estimated-earlier-central-bank.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885651",
+   "title": "S. Korean GDP YoY Revised Actual 3.5% (Forecast 3.4%, Previous 3.4%)",
+   "link": "https://www.financialjuice.com/News/9885651/S-Korean-GDP-YoY-Revised-Actual-35-Forecast-34-Previous-34.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885650",
+   "title": "S. Korean GDP QoQ Revised Actual 1.1% (Forecast 1%, Previous 1.0%)",
+   "link": "https://www.financialjuice.com/News/9885650/S-Korean-GDP-QoQ-Revised-Actual-11-Forecast-1-Previous-10.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 23:00:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885649",
+   "title": "Roundtable led by DNI Clayton, OPM Director Kupor with VP Vance, JPMorgan's Dimon and Goldman Sachs' Solomon attending: Politico",
+   "link": "https://www.financialjuice.com/News/9885649/Roundtable-led-by-DNI-Clayton-OPM-Director-Kupor-with-VP-Vance-JPMorgans-Dimon-and-Goldman-Sachs-Solomon-attending-Politico.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:57:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885648",
+   "title": "Trump's al task force to hold cybersecurity and critical infrastructure roundtable at White House on Wednesday: Politico, citing administration officials",
+   "link": "https://www.financialjuice.com/News/9885648/Trumps-al-task-force-to-hold-cybersecurity-and-critical-infrastructure-roundtable-at-White-House-on-Wednesday-Politico-citing-administration-officials.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:55:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885647",
+   "title": "Trump's AI task force to hold cybersecurity and critical infrastructure roundtable at White House Wednesday: Politico citing administration officials",
+   "link": "https://www.financialjuice.com/News/9885647/Trumps-AI-task-force-to-hold-cybersecurity-and-critical-infrastructure-roundtable-at-White-House-Wednesday-Politico-citing-administration-officials.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:55:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885637",
+   "title": "Reserve Bank of NZ: governor attended and led all monetary policy committee meetings",
+   "link": "https://www.financialjuice.com/News/9885637/Reserve-Bank-of-NZ-governor-attended-and-led-all-monetary-policy-committee-meetings.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:33:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885636",
+   "title": "Reserve Bank of Nz: governor Anna Breman to miss today’s MPs media briefing due to illness",
+   "link": "https://www.financialjuice.com/News/9885636/Reserve-Bank-of-Nz-governor-Anna-Breman-to-miss-todays-MPs-media-briefing-due-to-illness.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:33:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885634",
+   "title": "Saudi civil defense: danger subsided in Riyadh and Eastern Province",
+   "link": "https://www.financialjuice.com/News/9885634/Saudi-civil-defense-danger-subsided-in-Riyadh-and-Eastern-Province.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:31:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885627",
+   "title": "Smoke rises above central Riyadh Olaya neighborhood: witness source",
+   "link": "https://www.financialjuice.com/News/9885627/Smoke-rises-above-central-Riyadh-Olaya-neighborhood-witness-source.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:29:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885626",
+   "title": "Altagas CEO: Ridley Island energy export terminal may reach full 500,000 bpd capacity by late 2030s",
+   "link": "https://www.financialjuice.com/News/9885626/Altagas-CEO-Ridley-Island-energy-export-terminal-may-reach-full-500000-bpd-capacity-by-late-2030s.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:26:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885625",
+   "title": "Reporter observes missile descending over central Riyadh",
+   "link": "https://www.financialjuice.com/News/9885625/Reporter-observes-missile-descending-over-central-Riyadh.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:24:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885624",
+   "title": "IDB authorized $2.87 billion loan for Venezuela on December 4, project register shows",
+   "link": "https://www.financialjuice.com/News/9885624/IDB-authorized-287-billion-loan-for-Venezuela-on-December-4-project-register-shows.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:23:50 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885623",
+   "title": "IDB approves Venezuela loan under special development finance window, register shows",
+   "link": "https://www.financialjuice.com/News/9885623/IDB-approves-Venezuela-loan-under-special-development-finance-window-register-shows.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:23:50 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885622",
+   "title": "Saudi civil defense issues warning of possible hazard in Eastern Province",
+   "link": "https://www.financialjuice.com/News/9885622/Saudi-civil-defense-issues-warning-of-possible-hazard-in-Eastern-Province.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:22:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885611",
+   "title": "Saudi civil defense issues warning of possible threat in Riyadh",
+   "link": "https://www.financialjuice.com/News/9885611/Saudi-civil-defense-issues-warning-of-possible-threat-in-Riyadh.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:17:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885603",
+   "title": "Meta spokesperson: board reviews section 16 officer designations annually, determines specific designation no longer needed",
+   "link": "https://www.financialjuice.com/News/9885603/Meta-spokesperson-board-reviews-section-16-officer-designations-annually-determines-specific-designation-no-longer-needed.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:07:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885602",
+   "title": "Meta: aligned with current practice at most peer firms, which don’t designate their CTOs as section 16 officers",
+   "link": "https://www.financialjuice.com/News/9885602/Meta-aligned-with-current-practice-at-most-peer-firms-which-dont-designate-their-CTOs-as-section-16-officers.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:06:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885600",
+   "title": "Meta: no changes to Andrew Bosworth’s responsibilities as CTO overseeing AI transformation, Reality Labs, and future bets like robotics",
+   "link": "https://www.financialjuice.com/News/9885600/Meta-no-changes-to-Andrew-Bosworths-responsibilities-as-CTO-overseeing-AI-transformation-Reality-Labs-and-future-bets-like-robotics.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 22:05:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885572",
+   "title": "Fitch Ratings North America Technology Outlook: Rising AI capex benefits semiconductors, IT hardware",
+   "link": "https://www.financialjuice.com/News/9885572/Fitch-Ratings-North-America-Technology-Outlook-Rising-AI-capex-benefits-semiconductors-IT-hardware.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:46:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885571",
+   "title": "US API Gasoline Stock Change Actual 5.1M (Forecast -, Previous 2.908M)",
+   "link": "https://www.financialjuice.com/News/9885571/US-API-Gasoline-Stock-Change-Actual-51M-Forecast---Previous-2908M.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:45:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885570",
+   "title": "US API Distillate Stock Change Actual 5.3M (Forecast -, Previous 1.6M)",
+   "link": "https://www.financialjuice.com/News/9885570/US-API-Distillate-Stock-Change-Actual-53M-Forecast---Previous-16M.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:45:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885567",
+   "title": "US API Cushing Stock Change Actual -0.4M (Forecast -, Previous -0.8M)",
+   "link": "https://www.financialjuice.com/News/9885567/US-API-Cushing-Stock-Change-Actual--04M-Forecast---Previous--08M.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:45:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885566",
+   "title": "US API Crude Stock Change Actual 2.2M (Forecast 1.5M, Previous -1.191M)",
+   "link": "https://www.financialjuice.com/News/9885566/US-API-Crude-Stock-Change-Actual-22M-Forecast-15M-Previous--1191M.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:45:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885553",
+   "title": "US Interest Rate Prep: Will the Updated SEP Reflect the Recent Hawkish Repricing? - FJElite",
+   "link": "https://www.financialjuice.com/News/9885553/US-Interest-Rate-Prep-Will-the-Updated-SEP-Reflect-the-Recent-Hawkish-Repricing---FJElite.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:25:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885552",
+   "title": "FOMC December Meeting Crib Sheet - FJElite",
+   "link": "https://www.financialjuice.com/News/9885552/FOMC-December-Meeting-Crib-Sheet---FJElite.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:25:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885551",
+   "title": "ServiceNow expects post-quantum cryptography product in Q1 2027",
+   "link": "https://www.financialjuice.com/News/9885551/ServiceNow-expects-post-quantum-cryptography-product-in-Q1-2027.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:21:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885532",
+   "title": "Supermicro: 3 individuals charged no longer tied to company $SMCI",
+   "link": "https://www.financialjuice.com/News/9885532/Supermicro-3-individuals-charged-no-longer-tied-to-company-SMCI.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:03:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885516",
+   "title": "Supermicro not charged in US DoJ superseding indictment: Did not sell export-controlled products to restricted parties or locations; blocked Megaspeed in February 2025, never a customer $SMCI",
+   "link": "https://www.financialjuice.com/News/9885516/Supermicro-not-charged-in-US-DoJ-superseding-indictment-Did-not-sell-export-controlled-products-to-restricted-parties-or-locations-blocked-Megaspeed-in-February-2025-never-a-customer-SMCI.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:02:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885515",
+   "title": "Morgan Stanley cuts Q1 Dated Brent forecast by $5 to $95/barrel $MS",
+   "link": "https://www.financialjuice.com/News/9885515/Morgan-Stanley-cuts-Q1-Dated-Brent-forecast-by-5-to-95barrel-MS.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 21:01:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885514",
+   "title": "MOC Imbalance",
+   "link": "https://www.financialjuice.com/News/9885514/MOC-Imbalance.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:50:31 GMT",
+   "desc": "S&amp;P 500: -17 mln Nasdaq 100: -845 mln Dow 30: -79 mln Mag 7: -564 mln"
+  },
+  {
+   "id": "9885497",
+   "title": "Bill Gates was spotted saying hello to Sen. Bernie Sanders in the Senate subway - Punchbowl Reporter.",
+   "link": "https://www.financialjuice.com/News/9885497/Bill-Gates-was-spotted-saying-hello-to-Sen-Bernie-Sanders-in-the-Senate-subway---Punchbowl-Reporter.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:31:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885488",
+   "title": "Wednesday FX Options Expiries",
+   "link": "https://www.financialjuice.com/News/9885488/Wednesday-FX-Options-Expiries.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:22:48 GMT",
+   "desc": "EUR/USD: 1.0800 (EU2.04b), 1.1382 (EU913.7m), 1.0725 (EU805m) USD/JPY: 153.00 ($1.26b), 145.00 ($1.2b), 146.00 ($1.05b) AUD/USD: 0.6525 (AUD500m), 0.6635 (AUD348.7m) USD/CAD: 1.4200 ($370m), 1.4300 ($343.3m) USD/CNY: 6.6300 ($455m), 6.6615 ($300m) NZD/USD: 0.5400 (NZD479.6m), 0.5525 (NZD471.4m), 0.5800 (NZD400m) USD/MXN: 19.10 ($319.9m) USD/KRW: 1335.00 ($325.1m)"
+  },
+  {
+   "id": "9885487",
+   "title": "US Intelligence Chief Clayton: Need to move ASAP to post-quantum encryption",
+   "link": "https://www.financialjuice.com/News/9885487/US-Intelligence-Chief-Clayton-Need-to-move-ASAP-to-post-quantum-encryption.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:19:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885483",
+   "title": "Sen. Warren expects chip measures to make it into defense bill - Politico",
+   "link": "https://www.financialjuice.com/News/9885483/Sen-Warren-expects-chip-measures-to-make-it-into-defense-bill---Politico.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:17:50 GMT",
+   "desc": "Sen. Elizabeth Warren said Tuesday that she expects a trio of chip export control measures that have gained momentum in the wake of the Nvidia scandal will be included in a must-pass defense policy bill - if Congress passes the underlying measure before the end of the year."
+  },
+  {
+   "id": "9885470",
+   "title": "Apple pushes to launch its AI-powered tabletop robot next year $AAPL",
+   "link": "https://www.financialjuice.com/News/9885470/Apple-pushes-to-launch-its-AI-powered-tabletop-robot-next-year-AAPL.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:13:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885469",
+   "title": "Apple aims for consumer release of higher-end HomeView in 2027 $AAPL",
+   "link": "https://www.financialjuice.com/News/9885469/Apple-aims-for-consumer-release-of-higher-end-HomeView-in-2027-AAPL.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:12:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885468",
+   "title": "Apple engineers working to resolve software and hardware snags. $AAPL",
+   "link": "https://www.financialjuice.com/News/9885468/Apple-engineers-working-to-resolve-software-and-hardware-snags-AAPL.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:12:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885467",
+   "title": "Citi: Made significant progress in strengthening our risk management, controls and data capabilities across firm $C",
+   "link": "https://www.financialjuice.com/News/9885467/Citi-Made-significant-progress-in-strengthening-our-risk-management-controls-and-data-capabilities-across-firm-C.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:05:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885455",
+   "title": "The US invites oil traders to discuss boosting Middle East energy flows.",
+   "link": "https://www.financialjuice.com/News/9885455/The-US-invites-oil-traders-to-discuss-boosting-Middle-East-energy-flows.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 20:02:09 GMT",
+   "desc": "Producers, shippers also invited to CENTCOM conference in the UK."
+  },
+  {
+   "id": "9885450",
+   "title": "Brent Crude futures settle at $90.75/bbl, up 86 cents, 0.96%.",
+   "link": "https://www.financialjuice.com/News/9885450/Brent-Crude-futures-settle-at-9075bbl-up-86-cents-096.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 19:57:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885449",
+   "title": "Afghanistan Ministry of Defense: Afghanistan carried out airstrikes in Pakistan’s Balochistan province in retaliation for Pakistani strikes on Monday night.",
+   "link": "https://www.financialjuice.com/News/9885449/Afghanistan-Ministry-of-Defense-Afghanistan-carried-out-airstrikes-in-Pakistans-Balochistan-province-in-retaliation-for-Pakistani-strikes-on-Monday-night.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 19:54:27 GMT",
+   "desc": "24 Pakistani intelligence officers and military personnel were killed or wounded in Afghan strikes."
+  },
+  {
+   "id": "9885431",
+   "title": "NYMEX Nat Gas Jan. futures settle at $3.6070/MMBtu.",
+   "link": "https://www.financialjuice.com/News/9885431/NYMEX-Nat-Gas-Jan-futures-settle-at-36070MMBtu.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 19:31:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9885430",
+   "title": "NYMEX Diesel Jan. futures settle at $3.4046 a gallon.",
+   "link": "https://www.financialjuice.com/News/9885430/NYMEX-Diesel-Jan-futures-settle-at-34046-a-gallon.aspx?xy=rss",
+   "pubDate": "Tue, 08 Dec 2026 19:31:25 GMT",
+   "desc": ""
+  },
   {
    "id": "9885173",
    "title": "The US alleges $2.5b in NVIDIA chips diverted to China - AP. $NVDA",
@@ -139300,706 +140000,6 @@
    "title": "RBA Interest Rate Probabilities",
    "link": "https://www.financialjuice.com/News/9746227/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
    "pubDate": "Wed, 02 Sep 2026 06:05:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746226",
-   "title": "BoJ Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9746226/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:05:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746225",
-   "title": "BoC Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9746225/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:05:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746224",
-   "title": "ECB Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9746224/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:04:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746223",
-   "title": "BoE Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9746223/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:04:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746222",
-   "title": "Fed Interest Rate Probabilities",
-   "link": "https://www.financialjuice.com/News/9746222/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:04:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746221",
-   "title": "Commodities Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9746221/Commodities-Implied-Volatility.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:03:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746220",
-   "title": "FX Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9746220/FX-Implied-Volatility.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:03:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746219",
-   "title": "US Index Futures Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9746219/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:02:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746218",
-   "title": "Top S&P 500 Stock Names Implied Volatility",
-   "link": "https://www.financialjuice.com/News/9746218/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:02:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746217",
-   "title": "120-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9746217/120-Day-Correlation-Matrix.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:01:45 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746216",
-   "title": "90-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9746216/90-Day-Correlation-Matrix.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:01:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746205",
-   "title": "60-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9746205/60-Day-Correlation-Matrix.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:01:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746201",
-   "title": "30-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9746201/30-Day-Correlation-Matrix.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 06:00:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746194",
-   "title": "ECB's Nagel: Current German government spending must be exceptional",
-   "link": "https://www.financialjuice.com/News/9746194/ECBs-Nagel-Current-German-government-spending-must-be-exceptional.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:51:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746193",
-   "title": "Iran's IRGC: Some of US' overnight attacks came from Kuwait.",
-   "link": "https://www.financialjuice.com/News/9746193/Irans-IRGC-Some-of-US-overnight-attacks-came-from-Kuwait.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:50:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746192",
-   "title": "ECB's Nagel: Germany must accept a deficit rise for a certain period",
-   "link": "https://www.financialjuice.com/News/9746192/ECBs-Nagel-Germany-must-accept-a-deficit-rise-for-a-certain-period.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:50:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746188",
-   "title": "ECB's Nagel: Markets see >95% probability of a September rate hike",
-   "link": "https://www.financialjuice.com/News/9746188/ECBs-Nagel-Markets-see-95-probability-of-a-September-rate-hike.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:43:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746176",
-   "title": "BoJ's Takata: Rate hike pace should be assessed at every meeting. Generally speaking, consecutive rate hikes could be a possibility",
-   "link": "https://www.financialjuice.com/News/9746176/BoJs-Takata-Rate-hike-pace-should-be-assessed-at-every-meeting-Generally-speaking-consecutive-rate-hikes-could-be-a-possibility.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:29:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746175",
-   "title": "BoJ's Takata: It's not a foregone conclusion that the next hike will be 0.25%",
-   "link": "https://www.financialjuice.com/News/9746175/BoJs-Takata-Its-not-a-foregone-conclusion-that-the-next-hike-will-be-025.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:28:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746174",
-   "title": "BoJ's Takata: We will monitor bond market situations carefully, though we don't believe Japan is an exceptional case",
-   "link": "https://www.financialjuice.com/News/9746174/BoJs-Takata-We-will-monitor-bond-market-situations-carefully-though-we-dont-believe-Japan-is-an-exceptional-case.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:24:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746173",
-   "title": "BoJ's Takata: As a central bank, won't comment on benchmark JGB yield hitting 3%",
-   "link": "https://www.financialjuice.com/News/9746173/BoJs-Takata-As-a-central-bank-wont-comment-on-benchmark-JGB-yield-hitting-3.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:20:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746172",
-   "title": "Iran's IRGC: Attacked US assets in Kuwait, Bahrain, Jordan, and Iraq's Erbil",
-   "link": "https://www.financialjuice.com/News/9746172/Irans-IRGC-Attacked-US-assets-in-Kuwait-Bahrain-Jordan-and-Iraqs-Erbil.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:17:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746171",
-   "title": "BoJ's Takata: Neutral rates could diverse from levels calculated based on conventional analysis.",
-   "link": "https://www.financialjuice.com/News/9746171/BoJs-Takata-Neutral-rates-could-diverse-from-levels-calculated-based-on-conventional-analysis.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:17:16 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746161",
-   "title": "BoJ's Takata: Need a more nimble approach with rate hikes",
-   "link": "https://www.financialjuice.com/News/9746161/BoJs-Takata-Need-a-more-nimble-approach-with-rate-hikes.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:15:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746159",
-   "title": "BoJ's Takata: BoJ needs to consider a broad range of options, not just a 0.25% rate hike each time",
-   "link": "https://www.financialjuice.com/News/9746159/BoJs-Takata-BoJ-needs-to-consider-a-broad-range-of-options-not-just-a-025-rate-hike-each-time.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:15:16 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746158",
-   "title": "BoJ's Takata: BoJ needs a different response from the conventional semiannual rate hike pace",
-   "link": "https://www.financialjuice.com/News/9746158/BoJs-Takata-BoJ-needs-a-different-response-from-the-conventional-semiannual-rate-hike-pace.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:14:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746156",
-   "title": "BoJ board member Takata: 2026 marks a regime change, needs a different response as rate hikes are becoming a global trend on the back of economic growth, as well as AI-linked investment",
-   "link": "https://www.financialjuice.com/News/9746156/BoJ-board-member-Takata-2026-marks-a-regime-change-needs-a-different-response-as-rate-hikes-are-becoming-a-global-trend-on-the-back-of-economic-growth-as-well-as-AI-linked-investment.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:13:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746154",
-   "title": "Japan oil refinery operating rate 82.6% in week to August 29.",
-   "link": "https://www.financialjuice.com/News/9746154/Japan-oil-refinery-operating-rate-826-in-week-to-August-29.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 05:08:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746142",
-   "title": "Bahrain Defence Force says air defences intercepted and destroyed multiple Iranian aerial attacks",
-   "link": "https://www.financialjuice.com/News/9746142/Bahrain-Defence-Force-says-air-defences-intercepted-and-destroyed-multiple-Iranian-aerial-attacks.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 04:59:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746133",
-   "title": "Explosion heard in Ukraine's Kyiv: source witness",
-   "link": "https://www.financialjuice.com/News/9746133/Explosion-heard-in-Ukraines-Kyiv-source-witness.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 04:41:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746132",
-   "title": "New Zealand dollar extends decline, falls 1.03% to $0.5831",
-   "link": "https://www.financialjuice.com/News/9746132/New-Zealand-dollar-extends-decline-falls-103-to-05831.aspx",
-   "pubDate": "Wed, 02 Sep 2026 04:35:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746099",
-   "title": "European Commission drafting plans to dismantle EU diplomatic service and integrate segments into bloc’s executive, FT",
-   "link": "https://www.financialjuice.com/News/9746099/European-Commission-drafting-plans-to-dismantle-EU-diplomatic-service-and-integrate-segments-into-blocs-executive-FT.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 04:02:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746098",
-   "title": "ECB must be ready to raise interest rates further: top policymaker Gabriel Makhlouf - FT",
-   "link": "https://www.financialjuice.com/News/9746098/ECB-must-be-ready-to-raise-interest-rates-further-top-policymaker-Gabriel-Makhlouf---FT.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 04:02:45 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746097",
-   "title": "EU speeds up plans to split diplomatic service - FT",
-   "link": "https://www.financialjuice.com/News/9746097/EU-speeds-up-plans-to-split-diplomatic-service---FT.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 04:02:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746082",
-   "title": "China finance ministry offers 6-month bills at 1.2227% yield: traders",
-   "link": "https://www.financialjuice.com/News/9746082/China-finance-ministry-offers-6-month-bills-at-12227-yield-traders.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:37:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746081",
-   "title": "China finance ministry auctions 30-year ultra-long special treasury bonds at 2.1405% yield: traders",
-   "link": "https://www.financialjuice.com/News/9746081/China-finance-ministry-auctions-30-year-ultra-long-special-treasury-bonds-at-21405-yield-traders.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:36:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746068",
-   "title": "Russia's Siluanov: dialogue with U.S. should continue - Interfax",
-   "link": "https://www.financialjuice.com/News/9746068/Russias-Siluanov-dialogue-with-US-should-continue---Interfax.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:26:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746067",
-   "title": "Russian finance minister Siluanov: grounds to expand financial ties with U.S. despite current complications - Interfax",
-   "link": "https://www.financialjuice.com/News/9746067/Russian-finance-minister-Siluanov-grounds-to-expand-financial-ties-with-US-despite-current-complications---Interfax.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:26:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746066",
-   "title": "RBNZ Governor Breman: export sector has been significantly stronger than anticipated",
-   "link": "https://www.financialjuice.com/News/9746066/RBNZ-Governor-Breman-export-sector-has-been-significantly-stronger-than-anticipated.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:25:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746035",
-   "title": "RBNZ Governor Breman: further OCR increase likely, will evaluate impact of previous hikes",
-   "link": "https://www.financialjuice.com/News/9746035/RBNZ-Governor-Breman-further-OCR-increase-likely-will-evaluate-impact-of-previous-hikes.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:15:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746034",
-   "title": "RBNZ Governor Breman: election won't influence policy decisions",
-   "link": "https://www.financialjuice.com/News/9746034/RBNZ-Governor-Breman-election-wont-influence-policy-decisions.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:14:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746033",
-   "title": "RBNZ Governor Breman: stressing no fixed path, timing of rate hike remains uncertain",
-   "link": "https://www.financialjuice.com/News/9746033/RBNZ-Governor-Breman-stressing-no-fixed-path-timing-of-rate-hike-remains-uncertain.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:13:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746032",
-   "title": "RBNZ Governor Breman: may need more time to evaluate policy stance",
-   "link": "https://www.financialjuice.com/News/9746032/RBNZ-Governor-Breman-may-need-more-time-to-evaluate-policy-stance.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:13:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746031",
-   "title": "RBNZ Governor Breman: shifting OCR closer to neutral, still accommodative",
-   "link": "https://www.financialjuice.com/News/9746031/RBNZ-Governor-Breman-shifting-OCR-closer-to-neutral-still-accommodative.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:12:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746030",
-   "title": "RBNZ Governor Breman: inflation can be reduced while backing economy",
-   "link": "https://www.financialjuice.com/News/9746030/RBNZ-Governor-Breman-inflation-can-be-reduced-while-backing-economy.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:11:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746029",
-   "title": "RBNZ Governor Breman: OCR path closely resembles May projection",
-   "link": "https://www.financialjuice.com/News/9746029/RBNZ-Governor-Breman-OCR-path-closely-resembles-May-projection.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:10:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746028",
-   "title": "Reserve Bank of New Zealand Gov Breman: Key question is whether economic recovery expands as expected",
-   "link": "https://www.financialjuice.com/News/9746028/Reserve-Bank-of-New-Zealand-Gov-Breman-Key-question-is-whether-economic-recovery-expands-as-expected.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 03:09:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745999",
-   "title": "U.S. dollar gains 0.20% against Swiss franc to 0.8134",
-   "link": "https://www.financialjuice.com/News/9745999/US-dollar-gains-020-against-Swiss-franc-to-08134.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:26:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745981",
-   "title": "Rbnz minutes: all members agreed downside risks to activity were substantial and recovery may stay uneven",
-   "link": "https://www.financialjuice.com/News/9745981/Rbnz-minutes-all-members-agreed-downside-risks-to-activity-were-substantial-and-recovery-may-stay-uneven.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:04:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745980",
-   "title": "RBNZ minutes: Paul Conway and Carl Hansen viewed inflation risks as balanced",
-   "link": "https://www.financialjuice.com/News/9745980/RBNZ-minutes-Paul-Conway-and-Carl-Hansen-viewed-inflation-risks-as-balanced.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:04:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745979",
-   "title": "RBNZ minutes: Hayley Gourley, Karen Silk, Prasanna Gai and Anna Breman note upside risks to inflation versus central projection",
-   "link": "https://www.financialjuice.com/News/9745979/RBNZ-minutes-Hayley-Gourley-Karen-Silk-Prasanna-Gai-and-Anna-Breman-note-upside-risks-to-inflation-versus-central-projection.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:04:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745978",
-   "title": "RBNZ minutes: committee concludes spare capacity persists in economy, especially labor market",
-   "link": "https://www.financialjuice.com/News/9745978/RBNZ-minutes-committee-concludes-spare-capacity-persists-in-economy-especially-labor-market.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:03:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745977",
-   "title": "RBNZ minutes: on central economic outlook, members see OCR possibly needing further increase",
-   "link": "https://www.financialjuice.com/News/9745977/RBNZ-minutes-on-central-economic-outlook-members-see-OCR-possibly-needing-further-increase.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:03:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745976",
-   "title": "RBNZ minutes: all members concur that central projection for OCR is suitable",
-   "link": "https://www.financialjuice.com/News/9745976/RBNZ-minutes-all-members-concur-that-central-projection-for-OCR-is-suitable.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:03:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745975",
-   "title": "RBNZ minutes: signs of medium-term inflation align with return to target",
-   "link": "https://www.financialjuice.com/News/9745975/RBNZ-minutes-signs-of-medium-term-inflation-align-with-return-to-target.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:03:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745974",
-   "title": "RBNZ minutes: future OCR trajectory is not fixed",
-   "link": "https://www.financialjuice.com/News/9745974/RBNZ-minutes-future-OCR-trajectory-is-not-fixed.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:03:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745973",
-   "title": "RBNZ minutes: committee judged raising OCR to 2.75% appropriate to sustainably return inflation to 2% target midpoint",
-   "link": "https://www.financialjuice.com/News/9745973/RBNZ-minutes-committee-judged-raising-OCR-to-275-appropriate-to-sustainably-return-inflation-to-2-target-midpoint.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745972",
-   "title": "RBNZ minutes: labour market conditions expected to improve as recovery accelerates",
-   "link": "https://www.financialjuice.com/News/9745972/RBNZ-minutes-labour-market-conditions-expected-to-improve-as-recovery-accelerates.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745971",
-   "title": "RBNZ minutes: recovery likely to strengthen and broaden",
-   "link": "https://www.financialjuice.com/News/9745971/RBNZ-minutes-recovery-likely-to-strengthen-and-broaden.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745970",
-   "title": "RBNZ minutes: future policy to hinge on committee’s assessment of medium-term inflation risks",
-   "link": "https://www.financialjuice.com/News/9745970/RBNZ-minutes-future-policy-to-hinge-on-committees-assessment-of-medium-term-inflation-risks.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745969",
-   "title": "RBNZ minutes: After weak growth in June quarter, New Zealand's economic recovery likely resumed but remains uneven",
-   "link": "https://www.financialjuice.com/News/9745969/RBNZ-minutes-After-weak-growth-in-June-quarter-New-Zealands-economic-recovery-likely-resumed-but-remains-uneven.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745968",
-   "title": "RBNZ minutes: committee agrees to raise OCR by 25 basis points to 2.75%",
-   "link": "https://www.financialjuice.com/News/9745968/RBNZ-minutes-committee-agrees-to-raise-OCR-by-25-basis-points-to-275.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745967",
-   "title": "RBNZ minutes: Monetary policy committee agrees to raise OCR by 25 basis points to 2.75%",
-   "link": "https://www.financialjuice.com/News/9745967/RBNZ-minutes-Monetary-policy-committee-agrees-to-raise-OCR-by-25-basis-points-to-275.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745966",
-   "title": "New Zealand dollar dips 0.53% to $0.5860",
-   "link": "https://www.financialjuice.com/News/9745966/New-Zealand-dollar-dips-053-to-05860.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:02:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745965",
-   "title": "RBNZ statement: labour market conditions expected to improve",
-   "link": "https://www.financialjuice.com/News/9745965/RBNZ-statement-labour-market-conditions-expected-to-improve.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:01:38 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745964",
-   "title": "RBNZ statement: committee anticipates New Zealand's export sector to stay resilient and household spending to slowly rise",
-   "link": "https://www.financialjuice.com/News/9745964/RBNZ-statement-committee-anticipates-New-Zealands-export-sector-to-stay-resilient-and-household-spending-to-slowly-rise.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:01:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745921",
-   "title": "RBNZ statement: recovery forecast to gain strength and expand",
-   "link": "https://www.financialjuice.com/News/9745921/RBNZ-statement-recovery-forecast-to-gain-strength-and-expand.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:01:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745883",
-   "title": "RBNZ: Committee stays alert, will act to ensure inflation returns sustainably to 2 percent target midpoint over medium term",
-   "link": "https://www.financialjuice.com/News/9745883/RBNZ-Committee-stays-alert-will-act-to-ensure-inflation-returns-sustainably-to-2-percent-target-midpoint-over-medium-term.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745882",
-   "title": "RBNZ: New Zealand’s economic rebound probably resumed but stays uneven",
-   "link": "https://www.financialjuice.com/News/9745882/RBNZ-New-Zealands-economic-rebound-probably-resumed-but-stays-uneven.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745881",
-   "title": "RBNZ: decision lowers risk of larger OCR hikes, future policy to rely on committee’s judgment of medium-term inflation risks",
-   "link": "https://www.financialjuice.com/News/9745881/RBNZ-decision-lowers-risk-of-larger-OCR-hikes-future-policy-to-rely-on-committees-judgment-of-medium-term-inflation-risks.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745880",
-   "title": "RBNZ: Committee decides gradual withdrawal of monetary stimulus suits goal of returning inflation to 2% midpoint while backing growth and jobs",
-   "link": "https://www.financialjuice.com/News/9745880/RBNZ-Committee-decides-gradual-withdrawal-of-monetary-stimulus-suits-goal-of-returning-inflation-to-2-midpoint-while-backing-growth-and-jobs.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745856",
-   "title": "Four commodity vessels pass Strait of Hormuz on Tuesday, data shows, compared with 10-day average of around 13",
-   "link": "https://www.financialjuice.com/News/9745856/Four-commodity-vessels-pass-Strait-of-Hormuz-on-Tuesday-data-shows-compared-with-10-day-average-of-around-13.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745833",
-   "title": "RBNZ projects official cash rate at 3.12% in September 2027, up from 3.11%",
-   "link": "https://www.financialjuice.com/News/9745833/RBNZ-projects-official-cash-rate-at-312-in-September-2027-up-from-311.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745832",
-   "title": "RBNZ forecasts official cash rate of 3.28% in September 2029",
-   "link": "https://www.financialjuice.com/News/9745832/RBNZ-forecasts-official-cash-rate-of-328-in-September-2029.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745831",
-   "title": "RBNZ forecasts TWI NZD near 66.9% in September 2027 (previous 66.6%)",
-   "link": "https://www.financialjuice.com/News/9745831/RBNZ-forecasts-TWI-NZD-near-669-in-September-2027-previous-666.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745830",
-   "title": "RBNZ projects annual CPI at 2.4% by September 2027, previously 2.0%",
-   "link": "https://www.financialjuice.com/News/9745830/RBNZ-projects-annual-CPI-at-24-by-September-2027-previously-20.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745829",
-   "title": "RBNZ expects official cash rate at 2.81% in December 2026, down from previous 2.84%",
-   "link": "https://www.financialjuice.com/News/9745829/RBNZ-expects-official-cash-rate-at-281-in-December-2026-down-from-previous-284.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745828",
-   "title": "New Zealand's Reserve Bank increases OCR to 2.75%",
-   "link": "https://www.financialjuice.com/News/9745828/New-Zealands-Reserve-Bank-increases-OCR-to-275.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745827",
-   "title": "Monetary policy committee today agrees to raise OCR by 25 basis points to 2.75%",
-   "link": "https://www.financialjuice.com/News/9745827/Monetary-policy-committee-today-agrees-to-raise-OCR-by-25-basis-points-to-275.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745826",
-   "title": "Reserve Bank of New Zealand sets official cash rate at 2.75%",
-   "link": "https://www.financialjuice.com/News/9745826/Reserve-Bank-of-New-Zealand-sets-official-cash-rate-at-275.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745825",
-   "title": "OCR rises 25 basis points to 2.75%",
-   "link": "https://www.financialjuice.com/News/9745825/OCR-rises-25-basis-points-to-275.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745824",
-   "title": "New Zealand Cash Rate Actual 2.75% (Forecast 2.75%, Previous 2.50%)",
-   "link": "https://www.financialjuice.com/News/9745824/New-Zealand-Cash-Rate-Actual-275-Forecast-275-Previous-250.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 02:00:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745818",
-   "title": "BoJ's Takata: rising energy costs risk pushing inflation beyond target",
-   "link": "https://www.financialjuice.com/News/9745818/BoJs-Takata-rising-energy-costs-risk-pushing-inflation-beyond-target.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:42:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745817",
-   "title": "BoJ's Takata: need to watch for rise in overseas interest rates pushing Japan's neutral rate above market expectations",
-   "link": "https://www.financialjuice.com/News/9745817/BoJs-Takata-need-to-watch-for-rise-in-overseas-interest-rates-pushing-Japans-neutral-rate-above-market-expectations.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:41:16 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745816",
-   "title": "S. Korea central bank sells 1-year monetary stabilization bonds at yield of 3.430%",
-   "link": "https://www.financialjuice.com/News/9745816/S-Korea-central-bank-sells-1-year-monetary-stabilization-bonds-at-yield-of-3430.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:40:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745815",
-   "title": "BoJ's Takata: need to consider risk of Japan facing larger-than-expected price surges if external factors drive prices higher",
-   "link": "https://www.financialjuice.com/News/9745815/BoJs-Takata-need-to-consider-risk-of-Japan-facing-larger-than-expected-price-surges-if-external-factors-drive-prices-higher.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:38:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745814",
-   "title": "BoJ's Takata: smoothness of exit from monetary easing will shape its assessment",
-   "link": "https://www.financialjuice.com/News/9745814/BoJs-Takata-smoothness-of-exit-from-monetary-easing-will-shape-its-assessment.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:37:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745813",
-   "title": "BoJ’s Takata: need to align policy interest rate closer to neutral rate ahead of second-round price rise effects",
-   "link": "https://www.financialjuice.com/News/9745813/BoJs-Takata-need-to-align-policy-interest-rate-closer-to-neutral-rate-ahead-of-second-round-price-rise-effects.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:36:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745812",
-   "title": "BoJ's Takata: necessary to monitor long-term interest rate trends closely and maintain clear market communication",
-   "link": "https://www.financialjuice.com/News/9745812/BoJs-Takata-necessary-to-monitor-long-term-interest-rate-trends-closely-and-maintain-clear-market-communication.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:35:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745811",
-   "title": "BoJ's Takata: important to closely watch risk of fx market volatility from divergence in monetary policies between Japan and other countries",
-   "link": "https://www.financialjuice.com/News/9745811/BoJs-Takata-important-to-closely-watch-risk-of-fx-market-volatility-from-divergence-in-monetary-policies-between-Japan-and-other-countries.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:34:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745810",
-   "title": "BoJ's Takata : 2026 marks start of new phase with flexible pace for rate hikes",
-   "link": "https://www.financialjuice.com/News/9745810/BoJs-Takata--2026-marks-start-of-new-phase-with-flexible-pace-for-rate-hikes.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:33:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745809",
-   "title": "BoJ's Takata: essential for bank to change current approach of supporting rise in core inflation and show resolve to curb price surges",
-   "link": "https://www.financialjuice.com/News/9745809/BoJs-Takata-essential-for-bank-to-change-current-approach-of-supporting-rise-in-core-inflation-and-show-resolve-to-curb-price-surges.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:32:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745808",
-   "title": "Bank of Japan board member Takata: BoJ must conduct rate hikes nimbly after assessing accommodation in domestic financial conditions and developments",
-   "link": "https://www.financialjuice.com/News/9745808/Bank-of-Japan-board-member-Takata-BoJ-must-conduct-rate-hikes-nimbly-after-assessing-accommodation-in-domestic-financial-conditions-and-developments.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:31:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745796",
-   "title": "Australia Q2 chain price index declines 0.6%",
-   "link": "https://www.financialjuice.com/News/9745796/Australia-Q2-chain-price-index-declines-06.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745795",
-   "title": "Australia Q2 real GDP rises 2.1% year/year, seasonally adjusted (poll 1.8%)",
-   "link": "https://www.financialjuice.com/News/9745795/Australia-Q2-real-GDP-rises-21-yearyear-seasonally-adjusted-poll-18.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745794",
-   "title": "Australia Q2 final consumption expenditure rises 0.5%, seasonally adjusted",
-   "link": "https://www.financialjuice.com/News/9745794/Australia-Q2-final-consumption-expenditure-rises-05-seasonally-adjusted.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745793",
-   "title": "Australia Q2 gross fixed capital spending slips 0.3% seasonally adjusted",
-   "link": "https://www.financialjuice.com/News/9745793/Australia-Q2-gross-fixed-capital-spending-slips-03-seasonally-adjusted.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:30:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745792",
-   "title": "Australia Q2 real GDP rises 0.4% q/q, seasonally adjusted (Poll: 0.3%)",
-   "link": "https://www.financialjuice.com/News/9745792/Australia-Q2-real-GDP-rises-04-qq-seasonally-adjusted-Poll-03.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:30:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745791",
-   "title": "Australian Real GDP YoY Actual 2.1% (Forecast 1.8%, Previous 2.5%)",
-   "link": "https://www.financialjuice.com/News/9745791/Australian-Real-GDP-YoY-Actual-21-Forecast-18-Previous-25.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:30:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9745790",
-   "title": "Australian Real GDP QoQ Actual 0.4% (Forecast 0.3%, Previous 0.3%)",
-   "link": "https://www.financialjuice.com/News/9745790/Australian-Real-GDP-QoQ-Actual-04-Forecast-03-Previous-03.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 01:30:01 GMT",
    "desc": ""
   }
  ]
