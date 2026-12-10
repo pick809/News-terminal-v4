@@ -1,7 +1,707 @@
 {
- "updated_at": "2026-12-09T13:56:09.298003+00:00",
+ "updated_at": "2026-12-10T04:50:02.565710+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9887741",
+   "title": "Taiwan overnight interbank rate opens at 0.813% versus 0.814% in prior session",
+   "link": "https://www.financialjuice.com/News/9887741/Taiwan-overnight-interbank-rate-opens-at-0813-versus-0814-in-prior-session.aspx?xy=rss",
+   "pubDate": "Thu, 10 Dec 2026 00:58:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887707",
+   "title": "China PBOC forecast to fix yuan midpoint at 6.6665 per dollar: estimate",
+   "link": "https://www.financialjuice.com/News/9887707/China-PBOC-forecast-to-fix-yuan-midpoint-at-66665-per-dollar-estimate.aspx?xy=rss",
+   "pubDate": "Thu, 10 Dec 2026 00:26:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887687",
+   "title": "UK November Rics house price balance at -41, lowest since October 2023, vs October revised -37 (Poll: -38)",
+   "link": "https://www.financialjuice.com/News/9887687/UK-November-Rics-house-price-balance-at--41-lowest-since-October-2023-vs-October-revised--37-Poll--38.aspx?xy=rss",
+   "pubDate": "Thu, 10 Dec 2026 00:01:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887686",
+   "title": "UK RICS Housing Survey Actual -41 (Forecast -38, Previous -36)",
+   "link": "https://www.financialjuice.com/News/9887686/UK-RICS-Housing-Survey-Actual--41-Forecast--38-Previous--36.aspx?xy=rss",
+   "pubDate": "Thu, 10 Dec 2026 00:01:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887675",
+   "title": "Foreign Investment Japanese Stocks Actual -260.8B (Forecast -, Previous -468.4B)",
+   "link": "https://www.financialjuice.com/News/9887675/Foreign-Investment-Japanese-Stocks-Actual--2608B-Forecast---Previous--4684B.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887672",
+   "title": "Japanese Foreign Bond Investment Actual -789.6B (Forecast -, Previous -37.1B)",
+   "link": "https://www.financialjuice.com/News/9887672/Japanese-Foreign-Bond-Investment-Actual--7896B-Forecast---Previous--371B.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887680",
+   "title": "Foreign Investment Japanese Bonds Actual 1940.3B (Forecast -, Previous 128.6B)",
+   "link": "https://www.financialjuice.com/News/9887680/Foreign-Investment-Japanese-Bonds-Actual-19403B-Forecast---Previous-1286B.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887679",
+   "title": "Japanese Foreign Stock Investment Actual 682.6B (Forecast -, Previous 305.5B)",
+   "link": "https://www.financialjuice.com/News/9887679/Japanese-Foreign-Stock-Investment-Actual-6826B-Forecast---Previous-3055B.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887678",
+   "title": "nscale halts building of major data center for Anthropic",
+   "link": "https://www.financialjuice.com/News/9887678/nscale-halts-building-of-major-data-center-for-Anthropic.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887677",
+   "title": "Japan Nov. domestic corporate goods price index rises 7.7% yr/yr: BOJ (Poll: 7.2%)",
+   "link": "https://www.financialjuice.com/News/9887677/Japan-Nov-domestic-corporate-goods-price-index-rises-77-yryr-BOJ-Poll-72.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887676",
+   "title": "Japan Nov domestic corporate goods price inflation rises 0.6% m/m: BoJ (Poll: +0.4%)",
+   "link": "https://www.financialjuice.com/News/9887676/Japan-Nov-domestic-corporate-goods-price-inflation-rises-06-mm-BoJ-Poll-04.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887674",
+   "title": "Japanese PPI MoM Actual 0.6% (Forecast 0.4%, Previous 0.7%)",
+   "link": "https://www.financialjuice.com/News/9887674/Japanese-PPI-MoM-Actual-06-Forecast-04-Previous-07.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887673",
+   "title": "Japanese PPI YoY Actual 7.7% (Forecast 7.1%, Previous 7.1%)",
+   "link": "https://www.financialjuice.com/News/9887673/Japanese-PPI-YoY-Actual-77-Forecast-71-Previous-71.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887671",
+   "title": "Japanese Business Survey Index Actual 7.5% (Forecast -, Previous 7.6%)",
+   "link": "https://www.financialjuice.com/News/9887671/Japanese-Business-Survey-Index-Actual-75-Forecast---Previous-76.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:50:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887670",
+   "title": "US Senate fails to pass government funding measure, hampering Republican hopes for year-end megabill",
+   "link": "https://www.financialjuice.com/News/9887670/US-Senate-fails-to-pass-government-funding-measure-hampering-Republican-hopes-for-year-end-megabill.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:49:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887630",
+   "title": "Hong Kong Monetary Authority hikes base rate 25 basis points to 4.50%, matching US Federal Reserve move",
+   "link": "https://www.financialjuice.com/News/9887630/Hong-Kong-Monetary-Authority-hikes-base-rate-25-basis-points-to-450-matching-US-Federal-Reserve-move.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:30:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887609",
+   "title": "S&P 500 futures gain 0.04%, Nasdaq futures advance 0.6% as Nvidia, Broadcom rise after bell",
+   "link": "https://www.financialjuice.com/News/9887609/SP-500-futures-gain-004-Nasdaq-futures-advance-06-as-Nvidia-Broadcom-rise-after-bell.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 23:00:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887605",
+   "title": "RBNZ: Kate Le Quesne named acting assistant governor for monetary policy",
+   "link": "https://www.financialjuice.com/News/9887605/RBNZ-Kate-Le-Quesne-named-acting-assistant-governor-for-monetary-policy.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:53:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887604",
+   "title": "RBNZ confirms four acting assistant governor appointments",
+   "link": "https://www.financialjuice.com/News/9887604/RBNZ-confirms-four-acting-assistant-governor-appointments.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:52:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887587",
+   "title": "Australia communications minister: eSafety commissioner Julie Inman Grant to step down at term end",
+   "link": "https://www.financialjuice.com/News/9887587/Australia-communications-minister-eSafety-commissioner-Julie-Inman-Grant-to-step-down-at-term-end.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:40:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887586",
+   "title": "Australia communications minister: eSafety commissioner Julie Inman Grant to leave when term ends",
+   "link": "https://www.financialjuice.com/News/9887586/Australia-communications-minister-eSafety-commissioner-Julie-Inman-Grant-to-leave-when-term-ends.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:38:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887555",
+   "title": "Egypt won’t increase subsidised bread prices despite fuel cost rise: supply minister",
+   "link": "https://www.financialjuice.com/News/9887555/Egypt-wont-increase-subsidised-bread-prices-despite-fuel-cost-rise-supply-minister.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:12:59 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887554",
+   "title": "Nvidia: to review and improve some compliance policies and procedures, including speak up hotline and conflict of interest policy",
+   "link": "https://www.financialjuice.com/News/9887554/Nvidia-to-review-and-improve-some-compliance-policies-and-procedures-including-speak-up-hotline-and-conflict-of-interest-policy.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:12:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887553",
+   "title": "Nvidia plans to strengthen executive officers and senior management training on code of conduct and conflict of interest policy",
+   "link": "https://www.financialjuice.com/News/9887553/Nvidia-plans-to-strengthen-executive-officers-and-senior-management-training-on-code-of-conduct-and-conflict-of-interest-policy.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:11:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887551",
+   "title": "Nvidia: results of previous reports about Ajay Puri were not escalated to proper personnel and policy lacked clarity on escalation timing",
+   "link": "https://www.financialjuice.com/News/9887551/Nvidia-results-of-previous-reports-about-Ajay-Puri-were-not-escalated-to-proper-personnel-and-policy-lacked-clarity-on-escalation-timing.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:08:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887550",
+   "title": "Nvidia: failed to uphold effective controls over assessment and escalation of reports through speak up hotline",
+   "link": "https://www.financialjuice.com/News/9887550/Nvidia-failed-to-uphold-effective-controls-over-assessment-and-escalation-of-reports-through-speak-up-hotline.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:07:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887549",
+   "title": "Nvidia: after end of Q3 2027 through Dec. 7, $11 billion of new marketable and non-marketable investments acquired or pledged",
+   "link": "https://www.financialjuice.com/News/9887549/Nvidia-after-end-of-Q3-2027-through-Dec-7-11-billion-of-new-marketable-and-non-marketable-investments-acquired-or-pledged.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:05:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887548",
+   "title": "Nvidia: Neocloud partners experienced, may still encounter delays in fundraising and data center build-out",
+   "link": "https://www.financialjuice.com/News/9887548/Nvidia-Neocloud-partners-experienced-may-still-encounter-delays-in-fundraising-and-data-center-build-out.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:03:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887542",
+   "title": "Nvidia: agreements with certain investment-grade clients, including prolonged payment schedules, to keep impacting timing of operating cash flows",
+   "link": "https://www.financialjuice.com/News/9887542/Nvidia-agreements-with-certain-investment-grade-clients-including-prolonged-payment-schedules-to-keep-impacting-timing-of-operating-cash-flows.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:01:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887541",
+   "title": "Nvidia agrees to buy Neocloud capacity from partners if not sold to third-party customers",
+   "link": "https://www.financialjuice.com/News/9887541/Nvidia-agrees-to-buy-Neocloud-capacity-from-partners-if-not-sold-to-third-party-customers.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:01:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887540",
+   "title": "Brazil cenbank sees CPI at 3.6% in key period through 2Q 2028",
+   "link": "https://www.financialjuice.com/News/9887540/Brazil-cenbank-sees-CPI-at-36-in-key-period-through-2Q-2028.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887539",
+   "title": "Poll: 55% Say BoJ Rate Hikes Impeded if Successors to Hawkish Board Members Takata, Tamura Are Dovish; 58% See Dovish Picks Most Likely",
+   "link": "https://www.financialjuice.com/News/9887539/Poll-55-Say-BoJ-Rate-Hikes-Impeded-if-Successors-to-Hawkish-Board-Members-Takata-Tamura-Are-Dovish-58-See-Dovish-Picks-Most-Likely.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887532",
+   "title": "Poll: Bank of Japan set to lift benchmark interest rate to 1.5% this month, say all 70 economists surveyed",
+   "link": "https://www.financialjuice.com/News/9887532/Poll-Bank-of-Japan-set-to-lift-benchmark-interest-rate-to-15-this-month-say-all-70-economists-surveyed.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887531",
+   "title": "Poll: Bank of Japan set to hike rates to 1.75% by end-March 2027, say 72% of economists",
+   "link": "https://www.financialjuice.com/News/9887531/Poll-Bank-of-Japan-set-to-hike-rates-to-175-by-end-March-2027-say-72-of-economists.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887530",
+   "title": "Poll: 55% say BoJ's rate increase hindered if one or both new board members are dovish",
+   "link": "https://www.financialjuice.com/News/9887530/Poll-55-say-BoJs-rate-increase-hindered-if-one-or-both-new-board-members-are-dovish.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887529",
+   "title": "Poll: Successors of BoJ hawkish board members Takata, Tamura likely to be dovish, say 58% of economists",
+   "link": "https://www.financialjuice.com/News/9887529/Poll-Successors-of-BoJ-hawkish-board-members-Takata-Tamura-likely-to-be-dovish-say-58-of-economists.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887528",
+   "title": "Poll: Bank of Japan rates to hit 2% by end-2027, median projection shows (vs 1.75% in November poll)",
+   "link": "https://www.financialjuice.com/News/9887528/Poll-Bank-of-Japan-rates-to-hit-2-by-end-2027-median-projection-shows-vs-175-in-November-poll.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887527",
+   "title": "Nvidia: Receiving broad information requests from regulators, including China, on GPU sales, supply allocation, foundation models and partnerships $NVDA",
+   "link": "https://www.financialjuice.com/News/9887527/Nvidia-Receiving-broad-information-requests-from-regulators-including-China-on-GPU-sales-supply-allocation-foundation-models-and-partnerships-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 22:00:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887526",
+   "title": "NVIDIA made $2.4 billion in sales from Hopper exports to China $NVDA",
+   "link": "https://www.financialjuice.com/News/9887526/NVIDIA-made-24-billion-in-sales-from-Hopper-exports-to-China-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:59:35 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887525",
+   "title": "Nvidia: Annual report for FY25 shouldn't be relied upon. $NVDA",
+   "link": "https://www.financialjuice.com/News/9887525/Nvidia-Annual-report-for-FY25-shouldnt-be-relied-upon-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:57:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887524",
+   "title": "Nvidia reviewing workers' US security clearance requirements $NVDA",
+   "link": "https://www.financialjuice.com/News/9887524/Nvidia-reviewing-workers-US-security-clearance-requirements-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:54:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887523",
+   "title": "US citing Trump: Innovation must enhance cybersecurity",
+   "link": "https://www.financialjuice.com/News/9887523/US-citing-Trump-Innovation-must-enhance-cybersecurity.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:52:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887522",
+   "title": "US On AI Task Force: Vance urged industry leaders to better coordinate efforts",
+   "link": "https://www.financialjuice.com/News/9887522/US-On-AI-Task-Force-Vance-urged-industry-leaders-to-better-coordinate-efforts.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:51:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887521",
+   "title": "Nvidia Board: The White House said that there is no evidence that Huang broke laws. $NVDA",
+   "link": "https://www.financialjuice.com/News/9887521/Nvidia-Board-The-White-House-said-that-there-is-no-evidence-that-Huang-broke-laws-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:50:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887520",
+   "title": "Nvidia warns AI computing neoclouds are seeing financing delays $NVDA",
+   "link": "https://www.financialjuice.com/News/9887520/Nvidia-warns-AI-computing-neoclouds-are-seeing-financing-delays-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:50:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887519",
+   "title": "Nvidia: Our compliance measures and those of our customers and partners may not prevent or detect all instances of diversion or other noncompliance $NVDA",
+   "link": "https://www.financialjuice.com/News/9887519/Nvidia-Our-compliance-measures-and-those-of-our-customers-and-partners-may-not-prevent-or-detect-all-instances-of-diversion-or-other-noncompliance-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:49:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887501",
+   "title": "Nvidia will self-report if it violated export rules - SEC Filing $NVDA",
+   "link": "https://www.financialjuice.com/News/9887501/Nvidia-will-self-report-if-it-violated-export-rules---SEC-Filing-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:46:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887500",
+   "title": "Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
+   "link": "https://www.financialjuice.com/News/9887500/Nvidia-SEC-DOJ-Commerce-probing-matters-tied-to-Megaspeed-received-grand-jury-subpoena-on-Megaspeed-in-Dec-2025-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:46:35 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887499",
+   "title": "Nvidia: Disclosure controls were not effective $NVDA",
+   "link": "https://www.financialjuice.com/News/9887499/Nvidia-Disclosure-controls-were-not-effective-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:46:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887494",
+   "title": "New Zealand Visitor Arrivals Actual 2,810 (Forecast -, Previous 2,290 ,Revision 2,700)",
+   "link": "https://www.financialjuice.com/News/9887494/New-Zealand-Visitor-Arrivals-Actual-2810-Forecast---Previous-2290-Revision-2700.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:45:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887493",
+   "title": "New Zealand External Migration & Visitors Actual 9.7% (Forecast -, Previous 9.8%)",
+   "link": "https://www.financialjuice.com/News/9887493/New-Zealand-External-Migration--Visitors-Actual-97-Forecast---Previous-98.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:45:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887492",
+   "title": "Trump reiterates Iran pickaxe mountain threat.",
+   "link": "https://www.financialjuice.com/News/9887492/Trump-reiterates-Iran-pickaxe-mountain-threat.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:43:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887491",
+   "title": "Trump on Iran strikes: Perhaps have another one to do",
+   "link": "https://www.financialjuice.com/News/9887491/Trump-on-Iran-strikes-Perhaps-have-another-one-to-do.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:43:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887490",
+   "title": "Nvidia: Colette M. Kress to receive $250,000 cash stipend and $20 mln RSU grant for interim CEO role - SEC filing $NVDA",
+   "link": "https://www.financialjuice.com/News/9887490/Nvidia-Colette-M-Kress-to-receive-250000-cash-stipend-and-20-mln-RSU-grant-for-interim-CEO-role---SEC-filing-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:42:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887489",
+   "title": "Nvidia: Jensen Huang to receive no cash incentives or new equity awards through FY2028 - SEC filing $NVDA",
+   "link": "https://www.financialjuice.com/News/9887489/Nvidia-Jensen-Huang-to-receive-no-cash-incentives-or-new-equity-awards-through-FY2028---SEC-filing-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:41:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887488",
+   "title": "Nvidia: Jensen Huang reinstated as president and CEO; annual base salary reduced to $1 through FY2028 - SEC filing $NVDA",
+   "link": "https://www.financialjuice.com/News/9887488/Nvidia-Jensen-Huang-reinstated-as-president-and-CEO-annual-base-salary-reduced-to-1-through-FY2028---SEC-filing-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:41:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887487",
+   "title": "Nvidia - Jensen Huang resigned as president and CEO on November 11, 2026, annual base salary reduced to $1 through FY2028 - SEC Filing.",
+   "link": "https://www.financialjuice.com/News/9887487/Nvidia---Jensen-Huang-resigned-as-president-and-CEO-on-November-11-2026-annual-base-salary-reduced-to-1-through-FY2028---SEC-Filing.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:41:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887485",
+   "title": "US Intel Chief Clayton: The industry and the government should share information about cyber threats - White House Statement.",
+   "link": "https://www.financialjuice.com/News/9887485/US-Intel-Chief-Clayton-The-industry-and-the-government-should-share-information-about-cyber-threats---White-House-Statement.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:39:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887482",
+   "title": "Trump joined white house al task force meeting to discuss cybersecurity, AI on Wednesday - White House Statement",
+   "link": "https://www.financialjuice.com/News/9887482/Trump-joined-white-house-al-task-force-meeting-to-discuss-cybersecurity-AI-on-Wednesday---White-House-Statement.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:33:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887479",
+   "title": "US CPI Prep: Less than a Day Post-Hike, Focus on Core MoM - FJElite",
+   "link": "https://www.financialjuice.com/News/9887479/US-CPI-Prep-Less-than-a-Day-Post-Hike-Focus-on-Core-MoM---FJElite.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:32:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887478",
+   "title": "US November CPI Crib Sheet - FJElite",
+   "link": "https://www.financialjuice.com/News/9887478/US-November-CPI-Crib-Sheet---FJElite.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:32:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887460",
+   "title": "House passes bill to ban Chinese cars from US - House clerk",
+   "link": "https://www.financialjuice.com/News/9887460/House-passes-bill-to-ban-Chinese-cars-from-US---House-clerk.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:30:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887458",
+   "title": "The Tokyo Stock Exchange is considering extending its trading hours to counter the US move towards 23-hour trading - Nikkei",
+   "link": "https://www.financialjuice.com/News/9887458/The-Tokyo-Stock-Exchange-is-considering-extending-its-trading-hours-to-counter-the-US-move-towards-23-hour-trading---Nikkei-.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:28:50 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887457",
+   "title": "Trump: With one swipe of my pen, ending their dependency on us, they would be elite no longer - Truth Social",
+   "link": "https://www.financialjuice.com/News/9887457/Trump-With-one-swipe-of-my-pen-ending-their-dependency-on-us-they-would-be-elite-no-longer---Truth-Social-.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:26:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887456",
+   "title": "Trump: The US should pay lowest interest rate in world because it keeps many countries solvent and even brings them to elite status - Truth Social",
+   "link": "https://www.financialjuice.com/News/9887456/Trump-The-US-should-pay-lowest-interest-rate-in-world-because-it-keeps-many-countries-solvent-and-even-brings-them-to-elite-status---Truth-Social.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:26:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887443",
+   "title": "$AVGO Broadcom Q4 Earnings & Q1 Guidance",
+   "link": "https://www.financialjuice.com/News/9887443/AVGO-Broadcom-Q4-Earnings--Q1-Guidance.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 21:16:22 GMT",
+   "desc": "&nbsp;Adjusted EPS $3.91, est. $3.85 &nbsp;Adjusted Net Revenue $35.44B, est. $34.91B &nbsp;Semiconductor Solutions Revenue $26.53B, est. $26.12B &nbsp;AI Semiconductor Revenue $22.3B, est. $21.72B &nbsp;Raises Quarterly Dividend 11% Q/Q to $0.72/share &nbsp;Sees Q1 Revenue ~$38.7B, est. $37.59B &nbsp;Sees Q1 AI Semiconductor Revenue $26B, est. $24.67B &nbsp;Sees FY2027 Adjusted Operating Income at ~66% of projected Revenue"
+  },
+  {
+   "id": "9887419",
+   "title": "MOC Imbalance",
+   "link": "https://www.financialjuice.com/News/9887419/MOC-Imbalance.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:50:30 GMT",
+   "desc": "S&amp;P 500: +919 mln Nasdaq 100: +559 mln Dow 30: +597 mln Mag 7: +436 mln"
+  },
+  {
+   "id": "9887404",
+   "title": "GM CEO Barra wrote letter in support of China car ban bill $GM",
+   "link": "https://www.financialjuice.com/News/9887404/GM-CEO-Barra-wrote-letter-in-support-of-China-car-ban-bill-GM.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:35:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887379",
+   "title": "Fed Chair Warsh ends news conference",
+   "link": "https://www.financialjuice.com/News/9887379/Fed-Chair-Warsh-ends-news-conference.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:09:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887378",
+   "title": "Fed's Chair Warsh: Likely to have a series of public conferences on task forces",
+   "link": "https://www.financialjuice.com/News/9887378/Feds-Chair-Warsh-Likely-to-have-a-series-of-public-conferences-on-task-forces.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:09:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887377",
+   "title": "Fed's Chair Warsh: at January FOMC one of task forces will report their findings",
+   "link": "https://www.financialjuice.com/News/9887377/Feds-Chair-Warsh-at-January-FOMC-one-of-task-forces-will-report-their-findings.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:09:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887376",
+   "title": "Fed Chair Warsh: Expects changes in communications in 2027 when asked about holding news conferences next year; changes won't be done without advance notice",
+   "link": "https://www.financialjuice.com/News/9887376/Fed-Chair-Warsh-Expects-changes-in-communications-in-2027-when-asked-about-holding-news-conferences-next-year-changes-wont-be-done-without-advance-notice.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:08:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887375",
+   "title": "Fed's Chair warns: Monetary policy is helping bring inflation down",
+   "link": "https://www.financialjuice.com/News/9887375/Feds-Chair-warns-Monetary-policy-is-helping-bring-inflation-down.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:07:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887374",
+   "title": "Fed Chair Warsh: Feel pretty comfortable about the state of the labor market",
+   "link": "https://www.financialjuice.com/News/9887374/Fed-Chair-Warsh-Feel-pretty-comfortable-about-the-state-of-the-labor-market.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:06:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887373",
+   "title": "Fed Chair Warsh: Rising job postings suggest some churn could be coming",
+   "link": "https://www.financialjuice.com/News/9887373/Fed-Chair-Warsh-Rising-job-postings-suggest-some-churn-could-be-coming.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:05:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887372",
+   "title": "OpenAI & Moonshot partner to introduce earlier interventions",
+   "link": "https://www.financialjuice.com/News/9887372/OpenAI--Moonshot-partner-to-introduce-earlier-interventions.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:05:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887371",
+   "title": "Fed Chair Warsh: Jobless claims are the best indicator of the labor market",
+   "link": "https://www.financialjuice.com/News/9887371/Fed-Chair-Warsh-Jobless-claims-are-the-best-indicator-of-the-labor-market.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:05:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887370",
+   "title": "Fed's Chair Walsh: Impressed by the deliberation at the FOMC table",
+   "link": "https://www.financialjuice.com/News/9887370/Feds-Chair-Walsh-Impressed-by-the-deliberation-at-the-FOMC-table.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:03:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887365",
+   "title": "Fed Chair Warsh: We just had a good family fight",
+   "link": "https://www.financialjuice.com/News/9887365/Fed-Chair-Warsh-We-just-had-a-good-family-fight.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:03:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887360",
+   "title": "Fed Chair Warsh: See pretty tight conditions for a subset of data centers",
+   "link": "https://www.financialjuice.com/News/9887360/Fed-Chair-Warsh-See-pretty-tight-conditions-for-a-subset-of-data-centers.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 20:01:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887354",
+   "title": "Fed Chair Warsh: Housing market is strained",
+   "link": "https://www.financialjuice.com/News/9887354/Fed-Chair-Warsh-Housing-market-is-strained.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:59:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887353",
+   "title": "Fed's Chair Warsh: US economic growth is on a very strong trajectory now",
+   "link": "https://www.financialjuice.com/News/9887353/Feds-Chair-Warsh-US-economic-growth-is-on-a-very-strong-trajectory-now.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:59:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887352",
+   "title": "Fed Chair Warsh: Inflation doesn't look as good and that's what we're focused on",
+   "link": "https://www.financialjuice.com/News/9887352/Fed-Chair-Warsh-Inflation-doesnt-look-as-good-and-thats-what-were-focused-on.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:58:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887351",
+   "title": "Fed Chair Warsh: There is a positive supply shock affecting the US economy",
+   "link": "https://www.financialjuice.com/News/9887351/Fed-Chair-Warsh-There-is-a-positive-supply-shock-affecting-the-US-economy.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:57:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887350",
+   "title": "Fed Chair Warsh: Productivity has been moving up, expect that trend to continue",
+   "link": "https://www.financialjuice.com/News/9887350/Fed-Chair-Warsh-Productivity-has-been-moving-up-expect-that-trend-to-continue.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:57:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887349",
+   "title": "Fed Chair Warsh: Inflation is from a mix of shocks and past policy decisions",
+   "link": "https://www.financialjuice.com/News/9887349/Fed-Chair-Warsh-Inflation-is-from-a-mix-of-shocks-and-past-policy-decisions.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:56:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887348",
+   "title": "Fed's Chair Warsh: Don't think inflation has gotten worse since I arrived",
+   "link": "https://www.financialjuice.com/News/9887348/Feds-Chair-Warsh-Dont-think-inflation-has-gotten-worse-since-I-arrived.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:56:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887347",
+   "title": "Fed Chair Warsh: A lot of confidence in the judgment of BoJ's Ueda",
+   "link": "https://www.financialjuice.com/News/9887347/Fed-Chair-Warsh-A-lot-of-confidence-in-the-judgment-of-BoJs-Ueda.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:51:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887346",
+   "title": "Fed's Chair Warsh: trend going into today showed further action was needed",
+   "link": "https://www.financialjuice.com/News/9887346/Feds-Chair-Warsh-trend-going-into-today-showed-further-action-was-needed.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:50:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887345",
+   "title": "Fed Chair Warsh: Last six weeks turned out to be pretty information-rich",
+   "link": "https://www.financialjuice.com/News/9887345/Fed-Chair-Warsh-Last-six-weeks-turned-out-to-be-pretty-information-rich.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:49:30 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887344",
+   "title": "Fed's Chair Warsh: But look at financial conditions with a much broader measure than the equity markets,",
+   "link": "https://www.financialjuice.com/News/9887344/Feds-Chair-Warsh-But-look-at-financial-conditions-with-a-much-broader-measure-than-the-equity-markets.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:48:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887343",
+   "title": "Fed Chair Warsh: Don't want to say that the equity markets are irrelevant; they affect wealth, confidence and consumption",
+   "link": "https://www.financialjuice.com/News/9887343/Fed-Chair-Warsh-Dont-want-to-say-that-the-equity-markets-are-irrelevant-they-affect-wealth-confidence-and-consumption.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:48:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887338",
+   "title": "Brent crude futures settle at $89.70/bbl, down $1.05, 1.16%",
+   "link": "https://www.financialjuice.com/News/9887338/Brent-crude-futures-settle-at-8970bbl-down-105-116.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:47:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887337",
+   "title": "Fed's Chair Warsh: I personally am happy to engage with the president",
+   "link": "https://www.financialjuice.com/News/9887337/Feds-Chair-Warsh-I-personally-am-happy-to-engage-with-the-president.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:46:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887336",
+   "title": "Fed's Chair Warsh: I periodically have discussions with the president",
+   "link": "https://www.financialjuice.com/News/9887336/Feds-Chair-Warsh-I-periodically-have-discussions-with-the-president.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:45:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887334",
+   "title": "Fed Chair Warsh: Haven't over-read signals from recent labor readings",
+   "link": "https://www.financialjuice.com/News/9887334/Fed-Chair-Warsh-Havent-over-read-signals-from-recent-labor-readings.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:44:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887333",
+   "title": "Fed Chair Warsh: Prepared to do what we have to about inflation",
+   "link": "https://www.financialjuice.com/News/9887333/Fed-Chair-Warsh-Prepared-to-do-what-we-have-to-about-inflation.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:44:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887332",
+   "title": "US 2-year yield exceeds 5-year for first time since July 2025",
+   "link": "https://www.financialjuice.com/News/9887332/US-2-year-yield-exceeds-5-year-for-first-time-since-July-2025.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:44:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887331",
+   "title": "Fed's Chair Warsh: Economy strong, labor markets largely in balance",
+   "link": "https://www.financialjuice.com/News/9887331/Feds-Chair-Warsh-Economy-strong-labor-markets-largely-in-balance.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:43:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9887330",
+   "title": "Fed Chair Warsh: Would say it's wrong that the Fed is behind the curve",
+   "link": "https://www.financialjuice.com/News/9887330/Fed-Chair-Warsh-Would-say-its-wrong-that-the-Fed-is-behind-the-curve.aspx?xy=rss",
+   "pubDate": "Wed, 09 Dec 2026 19:43:33 GMT",
+   "desc": ""
+  },
   {
    "id": "9886789",
    "title": "ASML's Reyn: China market access important for tech leadership.",
@@ -139300,706 +140000,6 @@
    "title": "Trump: Want retail gasoline prices to come down.",
    "link": "https://www.financialjuice.com/News/9747281/Trump-Want-retail-gasoline-prices-to-come-down.aspx?xy=rss",
    "pubDate": "Wed, 02 Sep 2026 18:24:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747280",
-   "title": "Trump: brought up price gouging to oil execs yesterday.",
-   "link": "https://www.financialjuice.com/News/9747280/Trump-brought-up-price-gouging-to-oil-execs-yesterday.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:23:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747279",
-   "title": "Trump on Iran war: Don't think it'll be much longer.",
-   "link": "https://www.financialjuice.com/News/9747279/Trump-on-Iran-war-Dont-think-itll-be-much-longer.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:22:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747278",
-   "title": "Trump: Prepared to do another attack on Iran.",
-   "link": "https://www.financialjuice.com/News/9747278/Trump-Prepared-to-do-another-attack-on-Iran.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:21:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747277",
-   "title": "Trump on Iran: Iran was trying to rebuild radar and missile systems; we took it out.",
-   "link": "https://www.financialjuice.com/News/9747277/Trump-on-Iran-Iran-was-trying-to-rebuild-radar-and-missile-systems-we-took-it-out.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:20:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747276",
-   "title": "Trump: controlling the Hormuz Strait.",
-   "link": "https://www.financialjuice.com/News/9747276/Trump-controlling-the-Hormuz-Strait.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:19:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747275",
-   "title": "Trump on Iran: Renewed campaign against Iran won't continue for too long.",
-   "link": "https://www.financialjuice.com/News/9747275/Trump-on-Iran-Renewed-campaign-against-Iran-wont-continue-for-too-long.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:19:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747274",
-   "title": "Trump: Oil prices will come down.",
-   "link": "https://www.financialjuice.com/News/9747274/Trump-Oil-prices-will-come-down.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:19:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747270",
-   "title": "Trump: Canada is tougher to deal with than China or Vietnam.",
-   "link": "https://www.financialjuice.com/News/9747270/Trump-Canada-is-tougher-to-deal-with-than-China-or-Vietnam.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:16:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747262",
-   "title": "Trump: Canada has felt emboldened.",
-   "link": "https://www.financialjuice.com/News/9747262/Trump-Canada-has-felt-emboldened.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:16:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747257",
-   "title": "Trump on Canada: Has been ripping us off for decades",
-   "link": "https://www.financialjuice.com/News/9747257/Trump-on-Canada-Has-been-ripping-us-off-for-decades.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:13:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747256",
-   "title": "Trump on Iran: Regime getting weaker by the day.",
-   "link": "https://www.financialjuice.com/News/9747256/Trump-on-Iran-Regime-getting-weaker-by-the-day.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:11:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747255",
-   "title": "Trump: Have very productive things to talk about with Xi.",
-   "link": "https://www.financialjuice.com/News/9747255/Trump-Have-very-productive-things-to-talk-about-with-Xi.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:06:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747244",
-   "title": "Fed Beige Book: Prices increased moderately in eight districts, with two districts reporting modest increases, one slight increase, and one robust increase.",
-   "link": "https://www.financialjuice.com/News/9747244/Fed-Beige-Book-Prices-increased-moderately-in-eight-districts-with-two-districts-reporting-modest-increases-one-slight-increase-and-one-robust-increase.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:01:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747242",
-   "title": "Fed Beige Book: Employment rose very slightly overall, with three districts showing modest gains in employment, four reporting slight gains, and five districts experiencing no change.",
-   "link": "https://www.financialjuice.com/News/9747242/Fed-Beige-Book-Employment-rose-very-slightly-overall-with-three-districts-showing-modest-gains-in-employment-four-reporting-slight-gains-and-five-districts-experiencing-no-change.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:00:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747241",
-   "title": "Fed Beige Book: The general outlook for the coming months was positive, but sentiment was mixed across sectors, with contacts reporting heightened uncertainty surrounding the effects of higher energy prices.",
-   "link": "https://www.financialjuice.com/News/9747241/Fed-Beige-Book-The-general-outlook-for-the-coming-months-was-positive-but-sentiment-was-mixed-across-sectors-with-contacts-reporting-heightened-uncertainty-surrounding-the-effects-of-higher-energy-prices.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:00:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747240",
-   "title": "Fed Beige Book: Economic activity increased modestly since early July.",
-   "link": "https://www.financialjuice.com/News/9747240/Fed-Beige-Book-Economic-activity-increased-modestly-since-early-July.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 18:00:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747235",
-   "title": "US Treasury Secretary Bessent concludes Q&A at Charlotte Economics Club.",
-   "link": "https://www.financialjuice.com/News/9747235/US-Treasury-Secretary-Bessent-concludes-QA-at-Charlotte-Economics-Club.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:55:22 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747234",
-   "title": "US Commerce Secretary Lutnick ends remarks on Bloomberg TV.",
-   "link": "https://www.financialjuice.com/News/9747234/US-Commerce-Secretary-Lutnick-ends-remarks-on-Bloomberg-TV.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:49:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747233",
-   "title": "Trump Meets with US Travel Executives - WATCH LIVE",
-   "link": "https://www.financialjuice.com/News/9747233/Trump-Meets-with-US-Travel-Executives---WATCH-LIVE.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:48:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747227",
-   "title": "US Treasury Secretary Bessent: I know what the Japanese are planning on doing.",
-   "link": "https://www.financialjuice.com/News/9747227/US-Treasury-Secretary-Bessent-I-know-what-the-Japanese-are-planning-on-doing.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:45:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747222",
-   "title": "US Commerce Secretary Lutnick: Chip tariffs aimed at boosting US chip output.",
-   "link": "https://www.financialjuice.com/News/9747222/US-Commerce-Secretary-Lutnick-Chip-tariffs-aimed-at-boosting-US-chip-output.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:44:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747221",
-   "title": "US Commerce Secretary Lutnick: Chinese open-source studying from American AI.",
-   "link": "https://www.financialjuice.com/News/9747221/US-Commerce-Secretary-Lutnick-Chinese-open-source-studying-from-American-AI.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:40:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747220",
-   "title": "US Commerce Secretary Lutnick: Met with Chinese counterpart on data centers.",
-   "link": "https://www.financialjuice.com/News/9747220/US-Commerce-Secretary-Lutnick-Met-with-Chinese-counterpart-on-data-centers.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:39:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747219",
-   "title": "US Treasury Secretary Bessent: The UK logical place for the AI boom but is unwilling to invest in energy.",
-   "link": "https://www.financialjuice.com/News/9747219/US-Treasury-Secretary-Bessent-The-UK-logical-place-for-the-AI-boom-but-is-unwilling-to-invest-in-energy.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:38:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747218",
-   "title": "US Commerce Secretary Lutnick speaks on Bloomberg TV",
-   "link": "https://www.financialjuice.com/News/9747218/US-Commerce-Secretary-Lutnick-speaks-on-Bloomberg-TV-.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:36:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747198",
-   "title": "US Treasury Secretary Bessent: The US AI industry has done a terrible job of explaining itself.",
-   "link": "https://www.financialjuice.com/News/9747198/US-Treasury-Secretary-Bessent-The-US-AI-industry-has-done-a-terrible-job-of-explaining-itself.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:26:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747197",
-   "title": "US Treasury Secretary Bessent: The Chinese are right behind us on AI.",
-   "link": "https://www.financialjuice.com/News/9747197/US-Treasury-Secretary-Bessent-The-Chinese-are-right-behind-us-on-AI.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:25:38 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747196",
-   "title": "US Treasury Secretary Bessent: AI firms have been tone deaf to communities.",
-   "link": "https://www.financialjuice.com/News/9747196/US-Treasury-Secretary-Bessent-AI-firms-have-been-tone-deaf-to-communities.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:25:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747195",
-   "title": "White House: The barrels from the Venezuela deal could hit reserves in the US in November.",
-   "link": "https://www.financialjuice.com/News/9747195/White-House-The-barrels-from-the-Venezuela-deal-could-hit-reserves-in-the-US-in-November.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:24:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747194",
-   "title": "We'll get the tariffs back in again.",
-   "link": "https://www.financialjuice.com/News/9747194/Well-get-the-tariffs-back-in-again.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:22:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747193",
-   "title": "US Treasury Secretary Bessent: Budget gap rose this year due to $70b tariff refunds.",
-   "link": "https://www.financialjuice.com/News/9747193/US-Treasury-Secretary-Bessent-Budget-gap-rose-this-year-due-to-70b-tariff-refunds.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:22:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747192",
-   "title": "US Treasury Secretary Bessent: We're working to get our budget deficit-to-GDP down.",
-   "link": "https://www.financialjuice.com/News/9747192/US-Treasury-Secretary-Bessent-Were-working-to-get-our-budget-deficit-to-GDP-down.aspx",
-   "pubDate": "Wed, 02 Sep 2026 17:21:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747191",
-   "title": "US Treasury Secretary Bessent: China engages in financial repression on its savers.",
-   "link": "https://www.financialjuice.com/News/9747191/US-Treasury-Secretary-Bessent-China-engages-in-financial-repression-on-its-savers.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:19:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747174",
-   "title": "OpenAI's Altman: I am optimistic that the downsides of AI can be mitigated.",
-   "link": "https://www.financialjuice.com/News/9747174/OpenAIs-Altman-I-am-optimistic-that-the-downsides-of-AI-can-be-mitigated-.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 17:15:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747157",
-   "title": "OpenAI's Altman: AI will be the greatest boom in business the world has seen.",
-   "link": "https://www.financialjuice.com/News/9747157/OpenAIs-Altman-AI-will-be-the-greatest-boom-in-business-the-world-has-seen.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 16:52:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747142",
-   "title": "Chevron and the Venezuelan government sign an oil deal, a bonus venture deal in the Orinoco Belt. $CVX",
-   "link": "https://www.financialjuice.com/News/9747142/Chevron-and-the-Venezuelan-government-sign-an-oil-deal-a-bonus-venture-deal-in-the-Orinoco-Belt-CVX.aspx",
-   "pubDate": "Wed, 02 Sep 2026 16:34:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747106",
-   "title": "US Commerce Secretary Lutnick: Anthropic is back on the right side with the Trump administration - Axios.",
-   "link": "https://www.financialjuice.com/News/9747106/US-Commerce-Secretary-Lutnick-Anthropic-is-back-on-the-right-side-with-the-Trump-administration---Axios.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 16:11:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747078",
-   "title": "Google launches the Gemini 3.8 Flash reasoning model.",
-   "link": "https://www.financialjuice.com/News/9747078/Google-launches-the-Gemini-38-Flash-reasoning-model.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 15:43:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747077",
-   "title": "Google launches the Fairwind Program for cyber defense. $GOOGL",
-   "link": "https://www.financialjuice.com/News/9747077/Google-launches-the-Fairwind-Program-for-cyber-defense-GOOGL.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 15:43:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747049",
-   "title": "Trump: Now that we have the Strait under US control, should we change the name of the Hormuz Strait to the Trump Strait??? - Truth Social.",
-   "link": "https://www.financialjuice.com/News/9747049/Trump-Now-that-we-have-the-Strait-under-US-control-should-we-change-the-name-of-the-Hormuz-Strait-to-the-Trump-Strait---Truth-Social.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 15:24:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747038",
-   "title": "BoC's Gov. Macklem's press conference ends.",
-   "link": "https://www.financialjuice.com/News/9747038/BoCs-Gov-Macklems-press-conference-ends.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 15:11:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747036",
-   "title": "BoC's Gov. Macklem: If monetary policy doesn't do what it needs to do to achieve its objectives, markets will reprice.",
-   "link": "https://www.financialjuice.com/News/9747036/BoCs-Gov-Macklem-If-monetary-policy-doesnt-do-what-it-needs-to-do-to-achieve-its-objectives-markets-will-reprice.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 15:08:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747035",
-   "title": "BoC's Gov. Macklem: Multiple rate increases could be needed if we felt inflation is a problem.",
-   "link": "https://www.financialjuice.com/News/9747035/BoCs-Gov-Macklem-Multiple-rate-increases-could-be-needed-if-we-felt-inflation-is-a-problem.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 15:04:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747008",
-   "title": "BoC's Senior Dep. Gov. Rogers: What we see happening right now is a repricing of risk, not a situation where liquidity is drying up.",
-   "link": "https://www.financialjuice.com/News/9747008/BoCs-Senior-Dep-Gov-Rogers-What-we-see-happening-right-now-is-a-repricing-of-risk-not-a-situation-where-liquidity-is-drying-up.aspx",
-   "pubDate": "Wed, 02 Sep 2026 14:58:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747007",
-   "title": "BoC's Senior Dep. Gov. Rogers: It is important to distinguish between volatility and dysfunction or instability.",
-   "link": "https://www.financialjuice.com/News/9747007/BoCs-Senior-Dep-Gov-Rogers-It-is-important-to-distinguish-between-volatility-and-dysfunction-or-instability.aspx",
-   "pubDate": "Wed, 02 Sep 2026 14:58:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747006",
-   "title": "BoC's Gov. Macklem: We are seeing some spillover of global bond yields into Canada, we will take that into account.",
-   "link": "https://www.financialjuice.com/News/9747006/BoCs-Gov-Macklem-We-are-seeing-some-spillover-of-global-bond-yields-into-Canada-we-will-take-that-into-account.aspx",
-   "pubDate": "Wed, 02 Sep 2026 14:57:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747005",
-   "title": "BoC's Gov. Macklem: The central banks' tolerance for higher inflation is limited.",
-   "link": "https://www.financialjuice.com/News/9747005/BoCs-Gov-Macklem-The-central-banks-tolerance-for-higher-inflation-is-limited.aspx",
-   "pubDate": "Wed, 02 Sep 2026 14:56:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747004",
-   "title": "BoC's Gov. Macklem: The recent bond rout shows more than one thing happening at once.",
-   "link": "https://www.financialjuice.com/News/9747004/BoCs-Gov-Macklem-The-recent-bond-rout-shows-more-than-one-thing-happening-at-once.aspx",
-   "pubDate": "Wed, 02 Sep 2026 14:55:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9747003",
-   "title": "BoC's Gov. Macklem: Where we go on rates is really going to be guided by our inflation forecasts and risks around that.",
-   "link": "https://www.financialjuice.com/News/9747003/BoCs-Gov-Macklem-Where-we-go-on-rates-is-really-going-to-be-guided-by-our-inflation-forecasts-and-risks-around-that.aspx",
-   "pubDate": "Wed, 02 Sep 2026 14:48:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746997",
-   "title": "BoC's Gov. Macklem: Elevated energy prices are a bigger inflation risk.",
-   "link": "https://www.financialjuice.com/News/9746997/BoCs-Gov-Macklem-Elevated-energy-prices-are-a-bigger-inflation-risk.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:46:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746989",
-   "title": "US Secretary of State Rubio ends remarks to Fox Radio.",
-   "link": "https://www.financialjuice.com/News/9746989/US-Secretary-of-State-Rubio-ends-remarks-to-Fox-Radio.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:44:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746988",
-   "title": "BoC's Gov. Macklem: Risks are shifting, and we are prepared to adjust monetary policy as needed.",
-   "link": "https://www.financialjuice.com/News/9746988/BoCs-Gov-Macklem-Risks-are-shifting-and-we-are-prepared-to-adjust-monetary-policy-as-needed.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:44:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746986",
-   "title": "BoC's Gov. Macklem: Inflation is very concentrated in gasoline and oil prices. There is no clear end to it in sight.",
-   "link": "https://www.financialjuice.com/News/9746986/BoCs-Gov-Macklem-Inflation-is-very-concentrated-in-gasoline-and-oil-prices-There-is-no-clear-end-to-it-in-sight.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:42:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746985",
-   "title": "BoC's Gov. Macklem: Inflation is too high.",
-   "link": "https://www.financialjuice.com/News/9746985/BoCs-Gov-Macklem-Inflation-is-too-high.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:41:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746978",
-   "title": "BoC Press Conference w/ Gov. Macklem",
-   "link": "https://www.financialjuice.com/News/9746978/BoC-Press-Conference-w-Gov-Macklem.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:31:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746960",
-   "title": "EIA Crude Cushing Inventories  Actual 0.080M (Forecast -, Previous 1.176M)",
-   "link": "https://www.financialjuice.com/News/9746960/EIA-Crude-Cushing-Inventories--Actual-0080M-Forecast---Previous-1176M.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:30:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746959",
-   "title": "EIA Crude Oil Inventories Actual -4.45M (Forecast 0.06M, Previous 0.095M)",
-   "link": "https://www.financialjuice.com/News/9746959/EIA-Crude-Oil-Inventories-Actual--445M-Forecast-006M-Previous-0095M.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:30:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746958",
-   "title": "EIA Gasoline Inventories Actual -1.173M (Forecast -1.6M, Previous -2.536M)",
-   "link": "https://www.financialjuice.com/News/9746958/EIA-Gasoline-Inventories-Actual--1173M-Forecast--16M-Previous--2536M.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:30:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746957",
-   "title": "EIA Distillate Inventories Actual 0.796M (Forecast -1.5M, Previous -2.228M)",
-   "link": "https://www.financialjuice.com/News/9746957/EIA-Distillate-Inventories-Actual-0796M-Forecast--15M-Previous--2228M.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:30:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746956",
-   "title": "US Secretary of State Rubio: If there's no deal, there will be consequences for Canada.",
-   "link": "https://www.financialjuice.com/News/9746956/US-Secretary-of-State-Rubio-If-theres-no-deal-there-will-be-consequences-for-Canada.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:26:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746955",
-   "title": "US Secretary of State Rubio: I hope we can get back to the original deal with Canada.",
-   "link": "https://www.financialjuice.com/News/9746955/US-Secretary-of-State-Rubio-I-hope-we-can-get-back-to-the-original-deal-with-Canada.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:26:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746954",
-   "title": "US Secretary of State Rubio: The US is now negotiating a license with Ukraine on Patriots.",
-   "link": "https://www.financialjuice.com/News/9746954/US-Secretary-of-State-Rubio-The-US-is-now-negotiating-a-license-with-Ukraine-on-Patriots.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:20:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746953",
-   "title": "Crypto Fear and Greed Index: 63/100 = Greed",
-   "link": "https://www.financialjuice.com/News/9746953/Crypto-Fear-and-Greed-Index-63100--Greed.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:18:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746952",
-   "title": "Fear and Greed Index: 35/100 = Fear",
-   "link": "https://www.financialjuice.com/News/9746952/Fear-and-Greed-Index-35100--Fear.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:18:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746931",
-   "title": "Russia’s Deputy PM Novak: OPEC+ ministers will discuss the market situation and compliance with the agreement at their meeting on Sunday - IFX.",
-   "link": "https://www.financialjuice.com/News/9746931/Russias-Deputy-PM-Novak-OPEC-ministers-will-discuss-the-market-situation-and-compliance-with-the-agreement-at-their-meeting-on-Sunday---IFX.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:11:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746930",
-   "title": "Russia’s Deputy PM Novak: We are seeing a recovery in oil demand - IFX.",
-   "link": "https://www.financialjuice.com/News/9746930/Russias-Deputy-PM-Novak-We-are-seeing-a-recovery-in-oil-demand---IFX.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:11:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746929",
-   "title": "Russia’s Deputy PM Novak: Talk of OPEC+ quota cuts is not happening right now, there is a shortage in the market - IFX.",
-   "link": "https://www.financialjuice.com/News/9746929/Russias-Deputy-PM-Novak-Talk-of-OPEC-quota-cuts-is-not-happening-right-now-there-is-a-shortage-in-the-market---IFX.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:11:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746928",
-   "title": "Chevron: Strait of Hormuz flows help buy time for oil supply. $CVX",
-   "link": "https://www.financialjuice.com/News/9746928/Chevron-Strait-of-Hormuz-flows-help-buy-time-for-oil-supply-CVX.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:04:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746927",
-   "title": "The OPEC+ meeting on Sunday will not make any oil output policy decision, and will focus on discussing the market - Three Sources.",
-   "link": "https://www.financialjuice.com/News/9746927/The-OPEC-meeting-on-Sunday-will-not-make-any-oil-output-policy-decision-and-will-focus-on-discussing-the-market---Three-Sources.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:03:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746913",
-   "title": "Iran Border Guards seize a vessel with 382,000 litres of smuggled fuel in the northern gulf, and detain 11 foreign suspects - Iranian State Media.",
-   "link": "https://www.financialjuice.com/News/9746913/Iran-Border-Guards-seize-a-vessel-with-382000-litres-of-smuggled-fuel-in-the-northern-gulf-and-detain-11-foreign-suspects---Iranian-State-Media.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:00:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746910",
-   "title": "US Durable Goods Revised Actual 1.1% (Forecast 1.1%, Previous 1.1%)",
-   "link": "https://www.financialjuice.com/News/9746910/US-Durable-Goods-Revised-Actual-11-Forecast-11-Previous-11.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746909",
-   "title": "US Core Durable Goods Revised Actual 0.4% (Forecast 0.4%, Previous 0.4%, Revised -0.1%)",
-   "link": "https://www.financialjuice.com/News/9746909/US-Core-Durable-Goods-Revised-Actual-04-Forecast-04-Previous-04-Revised--01.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:00:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746908",
-   "title": "US Factory Orders MoM Actual 0.9% (Forecast 0.7%, Previous -0.3%, Revised -0.2%)",
-   "link": "https://www.financialjuice.com/News/9746908/US-Factory-Orders-MoM-Actual-09-Forecast-07-Previous--03-Revised--02.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 14:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746907",
-   "title": "Chevron sees billions of barrels of Venezuela's oil resources. $CVX",
-   "link": "https://www.financialjuice.com/News/9746907/Chevron-sees-billions-of-barrels-of-Venezuelas-oil-resources-CVX.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:59:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746905",
-   "title": "BoC's Gov. Macklem: Trade uncertainty could delay investment and hiring.",
-   "link": "https://www.financialjuice.com/News/9746905/BoCs-Gov-Macklem-Trade-uncertainty-could-delay-investment-and-hiring.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:55:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746904",
-   "title": "Canadian Swap Market prices in a roughly 75% chance of a BoC rate hike this year, up from 64% before the policy announcement.",
-   "link": "https://www.financialjuice.com/News/9746904/Canadian-Swap-Market-prices-in-a-roughly-75-chance-of-a-BoC-rate-hike-this-year-up-from-64-before-the-policy-announcement.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:55:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746903",
-   "title": "BoC's Gov. Macklem: New US tariffs won't have a large impact on the economy.",
-   "link": "https://www.financialjuice.com/News/9746903/BoCs-Gov-Macklem-New-US-tariffs-wont-have-a-large-impact-on-the-economy.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:55:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746902",
-   "title": "BoC's Gov. Macklem: The BoC sees limited evidence of spreading price pressures.",
-   "link": "https://www.financialjuice.com/News/9746902/BoCs-Gov-Macklem-The-BoC-sees-limited-evidence-of-spreading-price-pressures.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:52:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746900",
-   "title": "BoC's Gov. Macklem: If the tariffs remain in place, they will hit targeted sectors hard, but we don't expect them to have a large direct impact on the overall level of economic activity.",
-   "link": "https://www.financialjuice.com/News/9746900/BoCs-Gov-Macklem-If-the-tariffs-remain-in-place-they-will-hit-targeted-sectors-hard-but-we-dont-expect-them-to-have-a-large-direct-impact-on-the-overall-level-of-economic-activity.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:50:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746899",
-   "title": "Russia’s Deputy PM Novak: Russia is importing gasoline, diesel, and jet fuel - Tass.",
-   "link": "https://www.financialjuice.com/News/9746899/Russias-Deputy-PM-Novak-Russia-is-importing-gasoline-diesel-and-jet-fuel---Tass.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:49:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746898",
-   "title": "BoC's Gov. Macklem: We are prepared to adjust monetary policy as needed.",
-   "link": "https://www.financialjuice.com/News/9746898/BoCs-Gov-Macklem-We-are-prepared-to-adjust-monetary-policy-as-needed.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:48:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746897",
-   "title": "BoC's Gov. Macklem: Ongoing conflict in the Middle East is keeping energy prices higher for longer and is increasing the upside risks to the outlook for inflation.",
-   "link": "https://www.financialjuice.com/News/9746897/BoCs-Gov-Macklem-Ongoing-conflict-in-the-Middle-East-is-keeping-energy-prices-higher-for-longer-and-is-increasing-the-upside-risks-to-the-outlook-for-inflation.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:47:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746896",
-   "title": "BoC's Gov. Macklem: Uncertainty about the sustainability of the economic rebound has increased with new US trade actions.",
-   "link": "https://www.financialjuice.com/News/9746896/BoCs-Gov-Macklem-Uncertainty-about-the-sustainability-of-the-economic-rebound-has-increased-with-new-US-trade-actions.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:47:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746895",
-   "title": "BoC: The economy and inflation arfe evolving as forecast in the July MPR.",
-   "link": "https://www.financialjuice.com/News/9746895/BoC-The-economy-and-inflation-arfe-evolving-as-forecast-in-the-July-MPR.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:47:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746894",
-   "title": "BoC: Demand for labour remains subdued, and indicators point to continued excess supply in the economy.",
-   "link": "https://www.financialjuice.com/News/9746894/BoC-Demand-for-labour-remains-subdued-and-indicators-point-to-continued-excess-supply-in-the-economy.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:46:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746893",
-   "title": "BoC: New tariffs make growth prospects more uncertain.",
-   "link": "https://www.financialjuice.com/News/9746893/BoC-New-tariffs-make-growth-prospects-more-uncertain.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:46:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746889",
-   "title": "BoC: The Middle East conflict and US tariffs situations remain fluid.",
-   "link": "https://www.financialjuice.com/News/9746889/BoC-The-Middle-East-conflict-and-US-tariffs-situations-remain-fluid.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:46:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746874",
-   "title": "BoC: Upside risks to inflation have increased.",
-   "link": "https://www.financialjuice.com/News/9746874/BoC-Upside-risks-to-inflation-have-increased.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:45:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746860",
-   "title": "BoC Rate Decision Actual 2.25% (Forecast 2.25%, Previous 2.25%)",
-   "link": "https://www.financialjuice.com/News/9746860/BoC-Rate-Decision-Actual-225-Forecast-225-Previous-225.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:45:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746859",
-   "title": "UK's Chancellor Healey is going to give a speech on growth on September 7th - Politico, citing Sources.",
-   "link": "https://www.financialjuice.com/News/9746859/UKs-Chancellor-Healey-is-going-to-give-a-speech-on-growth-on-September-7th---Politico-citing-Sources.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:37:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746844",
-   "title": "MOO Imbalance",
-   "link": "https://www.financialjuice.com/News/9746844/MOO-Imbalance.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:30:35 GMT",
-   "desc": "S&amp;P 500: +91 mln Nasdaq 100: -8 mln Dow 30: +96 mln Mag 7: -5 mln"
-  },
-  {
-   "id": "9746837",
-   "title": "Ford Reports 170,681 US Vehicle Sales in August $F",
-   "link": "https://www.financialjuice.com/News/9746837/Ford-Reports-170681-US-Vehicle-Sales-in-August-F.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:18:33 GMT",
-   "desc": "Total August US vehicle sales 170,681 units August US electrified vehicle sales 17,237 units"
-  },
-  {
-   "id": "9746836",
-   "title": "US Energy Secretary Wright: The US navy is getting oil to the market.",
-   "link": "https://www.financialjuice.com/News/9746836/US-Energy-Secretary-Wright-The-US-navy-is-getting-oil-to-the-market.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:16:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746828",
-   "title": "US Energy Secretary Wright: The US Navy is ‘overwhelming Iranian attacks\"",
-   "link": "https://www.financialjuice.com/News/9746828/US-Energy-Secretary-Wright-The-US-Navy-is-overwhelming-Iranian-attacks.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:16:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746823",
-   "title": "US Energy Secretary Wright: Trump is changing the importance of the Strait of Hormuz",
-   "link": "https://www.financialjuice.com/News/9746823/US-Energy-Secretary-Wright-Trump-is-changing-the-importance-of-the-Strait-of-Hormuz.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:15:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746822",
-   "title": "Ukraine has hit 12 large Russian oil refineries in August - Ukrainian Defence Ministry.",
-   "link": "https://www.financialjuice.com/News/9746822/Ukraine-has-hit-12-large-Russian-oil-refineries-in-August---Ukrainian-Defence-Ministry.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:14:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746821",
-   "title": "US Energy Secretary Wright: Venezuela output will allow for swapping barrels",
-   "link": "https://www.financialjuice.com/News/9746821/US-Energy-Secretary-Wright-Venezuela-output-will-allow-for-swapping-barrels.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:13:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746820",
-   "title": "US Energy Secretary Wright: It is unlikely Venezuela oil will go into SPR.",
-   "link": "https://www.financialjuice.com/News/9746820/US-Energy-Secretary-Wright-It-is-unlikely-Venezuela-oil-will-go-into-SPR.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:13:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746819",
-   "title": "Canada government will extend the temporary pause of the federal fuel excise tax on gas and diesel until Jan 31, 2027 - CTV News",
-   "link": "https://www.financialjuice.com/News/9746819/Canada-government-will-extend-the-temporary-pause-of-the-federal-fuel-excise-tax-on-gas-and-diesel-until-Jan-31-2027---CTV-News.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:10:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9746818",
-   "title": "US Energy Secretary Wright: I haven't had discussions with Venezuela on OPEC.",
-   "link": "https://www.financialjuice.com/News/9746818/US-Energy-Secretary-Wright-I-havent-had-discussions-with-Venezuela-on-OPEC.aspx?xy=rss",
-   "pubDate": "Wed, 02 Sep 2026 13:10:07 GMT",
    "desc": ""
   }
  ]
