@@ -1,7 +1,707 @@
 {
- "updated_at": "2026-12-11T10:22:52.553568+00:00",
+ "updated_at": "2026-12-12T03:31:32.469846+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9891396",
+   "title": "Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western regions",
+   "link": "https://www.financialjuice.com/News/9891396/Saudi-led-coalition-intercepted-and-destroyed-two-drones-launched-by-Yemens-Houthis-towards-Riyadh-western-regions.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 03:00:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891261",
+   "title": "US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into law",
+   "link": "https://www.financialjuice.com/News/9891261/US-Senate-approves-bill-to-finance-government-through-March-19-avoiding-shutdown-sends-to-Trump-to-sign-into-law.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 01:56:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891260",
+   "title": "US legislation to avoid government shutdown Saturday secures enough Senate votes for passage; voting continues",
+   "link": "https://www.financialjuice.com/News/9891260/US-legislation-to-avoid-government-shutdown-Saturday-secures-enough-Senate-votes-for-passage-voting-continues.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 01:49:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891221",
+   "title": "IMF: Pakistan allowed to draw around $1 billion and $205 million",
+   "link": "https://www.financialjuice.com/News/9891221/IMF-Pakistan-allowed-to-draw-around-1-billion-and-205-million.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:51:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891220",
+   "title": "IMF: executive board completes 2026 Article IV consultation with Pakistan",
+   "link": "https://www.financialjuice.com/News/9891220/IMF-executive-board-completes-2026-Article-IV-consultation-with-Pakistan.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:51:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891209",
+   "title": "US judge halts Trump administration rule ending housing aid for families with mixed immigration status",
+   "link": "https://www.financialjuice.com/News/9891209/US-judge-halts-Trump-administration-rule-ending-housing-aid-for-families-with-mixed-immigration-status.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:37:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891208",
+   "title": "OpenAI won't disclose hardware device in 2026 as planned: Fortune",
+   "link": "https://www.financialjuice.com/News/9891208/OpenAI-wont-disclose-hardware-device-in-2026-as-planned-Fortune.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:31:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891207",
+   "title": "UKMTO: all crew reported safe and accounted for, no environmental impact reported",
+   "link": "https://www.financialjuice.com/News/9891207/UKMTO-all-crew-reported-safe-and-accounted-for-no-environmental-impact-reported.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:26:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891206",
+   "title": "Ukmto: tanker hit on port side by unidentified projectile while leaving Strait of Hormuz",
+   "link": "https://www.financialjuice.com/News/9891206/Ukmto-tanker-hit-on-port-side-by-unidentified-projectile-while-leaving-Strait-of-Hormuz.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:26:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891205",
+   "title": "UKMTO: received delayed report of incident 15nm northeast of Khasab, Oman",
+   "link": "https://www.financialjuice.com/News/9891205/UKMTO-received-delayed-report-of-incident-15nm-northeast-of-Khasab-Oman.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:26:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891191",
+   "title": "OpenAI trails Q4 business product revenue goal by 42% - WSJ",
+   "link": "https://www.financialjuice.com/News/9891191/OpenAI-trails-Q4-business-product-revenue-goal-by-42---WSJ.aspx?xy=rss",
+   "pubDate": "Sat, 12 Dec 2026 00:10:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891151",
+   "title": "IMF: arrangement permits Egypt authorities to access roughly $2.3 billion",
+   "link": "https://www.financialjuice.com/News/9891151/IMF-arrangement-permits-Egypt-authorities-to-access-roughly-23-billion.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 23:05:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891150",
+   "title": "IMF: board finalizes select evaluations for Egypt",
+   "link": "https://www.financialjuice.com/News/9891150/IMF-board-finalizes-select-evaluations-for-Egypt.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 23:04:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891109",
+   "title": "US Commerce department launches trade probe into imports of batteries and derivatives",
+   "link": "https://www.financialjuice.com/News/9891109/US-Commerce-department-launches-trade-probe-into-imports-of-batteries-and-derivatives.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 22:14:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891108",
+   "title": "US commerce secretary launches probe into national security impact of battery imports and derivatives – Federal Register",
+   "link": "https://www.financialjuice.com/News/9891108/US-commerce-secretary-launches-probe-into-national-security-impact-of-battery-imports-and-derivatives--Federal-Register.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 22:07:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891091",
+   "title": "Cuba military action plan awaits Rubio and Trump approval - The Atlantic.",
+   "link": "https://www.financialjuice.com/News/9891091/Cuba-military-action-plan-awaits-Rubio-and-Trump-approval---The-Atlantic.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:58:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891073",
+   "title": "Microsoft released patches for two critical vulnerabilities. $MSFT",
+   "link": "https://www.financialjuice.com/News/9891073/Microsoft-released-patches-for-two-critical-vulnerabilities-MSFT.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:43:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891072",
+   "title": "White House issues memo on AI, bolstering US cybersecurity.",
+   "link": "https://www.financialjuice.com/News/9891072/White-House-issues-memo-on-AI-bolstering-US-cybersecurity.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:42:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891071",
+   "title": "Microsoft tracks active exploit of two critical vulnerabilities. $MSFT",
+   "link": "https://www.financialjuice.com/News/9891071/Microsoft-tracks-active-exploit-of-two-critical-vulnerabilities-MSFT.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:42:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891070",
+   "title": "Week Ahead: 3 Interest Rates, 2 AI Earnings, and 1 G20 Meeting - FJElite",
+   "link": "https://www.financialjuice.com/News/9891070/Week-Ahead-3-Interest-Rates-2-AI-Earnings-and-1-G20-Meeting---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:42:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891068",
+   "title": "Nvidia is giving newer hires extra stock - Business Insider. $NVDA",
+   "link": "https://www.financialjuice.com/News/9891068/Nvidia-is-giving-newer-hires-extra-stock---Business-Insider-NVDA.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:35:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891054",
+   "title": "US SEC proposes changes to Biden-era short selling rules that responded to GameStop issue. $GME",
+   "link": "https://www.financialjuice.com/News/9891054/US-SEC-proposes-changes-to-Biden-era-short-selling-rules-that-responded-to-GameStop-issue-GME.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:23:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891053",
+   "title": "Fitch Ratings: Neutral 2027 North American corporate outlook amid rising AI and policy uncertainty",
+   "link": "https://www.financialjuice.com/News/9891053/Fitch-Ratings-Neutral-2027-North-American-corporate-outlook-amid-rising-AI-and-policy-uncertainty.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 21:21:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891035",
+   "title": "MOC Imbalance",
+   "link": "https://www.financialjuice.com/News/9891035/MOC-Imbalance.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:50:31 GMT",
+   "desc": "S&amp;P 500: -2076 mln Nasdaq 100: -1087 mln Dow 30: -563 mln Mag 7: -270 mln"
+  },
+  {
+   "id": "9891034",
+   "title": "White House Reviewing Plan For AI Safety Institute - Politico",
+   "link": "https://www.financialjuice.com/News/9891034/White-House-Reviewing-Plan-For-AI-Safety-Institute---Politico.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:49:32 GMT",
+   "desc": "According to a person familiar with the proposal, the White House is considering a plan for technology companies to fund an independent institute to establish safety standards for artificial intelligence and evaluate companies&#39; practices. The institute would create basic guidelines for developing secure AI systems and hire engineers to evaluate how businesses develop and test their most powerful models. According to the proposal, the engineers would report their findings to the institute&#39;s board in confidence."
+  },
+  {
+   "id": "9891033",
+   "title": "White House weighs new industry-backed AI safety group - Politico",
+   "link": "https://www.financialjuice.com/News/9891033/White-House-weighs-new-industry-backed-AI-safety-group---Politico.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:48:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891030",
+   "title": "DXY CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891030/DXY-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:47:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891020",
+   "title": "EUR CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891020/EUR-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:47:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891019",
+   "title": "AUD CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891019/AUD-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:46:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891018",
+   "title": "JPY CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891018/JPY-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:46:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891017",
+   "title": "GBP CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891017/GBP-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:45:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891014",
+   "title": "CHF CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891014/CHF-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:45:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891013",
+   "title": "NZD CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891013/NZD-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:44:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891012",
+   "title": "CAD CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891012/CAD-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:44:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891011",
+   "title": "ZN CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891011/ZN-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:44:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891010",
+   "title": "ZT CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891010/ZT-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:43:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891009",
+   "title": "VIX CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891009/VIX-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:43:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891008",
+   "title": "NQ CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891008/NQ-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:42:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891007",
+   "title": "ES CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891007/ES-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:42:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891006",
+   "title": "WTI CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891006/WTI-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:42:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891005",
+   "title": "Copper CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891005/Copper-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:41:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891004",
+   "title": "Gold CFTC Positions Week of December 8th - FJElite",
+   "link": "https://www.financialjuice.com/News/9891004/Gold-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:41:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9891003",
+   "title": "Zelenskiy: Ukraine supports holiday ceasefire proposed by Trump",
+   "link": "https://www.financialjuice.com/News/9891003/Zelenskiy-Ukraine-supports-holiday-ceasefire-proposed-by-Trump.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:33:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890995",
+   "title": "CFTC Positions in the Week Ended December 8th",
+   "link": "https://www.financialjuice.com/News/9890995/CFTC-Positions-in-the-Week-Ended-December-8th.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:30:34 GMT",
+   "desc": "Equity fund speculators trim S&amp;P 500 CME net short position by 18,082 contracts to 199,166 Equity fund managers cut S&amp;P 500 CME net long position by 6,031 contracts to 925,527 Speculators trim CBOT US 5-year Treasury futures net short position by 56,065 contracts to 1,286,631 Speculators trim CBOT US 10-year Treasury futures net short position by 53,856 contracts to 826,190 Speculators trim CBOT US 2-year Treasury futures net short position by 88,385 contracts to 954,961 Speculators trim CBOT US UltraBond Treasury futures net short position by 1,350 contracts to 369,836 Speculators cut CBOT US Treasury bonds futures net long position by 4,617 contracts to 32,932 Bitcoin net short position is -226 contracts Swiss franc posts net short position of -20,487 contracts British pound net short position is -10,735 contracts Euro net short position is -82,516 contracts Japanese yen net long position is 40,557 contracts"
+  },
+  {
+   "id": "9890992",
+   "title": "Monday FX Options Expiries",
+   "link": "https://www.financialjuice.com/News/9890992/Monday-FX-Options-Expiries.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:21:47 GMT",
+   "desc": "EUR/USD: 1.1000 (EU3.93b), 1.1500 (EU2.67b), 1.1240 (EU1.98b) USD/JPY: 161.70 ($2.56b), 161.00 ($2.39b), 161.40 ($1.62b) AUD/USD: 0.7050 (AUD1.24b), 0.6550 (AUD1.02b), 0.6600 (AUD1.01b) GBP/USD: 1.2000 (GBP1.94b), 1.0500 (GBP1.66b), 1.3500 (GBP871.5m) USD/BRL: 6.3000 ($412.7m) USD/CAD: 1.4205 ($1.07b), 1.4175 ($332.3m), 1.4240 ($304.7m) USD/CNY: 6.6700 ($589.5m), 6.6450 ($460m), 6.6850 ($400m) NZD/USD: 0.5725 (NZD345.8m), 0.5875 (NZD333.6m), 0.5570 (NZD332.1m) USD/KRW: 1430.00 ($599.3m), 1342.00 ($359.2m), 1352.00 ($356.1m) EUR/GBP: 0.8425 (EU615.3m)"
+  },
+  {
+   "id": "9890975",
+   "title": "Fed to buy $10 billion of bills for reserve management.",
+   "link": "https://www.financialjuice.com/News/9890975/Fed-to-buy-10-billion-of-bills-for-reserve-management.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:03:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890972",
+   "title": "New York Fed: Plans $12.4 bln of reinvestment purchases and $10 bln of reserve management purchases between Dec 14 and Jan 14.",
+   "link": "https://www.financialjuice.com/News/9890972/New-York-Fed-Plans-124-bln-of-reinvestment-purchases-and-10-bln-of-reserve-management-purchases-between-Dec-14-and-Jan-14.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:02:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890966",
+   "title": "Fed's Cook: At least two or three more hikes are in order.",
+   "link": "https://www.financialjuice.com/News/9890966/Feds-Cook-At-least-two-or-three-more-hikes-are-in-order.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:02:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890965",
+   "title": "Fed's Cook: Fed rate hikes so far have not been 'enough'.",
+   "link": "https://www.financialjuice.com/News/9890965/Feds-Cook-Fed-rate-hikes-so-far-have-not-been-enough.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 20:01:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890958",
+   "title": "Fed's Cook: Having regular conversations about AI-related cyber risk.",
+   "link": "https://www.financialjuice.com/News/9890958/Feds-Cook-Having-regular-conversations-about-AI-related-cyber-risk.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:59:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890955",
+   "title": "Fed's Cook: Does not see inflation expectations becoming unanchored in the US so far.",
+   "link": "https://www.financialjuice.com/News/9890955/Feds-Cook-Does-not-see-inflation-expectations-becoming-unanchored-in-the-US-so-far.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:54:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890954",
+   "title": "Fed's Cook: My biggest fear is inflation expectations becoming unanchored",
+   "link": "https://www.financialjuice.com/News/9890954/Feds-Cook-My-biggest-fear-is-inflation-expectations-becoming-unanchored.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:54:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890953",
+   "title": "Brent crude futures settle at $84.77/bbl, down $5.41, 6%.",
+   "link": "https://www.financialjuice.com/News/9890953/Brent-crude-futures-settle-at-8477bbl-down-541-6.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:52:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890942",
+   "title": "Fed's Cook: Markets are functioning based on a broad range of indicators",
+   "link": "https://www.financialjuice.com/News/9890942/Feds-Cook-Markets-are-functioning-based-on-a-broad-range-of-indicators.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:46:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890941",
+   "title": "Fed's Cook: It seems as if the labor market is 'fairly stable'.",
+   "link": "https://www.financialjuice.com/News/9890941/Feds-Cook-It-seems-as-if-the-labor-market-is-fairly-stable.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:43:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890940",
+   "title": "Fed's Cook: Payroll signal has been hard to read, mainly watching the jobless rate right now.",
+   "link": "https://www.financialjuice.com/News/9890940/Feds-Cook-Payroll-signal-has-been-hard-to-read-mainly-watching-the-jobless-rate-right-now.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:43:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890939",
+   "title": "Fed's Cook: Fed's main focus is on inflation, that drove decision on rates",
+   "link": "https://www.financialjuice.com/News/9890939/Feds-Cook-Feds-main-focus-is-on-inflation-that-drove-decision-on-rates.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:41:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890938",
+   "title": "Fed's Cook: Job market is broadly balanced",
+   "link": "https://www.financialjuice.com/News/9890938/Feds-Cook-Job-market-is-broadly-balanced.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:41:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890937",
+   "title": "Fed's Cook: Inflation has become more broad-based",
+   "link": "https://www.financialjuice.com/News/9890937/Feds-Cook-Inflation-has-become-more-broad-based.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:41:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890936",
+   "title": "Fed's Waller: US must rely on productivity gains for growth",
+   "link": "https://www.financialjuice.com/News/9890936/Feds-Waller-US-must-rely-on-productivity-gains-for-growth.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:41:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890935",
+   "title": "Fed's Cook: Fed has to get inflation under control.",
+   "link": "https://www.financialjuice.com/News/9890935/Feds-Cook-Fed-has-to-get-inflation-under-control.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:40:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890934",
+   "title": "Fed's Waller: Monthly job growth of zero to 50k may be the \"new normal\"",
+   "link": "https://www.financialjuice.com/News/9890934/Feds-Waller-Monthly-job-growth-of-zero-to-50k-may-be-the-new-normal.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:39:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890933",
+   "title": "Fed's Waller: Concerned there is not enough churn in the labor market, but that is not a problem monetary policy can address.",
+   "link": "https://www.financialjuice.com/News/9890933/Feds-Waller-Concerned-there-is-not-enough-churn-in-the-labor-market-but-that-is-not-a-problem-monetary-policy-can-address.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:39:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890932",
+   "title": "Fed's Waller: Q4 growth may be around 2.5% range",
+   "link": "https://www.financialjuice.com/News/9890932/Feds-Waller-Q4-growth-may-be-around-25-range.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:39:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890917",
+   "title": "NYMEX Nat Gas Jan. futures settle at $3.9710/MMBTU",
+   "link": "https://www.financialjuice.com/News/9890917/NYMEX-Nat-Gas-Jan-futures-settle-at-39710MMBTU.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:32:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890915",
+   "title": "NYMEX diesel Jan. futures settle at $3.2193 a gallon",
+   "link": "https://www.financialjuice.com/News/9890915/NYMEX-diesel-Jan-futures-settle-at-32193-a-gallon.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:31:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890914",
+   "title": "NYMEX gasoline Jan. futures settle at $2.3563 a gallon",
+   "link": "https://www.financialjuice.com/News/9890914/NYMEX-gasoline-Jan-futures-settle-at-23563-a-gallon.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:31:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890913",
+   "title": "NYMEX WTI crude futures settle at $77.20 a barrel, down $4.71, 5.75%",
+   "link": "https://www.financialjuice.com/News/9890913/NYMEX-WTI-crude-futures-settle-at-7720-a-barrel-down-471-575.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:30:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890910",
+   "title": "Fed's Waller: US households are facing a very high price-to-income ratio when it comes to buying a house; cutting interest rates won't automatically improve affordability",
+   "link": "https://www.financialjuice.com/News/9890910/Feds-Waller-US-households-are-facing-a-very-high-price-to-income-ratio-when-it-comes-to-buying-a-house-cutting-interest-rates-wont-automatically-improve-affordability.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:29:49 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890909",
+   "title": "Fed's Waller: On communications, don't see the need to throw out what is a useful tool.",
+   "link": "https://www.financialjuice.com/News/9890909/Feds-Waller-On-communications-dont-see-the-need-to-throw-out-what-is-a-useful-tool.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:27:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890908",
+   "title": "Fed's Waller: Biggest concern is how regulated banks are exposed to the AI boom and financing",
+   "link": "https://www.financialjuice.com/News/9890908/Feds-Waller-Biggest-concern-is-how-regulated-banks-are-exposed-to-the-AI-boom-and-financing.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:26:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890907",
+   "title": "Fed's Waller: If there is a correction in AI through equities or corporate bonds that is fine, and involves losses that are part of capitalism",
+   "link": "https://www.financialjuice.com/News/9890907/Feds-Waller-If-there-is-a-correction-in-AI-through-equities-or-corporate-bonds-that-is-fine-and-involves-losses-that-are-part-of-capitalism.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:25:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890906",
+   "title": "Fed's Waller: Interest in CBDCs has waned; many countries are no longer seriously exploring the idea",
+   "link": "https://www.financialjuice.com/News/9890906/Feds-Waller-Interest-in-CBDCs-has-waned-many-countries-are-no-longer-seriously-exploring-the-idea.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:23:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890905",
+   "title": "Fed's Waller: The Fed is 'on it' when it comes to cyber risk.",
+   "link": "https://www.financialjuice.com/News/9890905/Feds-Waller-The-Fed-is-on-it-when-it-comes-to-cyber-risk.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:21:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890904",
+   "title": "Fed's Waller: CPI report was softer but not where it needs to be",
+   "link": "https://www.financialjuice.com/News/9890904/Feds-Waller-CPI-report-was-softer-but-not-where-it-needs-to-be.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:20:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890903",
+   "title": "Fed's Waller: As long as the Fed is signalling to markets it is leaning towards higher rates, it will have the impact the Fed needs; shows communications helps.",
+   "link": "https://www.financialjuice.com/News/9890903/Feds-Waller-As-long-as-the-Fed-is-signalling-to-markets-it-is-leaning-towards-higher-rates-it-will-have-the-impact-the-Fed-needs-shows-communications-helps.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:20:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890902",
+   "title": "Fed's Waller: The Fed can 'do a few' rate hikes and see if inflation falls; if it does not, the Fed may have to do more.",
+   "link": "https://www.financialjuice.com/News/9890902/Feds-Waller-The-Fed-can-do-a-few-rate-hikes-and-see-if-inflation-falls-if-it-does-not-the-Fed-may-have-to-do-more.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:19:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890901",
+   "title": "Fed's Waller: Core inflation has not changed much and is still not getting where the Fed needs it to be.",
+   "link": "https://www.financialjuice.com/News/9890901/Feds-Waller-Core-inflation-has-not-changed-much-and-is-still-not-getting-where-the-Fed-needs-it-to-be.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:18:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890896",
+   "title": "Fed's Waller: Can't assume more supply shocks won't emerge; 'looking through' individual supply shocks assumes no further shocks will arrive, could put inflation expectations at risk.",
+   "link": "https://www.financialjuice.com/News/9890896/Feds-Waller-Cant-assume-more-supply-shocks-wont-emerge-looking-through-individual-supply-shocks-assumes-no-further-shocks-will-arrive-could-put-inflation-expectations-at-risk.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:16:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890895",
+   "title": "Fed's Cook: Markets are more volatile but the financial system 'remains resilient'; resilience tied to strong household and business balance sheets.",
+   "link": "https://www.financialjuice.com/News/9890895/Feds-Cook-Markets-are-more-volatile-but-the-financial-system-remains-resilient-resilience-tied-to-strong-household-and-business-balance-sheets.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:15:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890894",
+   "title": "Fed's Cook does not comment on monetary policy outlook",
+   "link": "https://www.financialjuice.com/News/9890894/Feds-Cook-does-not-comment-on-monetary-policy-outlook.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:15:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890892",
+   "title": "Fed's Cook: AI stability considerations include buildout, cyber risks.",
+   "link": "https://www.financialjuice.com/News/9890892/Feds-Cook-AI-stability-considerations-include-buildout-cyber-risks.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:15:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890891",
+   "title": "Fed's Waller: Need to see inflation declines sticking before cuts.",
+   "link": "https://www.financialjuice.com/News/9890891/Feds-Waller-Need-to-see-inflation-declines-sticking-before-cuts.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:14:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890890",
+   "title": "Fed's Waller: Fed has been waiting for several years for price shocks to subside; that could still happen but Fed needs to make sure it would stick",
+   "link": "https://www.financialjuice.com/News/9890890/Feds-Waller-Fed-has-been-waiting-for-several-years-for-price-shocks-to-subside-that-could-still-happen-but-Fed-needs-to-make-sure-it-would-stick.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:13:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890889",
+   "title": "Fed's Waller: I won't say whether I expect two or three hikes in 2027.",
+   "link": "https://www.financialjuice.com/News/9890889/Feds-Waller-I-wont-say-whether-I-expect-two-or-three-hikes-in-2027.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:13:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890888",
+   "title": "Fed's Waller: A quarter point in December and a quarter point in January was equivalent to a larger hike in December.",
+   "link": "https://www.financialjuice.com/News/9890888/Feds-Waller-A-quarter-point-in-December-and-a-quarter-point-in-January-was-equivalent-to-a-larger-hike-in-December.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:13:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890887",
+   "title": "Fed's Waller: I supported a 25 bps hike without dissent because the dot plot showed an appropriately hawkish signal.",
+   "link": "https://www.financialjuice.com/News/9890887/Feds-Waller-I-supported-a-25-bps-hike-without-dissent-because-the-dot-plot-showed-an-appropriately-hawkish-signal.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:12:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890886",
+   "title": "US: Implementing licensing requirement on certain critical quantum and semiconductor commodities, software and technologies essential to US national security - Federal Register.",
+   "link": "https://www.financialjuice.com/News/9890886/US-Implementing-licensing-requirement-on-certain-critical-quantum-and-semiconductor-commodities-software-and-technologies-essential-to-US-national-security---Federal-Register.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:03:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890870",
+   "title": "OpenAI debuts new Astra AI model after backlash to prior update; GPT-6.3 Astra rolling out in API starting today, prices per mln tokens unchanged from GPT-6.2 Astra",
+   "link": "https://www.financialjuice.com/News/9890870/OpenAI-debuts-new-Astra-AI-model-after-backlash-to-prior-update-GPT-63-Astra-rolling-out-in-API-starting-today-prices-per-mln-tokens-unchanged-from-GPT-62-Astra.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:01:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890868",
+   "title": "OpenAI debuts new Astra AI model after backlash to prior update",
+   "link": "https://www.financialjuice.com/News/9890868/OpenAI-debuts-new-Astra-AI-model-after-backlash-to-prior-update.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 19:00:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890866",
+   "title": "WATCH LIVE: Fed's Waller Speaks 2 PM ET",
+   "link": "https://www.financialjuice.com/News/9890866/WATCH-LIVE-Feds-Waller-Speaks-2-PM-ET.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:51:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890852",
+   "title": "Senator seeks Nvidia answer on preservation hold by Dec. 18. $NVDA",
+   "link": "https://www.financialjuice.com/News/9890852/Senator-seeks-Nvidia-answer-on-preservation-hold-by-Dec-18-NVDA.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:42:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890851",
+   "title": "Fitch Ratings: Global oil & gas prices will ease but support solid credit profiles",
+   "link": "https://www.financialjuice.com/News/9890851/Fitch-Ratings-Global-oil--gas-prices-will-ease-but-support-solid-credit-profiles.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:37:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890845",
+   "title": "US Energy Secretary Wright: The US asked for more ships in meeting with oil traders.",
+   "link": "https://www.financialjuice.com/News/9890845/US-Energy-Secretary-Wright-The-US-asked-for-more-ships-in-meeting-with-oil-traders.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:27:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890844",
+   "title": "US Energy Secretary Wright: US wants more oil tankers in the Strait of Hormuz.",
+   "link": "https://www.financialjuice.com/News/9890844/US-Energy-Secretary-Wright-US-wants-more-oil-tankers-in-the-Strait-of-Hormuz.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:25:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890843",
+   "title": "US Energy Secretary Wright: There is 'room' for US fuel prices to decrease further",
+   "link": "https://www.financialjuice.com/News/9890843/US-Energy-Secretary-Wright-There-is-room-for-US-fuel-prices-to-decrease-further.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:25:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890841",
+   "title": "US Energy Secretary Wright: Mines are not a 'zero' issue in the Strait of Hormuz",
+   "link": "https://www.financialjuice.com/News/9890841/US-Energy-Secretary-Wright-Mines-are-not-a-zero-issue-in-the-Strait-of-Hormuz.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:23:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890825",
+   "title": "US Energy Secretary Wright sees permitting law speeding mines, pipes and transmission.",
+   "link": "https://www.financialjuice.com/News/9890825/US-Energy-Secretary-Wright-sees-permitting-law-speeding-mines-pipes-and-transmission.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:15:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890821",
+   "title": "TikTok no longer banned on Senate devices or network - Punchbowl",
+   "link": "https://www.financialjuice.com/News/9890821/TikTok-no-longer-banned-on-Senate-devices-or-network---Punchbowl.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:12:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9890820",
+   "title": "US backs LATAM tech fund with up to $400 mln to counter China.",
+   "link": "https://www.financialjuice.com/News/9890820/US-backs-LATAM-tech-fund-with-up-to-400-mln-to-counter-China.aspx?xy=rss",
+   "pubDate": "Fri, 11 Dec 2026 18:11:57 GMT",
+   "desc": ""
+  },
   {
    "id": "9890145",
    "title": "Iran's Revolutionary Guards Navy: Two oil tankers hit naval mines in Strait of Hormuz, causing explosions and fires - State TV",
@@ -139300,706 +140000,6 @@
    "title": "Trump: US producing munitions at levels never seen before - Truth Social",
    "link": "https://www.financialjuice.com/News/9748845/Trump-US-producing-munitions-at-levels-never-seen-before---Truth-Social.aspx?xy=rss",
    "pubDate": "Thu, 03 Sep 2026 14:57:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748844",
-   "title": "Trump: The fact that we have no ammunition (and they are 100% wrong!) - Truth Social",
-   "link": "https://www.financialjuice.com/News/9748844/Trump-The-fact-that-we-have-no-ammunition-and-they-are-100-wrong---Truth-Social.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:56:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748843",
-   "title": "Anthropic: Investigating Claude errors, working on fix.",
-   "link": "https://www.financialjuice.com/News/9748843/Anthropic-Investigating-Claude-errors-working-on-fix.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:54:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748842",
-   "title": "SpaceXAI: Grok is experiencing issues, investigating outage. $SPCX",
-   "link": "https://www.financialjuice.com/News/9748842/SpaceXAI-Grok-is-experiencing-issues-investigating-outage-SPCX.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:54:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748841",
-   "title": "Yemeni media: Escalation of clashes between Yemeni armed forces and Saudi mercenaries on Taiz front, with reports of many mercenaries fleeing, killed or injured - Mehr News",
-   "link": "https://www.financialjuice.com/News/9748841/Yemeni-media-Escalation-of-clashes-between-Yemeni-armed-forces-and-Saudi-mercenaries-on-Taiz-front-with-reports-of-many-mercenaries-fleeing-killed-or-injured---Mehr-News.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:51:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748840",
-   "title": "Canada's PM Carney: US trade deal must keep Canada auto and steel competitive.",
-   "link": "https://www.financialjuice.com/News/9748840/Canadas-PM-Carney-US-trade-deal-must-keep-Canada-auto-and-steel-competitive.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:49:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748823",
-   "title": "Canada's PM Carney: There must be stability and credibility in any trade deal with the US.",
-   "link": "https://www.financialjuice.com/News/9748823/Canadas-PM-Carney-There-must-be-stability-and-credibility-in-any-trade-deal-with-the-US.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:45:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748817",
-   "title": "Canada PM Carney: Ready to sit down and strike a trade deal with US when Washington is ready.",
-   "link": "https://www.financialjuice.com/News/9748817/Canada-PM-Carney-Ready-to-sit-down-and-strike-a-trade-deal-with-US-when-Washington-is-ready.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:42:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748815",
-   "title": "Russia summons Norwegian ambassador over seizure of Russian ship by Norway. Russia lodges protest to ambassador - RIA",
-   "link": "https://www.financialjuice.com/News/9748815/Russia-summons-Norwegian-ambassador-over-seizure-of-Russian-ship-by-Norway-Russia-lodges-protest-to-ambassador---RIA.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:40:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748814",
-   "title": "EU Commission unveils new guidelines for dominant firms. EU tweaks antitrust rulebook to boost bloc's resilience",
-   "link": "https://www.financialjuice.com/News/9748814/EU-Commission-unveils-new-guidelines-for-dominant-firms-EU-tweaks-antitrust-rulebook-to-boost-blocs-resilience.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:36:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748801",
-   "title": "EIA Natural Gas Change BCF Actual 30B (Forecast 31B, Previous 15B)",
-   "link": "https://www.financialjuice.com/News/9748801/EIA-Natural-Gas-Change-BCF-Actual-30B-Forecast-31B-Previous-15B.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:30:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748800",
-   "title": "Crypto Fear & Greed Index: 65/100 - Greed",
-   "link": "https://www.financialjuice.com/News/9748800/Crypto-Fear--Greed-Index-65100---Greed.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:18:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748799",
-   "title": "Fear & Greed Index: 35/100 - Fear",
-   "link": "https://www.financialjuice.com/News/9748799/Fear--Greed-Index-35100---Fear.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:17:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748769",
-   "title": "Trump administration ratchets up its fight to get more oil flowing from California - AP news",
-   "link": "https://www.financialjuice.com/News/9748769/Trump-administration-ratchets-up-its-fight-to-get-more-oil-flowing-from-California---AP-news.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:08:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748768",
-   "title": "German Defence Minister Pistorius is to meet his US counterpart in Washington on 15th September - Welt",
-   "link": "https://www.financialjuice.com/News/9748768/German-Defence-Minister-Pistorius-is-to-meet-his-US-counterpart-in-Washington-on-15th-September---Welt.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:07:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748767",
-   "title": "Canada's PM Carney: Canada government to invest c$4.7 bln to manufacture and maintain 313 passenger rail cars for via rail fleet.",
-   "link": "https://www.financialjuice.com/News/9748767/Canadas-PM-Carney-Canada-government-to-invest-c47-bln-to-manufacture-and-maintain-313-passenger-rail-cars-for-via-rail-fleet.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:06:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748766",
-   "title": "CANADA PM CARNEY: Via's passenger cars will be built in Canada for the first time in four decades. These cars used to be built in the united states.",
-   "link": "https://www.financialjuice.com/News/9748766/CANADA-PM-CARNEY-Vias-passenger-cars-will-be-built-in-Canada-for-the-first-time-in-four-decades-These-cars-used-to-be-built-in-the-united-states.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 14:06:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748739",
-   "title": "US ISM Services Employment Actual 47.8 (Forecast 48.3, Previous 47.4)",
-   "link": "https://www.financialjuice.com/News/9748739/US-ISM-Services-Employment-Actual-478-Forecast-483-Previous-474.aspx",
-   "pubDate": "Thu, 03 Sep 2026 14:00:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748738",
-   "title": "US ISM Services PMI Actual 55.4 (Forecast 54.1, Previous 54.1)",
-   "link": "https://www.financialjuice.com/News/9748738/US-ISM-Services-PMI-Actual-554-Forecast-541-Previous-541.aspx",
-   "pubDate": "Thu, 03 Sep 2026 14:00:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748737",
-   "title": "US ISM Services New Orders Actual 60.9 (Forecast 56, Previous 57.2)",
-   "link": "https://www.financialjuice.com/News/9748737/US-ISM-Services-New-Orders-Actual-609-Forecast-56-Previous-572.aspx",
-   "pubDate": "Thu, 03 Sep 2026 14:00:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748736",
-   "title": "US ISM Services Prices Paid Actual 72.6 (Forecast 70, Previous 70.3)",
-   "link": "https://www.financialjuice.com/News/9748736/US-ISM-Services-Prices-Paid-Actual-726-Forecast-70-Previous-703.aspx",
-   "pubDate": "Thu, 03 Sep 2026 14:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748733",
-   "title": "Fitch affirms ASML at 'A+'; outlook stable",
-   "link": "https://www.financialjuice.com/News/9748733/Fitch-affirms-ASML-at-A-outlook-stable.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:47:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748720",
-   "title": "US S&P Composite PMI Final Actual 56 (Forecast 56.1, Previous 56.0)",
-   "link": "https://www.financialjuice.com/News/9748720/US-SP-Composite-PMI-Final-Actual-56-Forecast-561-Previous-560.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:45:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748719",
-   "title": "US S&P Services PMI Final Actual 56.5 (Forecast 56.8, Previous 56.8)",
-   "link": "https://www.financialjuice.com/News/9748719/US-SP-Services-PMI-Final-Actual-565-Forecast-568-Previous-568.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:45:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748718",
-   "title": "China to deepen investment cooperation with Russia - Xinhua",
-   "link": "https://www.financialjuice.com/News/9748718/China-to-deepen-investment-cooperation-with-Russia---Xinhua.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:41:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748717",
-   "title": "BofA Global Research cuts Broadcom's price objective to $460 from $530. $AVGO",
-   "link": "https://www.financialjuice.com/News/9748717/BofA-Global-Research-cuts-Broadcoms-price-objective-to-460-from-530-AVGO.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:39:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748716",
-   "title": "OpenAI President Brockman is expected to make an announcement about expanding access to the company's tools to critical infrastructure - Axios",
-   "link": "https://www.financialjuice.com/News/9748716/OpenAI-President-Brockman-is-expected-to-make-an-announcement-about-expanding-access-to-the-companys-tools-to-critical-infrastructure---Axios.aspx",
-   "pubDate": "Thu, 03 Sep 2026 13:33:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748715",
-   "title": "OpenAI convening security leaders ahead of cyber announcement - Axios",
-   "link": "https://www.financialjuice.com/News/9748715/OpenAI-convening-security-leaders-ahead-of-cyber-announcement---Axios.aspx",
-   "pubDate": "Thu, 03 Sep 2026 13:31:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748704",
-   "title": "MOO Imbalance",
-   "link": "https://www.financialjuice.com/News/9748704/MOO-Imbalance.aspx",
-   "pubDate": "Thu, 03 Sep 2026 13:30:36 GMT",
-   "desc": "S&amp;P 500: +327 mln Nasdaq 100: -9 mln Dow 30: +79 mln Mag 7: -7 mln"
-  },
-  {
-   "id": "9748686",
-   "title": "Fed's Waller event ends.",
-   "link": "https://www.financialjuice.com/News/9748686/Feds-Waller-event-ends.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:15:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748685",
-   "title": "Fed's Waller: Inflation task force could be the most interesting.",
-   "link": "https://www.financialjuice.com/News/9748685/Feds-Waller-Inflation-task-force-could-be-the-most-interesting.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:14:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748684",
-   "title": "Fed's Waller on data task force: We must be wary about trust problem, need to use data people can verify.",
-   "link": "https://www.financialjuice.com/News/9748684/Feds-Waller-on-data-task-force-We-must-be-wary-about-trust-problem-need-to-use-data-people-can-verify.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:14:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748683",
-   "title": "Fed's Waller on balance sheet task force: I will be against any recommendation to go to scarce reserves.",
-   "link": "https://www.financialjuice.com/News/9748683/Feds-Waller-on-balance-sheet-task-force-I-will-be-against-any-recommendation-to-go-to-scarce-reserves.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:14:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748682",
-   "title": "Fed's Waller: Not sure a whole lot will come out of communications task force.",
-   "link": "https://www.financialjuice.com/News/9748682/Feds-Waller-Not-sure-a-whole-lot-will-come-out-of-communications-task-force.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:14:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748681",
-   "title": "Fed's Waller: Pushback again scenarios views last year was strong.",
-   "link": "https://www.financialjuice.com/News/9748681/Feds-Waller-Pushback-again-scenarios-views-last-year-was-strong.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:14:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748680",
-   "title": "Fed's Waller: People at Fed have very strong views on communications",
-   "link": "https://www.financialjuice.com/News/9748680/Feds-Waller-People-at-Fed-have-very-strong-views-on-communications.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:13:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748679",
-   "title": "Fed's Waller: Providing some insight on what's next is preferable",
-   "link": "https://www.financialjuice.com/News/9748679/Feds-Waller-Providing-some-insight-on-whats-next-is-preferable.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:12:38 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748678",
-   "title": "Fed’s Waller: ‘Never explain’ was outdated approach, not a good model",
-   "link": "https://www.financialjuice.com/News/9748678/Feds-Waller-Never-explain-was-outdated-approach-not-a-good-model.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:11:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748677",
-   "title": "Fed's Waller: providing some insight on what's coming helps investors decide",
-   "link": "https://www.financialjuice.com/News/9748677/Feds-Waller-providing-some-insight-on-whats-coming-helps-investors-decide.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:11:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748676",
-   "title": "Waller: Warsh letting perfect be enemy of good",
-   "link": "https://www.financialjuice.com/News/9748676/Waller-Warsh-letting-perfect-be-enemy-of-good.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:11:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748675",
-   "title": "Fed's Waller on Fed transparency: it doesn't do any good to surprise markets.",
-   "link": "https://www.financialjuice.com/News/9748675/Feds-Waller-on-Fed-transparency-it-doesnt-do-any-good-to-surprise-markets.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:10:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748674",
-   "title": "Fed's Waller: have a very different view on reaction function perfection than Warsh",
-   "link": "https://www.financialjuice.com/News/9748674/Feds-Waller-have-a-very-different-view-on-reaction-function-perfection-than-Warsh.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:09:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748673",
-   "title": "Fed's Waller: Exact levels of reaction function may have flaws, but its qualitative importance remains",
-   "link": "https://www.financialjuice.com/News/9748673/Feds-Waller-Exact-levels-of-reaction-function-may-have-flaws-but-its-qualitative-importance-remains.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:09:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748672",
-   "title": "Figure & Nscale: To deploy Nvidia Vera Rubin, up to 100k GPUs. $NVDA",
-   "link": "https://www.financialjuice.com/News/9748672/Figure--Nscale-To-deploy-Nvidia-Vera-Rubin-up-to-100k-GPUs-NVDA.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:09:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748671",
-   "title": "Fed's Waller: that's just economics 101, not unusual advice",
-   "link": "https://www.financialjuice.com/News/9748671/Feds-Waller-thats-just-economics-101-not-unusual-advice.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:08:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748670",
-   "title": "Fed's Waller: Need for consistent reaction function.",
-   "link": "https://www.financialjuice.com/News/9748670/Feds-Waller-Need-for-consistent-reaction-function.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:08:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748669",
-   "title": "Fed's Waller: need rule for how Fed will respond or can't forecast",
-   "link": "https://www.financialjuice.com/News/9748669/Feds-Waller-need-rule-for-how-Fed-will-respond-or-cant-forecast.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:08:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748668",
-   "title": "Pentagon’s Michael: Anthropic remains flagged as supply chain risk",
-   "link": "https://www.financialjuice.com/News/9748668/Pentagons-Michael-Anthropic-remains-flagged-as-supply-chain-risk.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:07:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748667",
-   "title": "Fed’s Waller: ‘Don’t look at the mirror’",
-   "link": "https://www.financialjuice.com/News/9748667/Feds-Waller-Dont-look-at-the-mirror.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:07:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748666",
-   "title": "Fed's Waller: Our mandate is price stability, full employment, not financial conditions",
-   "link": "https://www.financialjuice.com/News/9748666/Feds-Waller-Our-mandate-is-price-stability-full-employment-not-financial-conditions.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:07:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748665",
-   "title": "Fed's Waller: Focus on the economy, not financial markets over 'hall of mirrors' issue",
-   "link": "https://www.financialjuice.com/News/9748665/Feds-Waller-Focus-on-the-economy-not-financial-markets-over-hall-of-mirrors-issue.aspx?xy=1",
-   "pubDate": "Thu, 03 Sep 2026 13:07:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748664",
-   "title": "Tyson Foods now projects full-year revenue growth of 1.5% to 2%",
-   "link": "https://www.financialjuice.com/News/9748664/Tyson-Foods-now-projects-full-year-revenue-growth-of-15-to-2.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:06:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748663",
-   "title": "Nscale targets initial GPU deployment starting H2 2027 in Barstow, Texas; deal for $3.5 billion of compute with intent to expand beyond $6 billion",
-   "link": "https://www.financialjuice.com/News/9748663/Nscale-targets-initial-GPU-deployment-starting-H2-2027-in-Barstow-Texas-deal-for-35-billion-of-compute-with-intent-to-expand-beyond-6-billion.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:06:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748662",
-   "title": "Fed's Waller: Short-run interventions don't do much, but it's Bessent's prerogative to do it.",
-   "link": "https://www.financialjuice.com/News/9748662/Feds-Waller-Short-run-interventions-dont-do-much-but-its-Bessents-prerogative-to-do-it.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:05:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748661",
-   "title": "Fed's Waller: What Treasury does is Treasury's business.",
-   "link": "https://www.financialjuice.com/News/9748661/Feds-Waller-What-Treasury-does-is-Treasurys-business.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:05:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748660",
-   "title": "Fed's Waller: That means investors are uncertain about world and dollar reserve currency status.",
-   "link": "https://www.financialjuice.com/News/9748660/Feds-Waller-That-means-investors-are-uncertain-about-world-and-dollar-reserve-currency-status.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:04:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748659",
-   "title": "Fed's Waller: Term premium is also rising.",
-   "link": "https://www.financialjuice.com/News/9748659/Feds-Waller-Term-premium-is-also-rising.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:04:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748658",
-   "title": "Fed's Waller: Convenience yield going away is a 'bad story' and raises yields.",
-   "link": "https://www.financialjuice.com/News/9748658/Feds-Waller-Convenience-yield-going-away-is-a-bad-story-and-raises-yields.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:03:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748657",
-   "title": "Fed's Waller: Zero population growth brings down yields and real rates.",
-   "link": "https://www.financialjuice.com/News/9748657/Feds-Waller-Zero-population-growth-brings-down-yields-and-real-rates.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:03:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748632",
-   "title": "Fed's Waller: Premium for US government debt may be fading",
-   "link": "https://www.financialjuice.com/News/9748632/Feds-Waller-Premium-for-US-government-debt-may-be-fading.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:01:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748631",
-   "title": "Fed's Waller: Yields climbing partly due to debt and AI investment demand.",
-   "link": "https://www.financialjuice.com/News/9748631/Feds-Waller-Yields-climbing-partly-due-to-debt-and-AI-investment-demand.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:01:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748624",
-   "title": "Fed's Waller: that trend has led me to increase neutral rate estimate",
-   "link": "https://www.financialjuice.com/News/9748624/Feds-Waller-that-trend-has-led-me-to-increase-neutral-rate-estimate.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:00:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748621",
-   "title": "Effective fed funds rate: 3.63% September 2nd vs 3.63% September 1st.",
-   "link": "https://www.financialjuice.com/News/9748621/Effective-fed-funds-rate-363-September-2nd-vs-363-September-1st.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:00:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748620",
-   "title": "Fed’s Waller: Research indicates Treasury premium vanished, pushing yields higher",
-   "link": "https://www.financialjuice.com/News/9748620/Feds-Waller-Research-indicates-Treasury-premium-vanished-pushing-yields-higher.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 13:00:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748619",
-   "title": "Fed's Waller: Maybe doesn't mean you walk off a cliff, but yields may go up.",
-   "link": "https://www.financialjuice.com/News/9748619/Feds-Waller-Maybe-doesnt-mean-you-walk-off-a-cliff-but-yields-may-go-up.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:59:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748618",
-   "title": "Fed's Waller: Can't keep running a 3% structural deficit.",
-   "link": "https://www.financialjuice.com/News/9748618/Feds-Waller-Cant-keep-running-a-3-structural-deficit.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:59:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748617",
-   "title": "Fed's Waller: Current rate setting could get us back to 2% inflation.",
-   "link": "https://www.financialjuice.com/News/9748617/Feds-Waller-Current-rate-setting-could-get-us-back-to-2-inflation.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:58:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748616",
-   "title": "Fed's Waller: Main Street American not seeing loose conditions.",
-   "link": "https://www.financialjuice.com/News/9748616/Feds-Waller-Main-Street-American-not-seeing-loose-conditions.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:58:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748615",
-   "title": "Fed's Waller: Loose financial conditions driven by the stock market.",
-   "link": "https://www.financialjuice.com/News/9748615/Feds-Waller-Loose-financial-conditions-driven-by-the-stock-market.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:57:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748614",
-   "title": "Fed's Waller: loose financial conditions is really a reflection of stock prices.",
-   "link": "https://www.financialjuice.com/News/9748614/Feds-Waller-loose-financial-conditions-is-really-a-reflection-of-stock-prices.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:57:38 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748613",
-   "title": "Fed's Waller: AI not yet showing up in firm profits.",
-   "link": "https://www.financialjuice.com/News/9748613/Feds-Waller-AI-not-yet-showing-up-in-firm-profits.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:57:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748612",
-   "title": "Fed's Waller: Mortgage rates and auto loan rates are not low.",
-   "link": "https://www.financialjuice.com/News/9748612/Feds-Waller-Mortgage-rates-and-auto-loan-rates-are-not-low.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:57:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748611",
-   "title": "Fed's Waller: AI hasn't shown up yet in data.",
-   "link": "https://www.financialjuice.com/News/9748611/Feds-Waller-AI-hasnt-shown-up-yet-in-data.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:56:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748610",
-   "title": "Fed's Waller: I think potential growth is rising.",
-   "link": "https://www.financialjuice.com/News/9748610/Feds-Waller-I-think-potential-growth-is-rising.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:55:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748609",
-   "title": "Fed's Waller: Could see disinflation from AI; potential is rising.",
-   "link": "https://www.financialjuice.com/News/9748609/Feds-Waller-Could-see-disinflation-from-AI-potential-is-rising.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:55:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748608",
-   "title": "Fed's Waller: If increasing potential capacity, then increased output is not inflationary.",
-   "link": "https://www.financialjuice.com/News/9748608/Feds-Waller-If-increasing-potential-capacity-then-increased-output-is-not-inflationary.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:55:22 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748607",
-   "title": "Fed's Waller: Maybe should push aside nonmarket prices.",
-   "link": "https://www.financialjuice.com/News/9748607/Feds-Waller-Maybe-should-push-aside-nonmarket-prices.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:54:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748606",
-   "title": "Credit Agricole on NFP - FJElite",
-   "link": "https://www.financialjuice.com/News/9748606/Credit-Agricole-on-NFP---FJElite.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:54:28 GMT",
-   "desc": "After a period of strength in the spring, the July jobs report came in much weaker than expected, highlighted by an outright decline in NFP along with notable downward revisions to prior months. In August, we look for some bounce back compared to last month, though we anticipate that the report could be somewhat of a mixed bag overall. We expect NFP to rebound, projecting an increase of+65k following the decline of-23k in July. This would represent a clear improvement from last month, though it would still be below levels seen in the spring. ■ That said, we do see a couple of factors that could pose downside risks this month including: (1) seasonality, as August frequently surprises to the downside and (2) anecdotal reports of school budget cuts that could weigh on state &amp; local government education, which typically is the main driver of NSA NFP gains on the month. Despite an expected rebound in NFP, we look for the unemployment rate to edge back up to 4.2% from 4.1%. Here, the recent decline has been largely down to a dip in participation, and we think some payback is possible in August, providing upward pressure on the unemployment rate. Still, this would remain below the 4.5% level reached in November, which we currently see as the peak of the cycle."
-  },
-  {
-   "id": "9748605",
-   "title": "Fed's Waller: Don't want to raise rates into disinflation.",
-   "link": "https://www.financialjuice.com/News/9748605/Feds-Waller-Dont-want-to-raise-rates-into-disinflation.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:53:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748604",
-   "title": "Fed's Waller: But not taking big chances.",
-   "link": "https://www.financialjuice.com/News/9748604/Feds-Waller-But-not-taking-big-chances.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:53:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748603",
-   "title": "Fed's Waller: This is risk management.",
-   "link": "https://www.financialjuice.com/News/9748603/Feds-Waller-This-is-risk-management.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:53:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748602",
-   "title": "MUFG: USD/JPY Carry Index implies USD/JPY should be a lot lower - FJElite",
-   "link": "https://www.financialjuice.com/News/9748602/MUFG-USDJPY-Carry-Index-implies-USDJPY-should-be-a-lot-lower---FJElite.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:52:50 GMT",
-   "desc": "The yen is the top performer again in G10 today with the pricing of BoJ rate hikes continuing to build in the aftermath of the speech by policy board member Hajime Takata when he hinted that the BoJ could decide to hike by a larger size than 25bps. The market has responded with 30bps of tightening now priced for the meeting this month. The year ahead pricing is now close to 100bps. While we see it as plausible that the BoJ could hike by that amount over 12mths we do not see it as likely at all that the BoJ will hike by a larger amount than 25bps. A hike this month will only just confirm a pick-up in the pace from every six months to every three months. There is still scope to pick-up the pace further if required before considering outsized moves. We even doubt we will get back-to-back moves but that’s more plausible."
-  },
-  {
-   "id": "9748601",
-   "title": "Fed's Waller: Little cost to wait one meeting.",
-   "link": "https://www.financialjuice.com/News/9748601/Feds-Waller-Little-cost-to-wait-one-meeting.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:52:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748600",
-   "title": "Fed's Waller: Give disinflation a chance; we can wait one meeting.",
-   "link": "https://www.financialjuice.com/News/9748600/Feds-Waller-Give-disinflation-a-chance-we-can-wait-one-meeting.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:52:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748599",
-   "title": "Fed's Waller: Might see a significant drop in core with revisions.",
-   "link": "https://www.financialjuice.com/News/9748599/Feds-Waller-Might-see-a-significant-drop-in-core-with-revisions.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:51:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748598",
-   "title": "Fed's Waller: Don't want to put a number on it, but if the 3-month number gets to 2.8, that's fine.",
-   "link": "https://www.financialjuice.com/News/9748598/Feds-Waller-Dont-want-to-put-a-number-on-it-but-if-the-3-month-number-gets-to-28-thats-fine.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:51:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748597",
-   "title": "Fed's Waller: I'll let you define what hot is.",
-   "link": "https://www.financialjuice.com/News/9748597/Feds-Waller-Ill-let-you-define-what-hot-is.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:50:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748596",
-   "title": "Fed's Waller: If that reverses in august willing to pull trigger on rate hike.",
-   "link": "https://www.financialjuice.com/News/9748596/Feds-Waller-If-that-reverses-in-august-willing-to-pull-trigger-on-rate-hike.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:50:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748595",
-   "title": "Fed's Waller: Willing to sit and wait and be patient.",
-   "link": "https://www.financialjuice.com/News/9748595/Feds-Waller-Willing-to-sit-and-wait-and-be-patient.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:49:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748594",
-   "title": "Fed's Waller: We should start to see some lower numbers on inflation, expect a reasonable CPI.",
-   "link": "https://www.financialjuice.com/News/9748594/Feds-Waller-We-should-start-to-see-some-lower-numbers-on-inflation-expect-a-reasonable-CPI.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:49:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748593",
-   "title": "Fed's Waller: With CPI and PPI in hand, have a pretty accurate view of PCE inflation.",
-   "link": "https://www.financialjuice.com/News/9748593/Feds-Waller-With-CPI-and-PPI-in-hand-have-a-pretty-accurate-view-of-PCE-inflation.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:49:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748592",
-   "title": "BofA: Equity Stress Decreased The Most Last Week - FJElite",
-   "link": "https://www.financialjuice.com/News/9748592/BofA-Equity-Stress-Decreased-The-Most-Last-Week---FJElite.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:47:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748563",
-   "title": "Fed's Waller inclined to support holding policy rate steady at Fed's September 15-16 meeting if August inflation data shows continued progress.",
-   "link": "https://www.financialjuice.com/News/9748563/Feds-Waller-inclined-to-support-holding-policy-rate-steady-at-Feds-September-15-16-meeting-if-August-inflation-data-shows-continued-progress.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:38:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748562",
-   "title": "Fed's Waller: If August inflation data comes in hot, I would consider a September rate hike.",
-   "link": "https://www.financialjuice.com/News/9748562/Feds-Waller-If-August-inflation-data-comes-in-hot-I-would-consider-a-September-rate-hike.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:37:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748560",
-   "title": "Traders pare Fed hike bets after Fed's Waller points to disinflation.",
-   "link": "https://www.financialjuice.com/News/9748560/Traders-pare-Fed-hike-bets-after-Feds-Waller-points-to-disinflation-.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:36:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748558",
-   "title": "Fed’s Waller: Rate decision in September hinges on August inflation.",
-   "link": "https://www.financialjuice.com/News/9748558/Feds-Waller-Rate-decision-in-September-hinges-on-August-inflation.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:33:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748557",
-   "title": "US short-term interest rate futures jump after Waller says he'd support holding policy rate steady if August inflation data extends recent progress.",
-   "link": "https://www.financialjuice.com/News/9748557/US-short-term-interest-rate-futures-jump-after-Waller-says-hed-support-holding-policy-rate-steady-if-August-inflation-data-extends-recent-progress.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:32:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748556",
-   "title": "Waller: Pending revisions to Commerce Department non-market price estimate could reduce 12-month PCE by a few tenths of a percentage point",
-   "link": "https://www.financialjuice.com/News/9748556/Waller-Pending-revisions-to-Commerce-Department-non-market-price-estimate-could-reduce-12-month-PCE-by-a-few-tenths-of-a-percentage-point.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:32:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748555",
-   "title": "Waller sees considerable improvement with encouraging pace in three-month core inflation",
-   "link": "https://www.financialjuice.com/News/9748555/Waller-sees-considerable-improvement-with-encouraging-pace-in-three-month-core-inflation.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:32:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748554",
-   "title": "Waller: personal consumption expenditures, core PCE not best indicator of inflation direction",
-   "link": "https://www.financialjuice.com/News/9748554/Waller-personal-consumption-expenditures-core-PCE-not-best-indicator-of-inflation-direction.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:32:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9748553",
-   "title": "Waller signals some upside risk to inflation, though wage growth aligns with 2% target",
-   "link": "https://www.financialjuice.com/News/9748553/Waller-signals-some-upside-risk-to-inflation-though-wage-growth-aligns-with-2-target.aspx?xy=rss",
-   "pubDate": "Thu, 03 Sep 2026 12:32:05 GMT",
    "desc": ""
   }
  ]
