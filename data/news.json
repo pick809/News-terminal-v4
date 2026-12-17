@@ -1,7 +1,707 @@
 {
- "updated_at": "2026-12-17T15:25:19.016863+00:00",
+ "updated_at": "2026-12-17T19:50:45.988452+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9899495",
+   "title": "Trump on chips: We have to strengthen up laws.",
+   "link": "https://www.financialjuice.com/News/9899495/Trump-on-chips-We-have-to-strengthen-up-laws.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:49:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899494",
+   "title": "Trump on chips sent to China: We fight very hard for advanced chips to remain in our control. $NVDA",
+   "link": "https://www.financialjuice.com/News/9899494/Trump-on-chips-sent-to-China-We-fight-very-hard-for-advanced-chips-to-remain-in-our-control-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:48:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899481",
+   "title": "Trump: Lutnick defended himself very well.",
+   "link": "https://www.financialjuice.com/News/9899481/Trump-Lutnick-defended-himself-very-well.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:44:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899480",
+   "title": "Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%",
+   "link": "https://www.financialjuice.com/News/9899480/Brent-crude-futures-settle-at-8966bbl-up-348-404.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:42:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899479",
+   "title": "WATCH LIVE: Trump Speaks",
+   "link": "https://www.financialjuice.com/News/9899479/WATCH-LIVE-Trump-Speaks.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:39:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899478",
+   "title": "Claude: Launches enterprise frontier safeguards with zero data retention in beta.",
+   "link": "https://www.financialjuice.com/News/9899478/Claude-Launches-enterprise-frontier-safeguards-with-zero-data-retention-in-beta.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:38:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899477",
+   "title": "Claude: Companies building products on Claude can now offer their eligible customers zero data retention",
+   "link": "https://www.financialjuice.com/News/9899477/Claude-Companies-building-products-on-Claude-can-now-offer-their-eligible-customers-zero-data-retention.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:38:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899476",
+   "title": "Meta plans to grow WhatsApp offerings - The Information. $META",
+   "link": "https://www.financialjuice.com/News/9899476/Meta-plans-to-grow-WhatsApp-offerings---The-Information-META.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:33:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899473",
+   "title": "Meta plans enterprise version of Muse in 1H 2027 - The Information. $META",
+   "link": "https://www.financialjuice.com/News/9899473/Meta-plans-enterprise-version-of-Muse-in-1H-2027---The-Information-META.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:32:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899472",
+   "title": "Meta plans enterprise version of its Muse assistant - The Information. $META",
+   "link": "https://www.financialjuice.com/News/9899472/Meta-plans-enterprise-version-of-its-Muse-assistant---The-Information-META.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:32:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899471",
+   "title": "NYMEX Nat Gas January futures settle at $3.6070/MMBTU.",
+   "link": "https://www.financialjuice.com/News/9899471/NYMEX-Nat-Gas-January-futures-settle-at-36070MMBTU.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:31:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899470",
+   "title": "NYMEX diesel January futures settle at $3.3443 a gallon",
+   "link": "https://www.financialjuice.com/News/9899470/NYMEX-diesel-January-futures-settle-at-33443-a-gallon.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:31:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899469",
+   "title": "NYMEX gasoline January futures settle at $2.4621 a gallon",
+   "link": "https://www.financialjuice.com/News/9899469/NYMEX-gasoline-January-futures-settle-at-24621-a-gallon.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:31:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899468",
+   "title": "NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%",
+   "link": "https://www.financialjuice.com/News/9899468/NYMEX-WTI-crude-futures-settle-at-8151-a-barrel-up-317-405.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:30:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899439",
+   "title": "Treasury debt buyback targets coupons maturing in 2031 - 2033; Treasury receives $4.893B of offers, accepts $897M; accepts 11 of 25 eligible issues",
+   "link": "https://www.financialjuice.com/News/9899439/Treasury-debt-buyback-targets-coupons-maturing-in-2031---2033-Treasury-receives-4893B-of-offers-accepts-897M-accepts-11-of-25-eligible-issues.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 19:02:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899422",
+   "title": "Nvidia is seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under new model $NVDA",
+   "link": "https://www.financialjuice.com/News/9899422/Nvidia-is-seeking-commitments-of-multiple-years-from-cloud-computing-companies-to-use-its-latest-Vera-Rubin-200-chips-under-new-model-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:45:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899421",
+   "title": "Nvidia proposes new revenue-sharing terms to cloud providers $NVDA",
+   "link": "https://www.financialjuice.com/News/9899421/Nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:44:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899420",
+   "title": "Nvidia to retain ownership of overseas chips under new approach $NVDA",
+   "link": "https://www.financialjuice.com/News/9899420/Nvidia-to-retain-ownership-of-overseas-chips-under-new-approach-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:41:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899419",
+   "title": "Nvidia offers details of business model shift announced December 10th $NVDA",
+   "link": "https://www.financialjuice.com/News/9899419/Nvidia-offers-details-of-business-model-shift-announced-December-10th-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:41:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899411",
+   "title": "Mistral AI launches Mistral 5 Nano and Flash with Nvidia $NVDA",
+   "link": "https://www.financialjuice.com/News/9899411/Mistral-AI-launches-Mistral-5-Nano-and-Flash-with-Nvidia-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:28:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899389",
+   "title": "Fitch Ratings: North American private credit conditions weaken modestly in Q3 2026",
+   "link": "https://www.financialjuice.com/News/9899389/Fitch-Ratings-North-American-private-credit-conditions-weaken-modestly-in-Q3-2026.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:15:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899385",
+   "title": "Iran claims vessel hit mine, caught fire in Eastern Hormuz - IRNA",
+   "link": "https://www.financialjuice.com/News/9899385/Iran-claims-vessel-hit-mine-caught-fire-in-Eastern-Hormuz---IRNA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:07:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899377",
+   "title": "Anthropic: Live translation available in beta on iPhone & Android for Pro, Max, Ultra plans $ANT",
+   "link": "https://www.financialjuice.com/News/9899377/Anthropic-Live-translation-available-in-beta-on-iPhone--Android-for-Pro-Max-Ultra-plans-ANT.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:01:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899376",
+   "title": "Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max & Ultra plans, not yet on Team or Enterprise $ANT",
+   "link": "https://www.financialjuice.com/News/9899376/Anthropic-Launching-Quick-Write-in-beta-in-the-Claude-desktop-app-available-on-Free-Pro-Max--Ultra-plans-not-yet-on-Team-or-Enterprise-ANT.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 18:00:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899342",
+   "title": "Microsoft withheld Copilot figure after seat growth slowed sharply; ended September with ~38m paid seats for Copilot - The Information.",
+   "link": "https://www.financialjuice.com/News/9899342/Microsoft-withheld-Copilot-figure-after-seat-growth-slowed-sharply-ended-September-with-38m-paid-seats-for-Copilot---The-Information.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:22:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899341",
+   "title": "US State Department takes some systems offline following 'potential security incident' - Internal Memo.",
+   "link": "https://www.financialjuice.com/News/9899341/US-State-Department-takes-some-systems-offline-following-potential-security-incident---Internal-Memo.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:21:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899340",
+   "title": "US Commerce Secretary Lutnick hearing is over.",
+   "link": "https://www.financialjuice.com/News/9899340/US-Commerce-Secretary-Lutnick-hearing-is-over.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:19:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899339",
+   "title": "US AG Blanche: Not aware of any immediate Alice Huang charges.",
+   "link": "https://www.financialjuice.com/News/9899339/US-AG-Blanche-Not-aware-of-any-immediate-Alice-Huang-charges.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:18:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899322",
+   "title": "US Senator Tim Scott: Will propose codifying the affiliates rule.",
+   "link": "https://www.financialjuice.com/News/9899322/US-Senator-Tim-Scott-Will-propose-codifying-the-affiliates-rule.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:16:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899319",
+   "title": "US Commerce Secretary Lutnick: US Treasury Secretary Bessent is in charge of export control policy, and he is an implementer.",
+   "link": "https://www.financialjuice.com/News/9899319/US-Commerce-Secretary-Lutnick-US-Treasury-Secretary-Bessent-is-in-charge-of-export-control-policy-and-he-is-an-implementer.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:09:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899318",
+   "title": "US Commerce Secretary Lutnick: Trump, Bessent, and Greer lead China export controls.",
+   "link": "https://www.financialjuice.com/News/9899318/US-Commerce-Secretary-Lutnick-Trump-Bessent-and-Greer-lead-China-export-controls.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:09:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899317",
+   "title": "US Commerce Secretary Lutnick: Jensen Huang was no fan of my actions. $NVDA",
+   "link": "https://www.financialjuice.com/News/9899317/US-Commerce-Secretary-Lutnick-Jensen-Huang-was-no-fan-of-my-actions-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:08:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899316",
+   "title": "Lawmakers write tech firms including Meta and SpaceXAI - Politico. $SPCX $META",
+   "link": "https://www.financialjuice.com/News/9899316/Lawmakers-write-tech-firms-including-Meta-and-SpaceXAI---Politico-SPCX-META.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:04:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899315",
+   "title": "OpenAI, Google, and Meta queried over AI threat to privacy - Politico. $GOOGL $META",
+   "link": "https://www.financialjuice.com/News/9899315/OpenAI-Google-and-Meta-queried-over-AI-threat-to-privacy---Politico-GOOGL-META.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:04:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899314",
+   "title": "US Commerce Secretary Lutnick: You can't let Nvidia and AMD off the hook. They must know where their chips are. $NVDA $AMD",
+   "link": "https://www.financialjuice.com/News/9899314/US-Commerce-Secretary-Lutnick-You-cant-let-Nvidia-and-AMD-off-the-hook-They-must-know-where-their-chips-are-NVDA-AMD.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:03:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899310",
+   "title": "UK's PM Burnham: Have developed good personal relations with Trump.",
+   "link": "https://www.financialjuice.com/News/9899310/UKs-PM-Burnham-Have-developed-good-personal-relations-with-Trump.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:00:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899309",
+   "title": "US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.",
+   "link": "https://www.financialjuice.com/News/9899309/US-30-yr-fixed-rate-mortgage-averages-715-in-Dec-17-week-vs-723-prior-week---Freddie-Mac.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 17:00:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899307",
+   "title": "Israeli FM Lapid visited Abu Dhabi, met with Emirati FM - Axios.",
+   "link": "https://www.financialjuice.com/News/9899307/Israeli-FM-Lapid-visited-Abu-Dhabi-met-with-Emirati-FM---Axios.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:58:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899306",
+   "title": "Fitch Ratings: Rising AI use could pressure European banks' deposit costs",
+   "link": "https://www.financialjuice.com/News/9899306/Fitch-Ratings-Rising-AI-use-could-pressure-European-banks-deposit-costs.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:57:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899305",
+   "title": "UK's PM Burnham: The UK state is quite bloated at the national level.",
+   "link": "https://www.financialjuice.com/News/9899305/UKs-PM-Burnham-The-UK-state-is-quite-bloated-at-the-national-level.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:49:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899290",
+   "title": "US Commerce Secretary Lutnick: If China ever attacks Taiwan, we are in big trouble.",
+   "link": "https://www.financialjuice.com/News/9899290/US-Commerce-Secretary-Lutnick-If-China-ever-attacks-Taiwan-we-are-in-big-trouble.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:45:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899283",
+   "title": "US Commerce Secretary Lutnick: Never asked staff to delay, narrow, or discontinue probe or enforcement action involving Megaspeed",
+   "link": "https://www.financialjuice.com/News/9899283/US-Commerce-Secretary-Lutnick-Never-asked-staff-to-delay-narrow-or-discontinue-probe-or-enforcement-action-involving-Megaspeed.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:39:30 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899280",
+   "title": "US 4-Week Bill Auction",
+   "link": "https://www.financialjuice.com/News/9899280/US-4-Week-Bill-Auction.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:33:03 GMT",
+   "desc": "&nbsp;High Yield 4.135% &nbsp;Bid-to-cover 2.94 &nbsp;Sells $100 bln &nbsp;Awards 11.97% of bids at high"
+  },
+  {
+   "id": "9899279",
+   "title": "Traders add to BoE rate bets; favor three 25bps hikes next year.",
+   "link": "https://www.financialjuice.com/News/9899279/Traders-add-to-BoE-rate-bets-favor-three-25bps-hikes-next-year.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:32:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899268",
+   "title": "US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)",
+   "link": "https://www.financialjuice.com/News/9899268/US-4-Week-Bill-High-Yield-Actual-4135-Forecast---Previous-4105.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:31:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899267",
+   "title": "US 4-Week Bill Bid-to-Cover Actual 2.94 (Forecast -, Previous 2.920)",
+   "link": "https://www.financialjuice.com/News/9899267/US-4-Week-Bill-Bid-to-Cover-Actual-294-Forecast---Previous-2920.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:31:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899263",
+   "title": "US Commerce Secretary Lutnick: Don't know if Jensen Huang was aligned with Alice Huang on smuggling. $NVDA",
+   "link": "https://www.financialjuice.com/News/9899263/US-Commerce-Secretary-Lutnick-Dont-know-if-Jensen-Huang-was-aligned-with-Alice-Huang-on-smuggling-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:30:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899262",
+   "title": "US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA",
+   "link": "https://www.financialjuice.com/News/9899262/US-Commerce-Secretary-Lutnick-Sure-Jensen-Huang-should-be-investigated-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:29:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899261",
+   "title": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in the UAE.",
+   "link": "https://www.financialjuice.com/News/9899261/UKMTO-Received-multiple-reports-from-verified-sources-of-an-incident-within-the-Fujairah-anchorage-in-the-UAE.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:29:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899260",
+   "title": "Grok Build: Introducing Grok build for Android",
+   "link": "https://www.financialjuice.com/News/9899260/Grok-Build-Introducing-Grok-build-for-Android.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:24:35 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899259",
+   "title": "US Commerce Secretary Lutnick: Didn't blacklist Megaspeed because of active probe",
+   "link": "https://www.financialjuice.com/News/9899259/US-Commerce-Secretary-Lutnick-Didnt-blacklist-Megaspeed-because-of-active-probe.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:22:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899258",
+   "title": "US Commerce Secretary Lutnick: I think China blocked H200s at the border. $NVDA",
+   "link": "https://www.financialjuice.com/News/9899258/US-Commerce-Secretary-Lutnick-I-think-China-blocked-H200s-at-the-border-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:19:30 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899257",
+   "title": "US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA",
+   "link": "https://www.financialjuice.com/News/9899257/US-Commerce-Secretary-Lutnick-Not-sure-127000-H200s-ever-made-it-into-China-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:19:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899252",
+   "title": "US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule",
+   "link": "https://www.financialjuice.com/News/9899252/US-Commerce-Secretary-Lutnick-blames-US-Treasury-Secretary-Bessent-and-USTR-Greer-for-suspending-affiliate-rule.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:17:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899234",
+   "title": "Fed bids for 4-week bills total $8.2 bln",
+   "link": "https://www.financialjuice.com/News/9899234/Fed-bids-for-4-week-bills-total-82-bln.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:15:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899233",
+   "title": "US Energy Secretary Wright: Talks with China on oil are in early stages.",
+   "link": "https://www.financialjuice.com/News/9899233/US-Energy-Secretary-Wright-Talks-with-China-on-oil-are-in-early-stages.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:15:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899228",
+   "title": "US Commerce Secretary Lutnick: Staff never talked to me about megaspeed, smuggling",
+   "link": "https://www.financialjuice.com/News/9899228/US-Commerce-Secretary-Lutnick-Staff-never-talked-to-me-about-megaspeed-smuggling.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:14:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899227",
+   "title": "US Energy Secretary Wright: Any deal to send China crude oil would be  business deals, not government to government",
+   "link": "https://www.financialjuice.com/News/9899227/US-Energy-Secretary-Wright-Any-deal-to-send-China-crude-oil-would-be--business-deals-not-government-to-government.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:11:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899226",
+   "title": "US Commerce Secretary Lutnick: I never stopped anybody from being on the trade blacklist",
+   "link": "https://www.financialjuice.com/News/9899226/US-Commerce-Secretary-Lutnick-I-never-stopped-anybody-from-being-on-the-trade-blacklist.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:05:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899218",
+   "title": "US Commerce Secretary Lutnick: Rule blocking us data centers from serving Chinese customers remotely should be published in the next couple of weeks",
+   "link": "https://www.financialjuice.com/News/9899218/US-Commerce-Secretary-Lutnick-Rule-blocking-us-data-centers-from-serving-Chinese-customers-remotely-should-be-published-in-the-next-couple-of-weeks.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:01:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899217",
+   "title": "US Treasury Auction Schedule",
+   "link": "https://www.financialjuice.com/News/9899217/US-Treasury-Auction-Schedule.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:01:10 GMT",
+   "desc": "US to sell $95 bln of 3-Month Bills on December 21, to settle on December 24 US to sell $82 bln of 6-Month Bills on December 21, to settle on December 24 US to sell $54 bln of 52-Week Bills on December 22, to settle on December 24 US to sell $13 bln of reopened 20-Year Bonds on December 22, to settle on December 28 US to sell $24 bln of reopened 5-Year TIPS on December 23, to settle on December 31"
+  },
+  {
+   "id": "9899211",
+   "title": "Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)",
+   "link": "https://www.financialjuice.com/News/9899211/Kansas-City-Fed-Manufacturing-Actual-20-Forecast---Previous-23.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 16:00:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899210",
+   "title": "Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)",
+   "link": "https://www.financialjuice.com/News/9899210/Kansas-City-Fed-Composite-Index-Actual-14-Forecast-14-Previous-18.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:58:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899209",
+   "title": "US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA",
+   "link": "https://www.financialjuice.com/News/9899209/US-Commerce-Secretary-Lutnick-denies-son-sold-Nvidia-stock-after-smuggling-briefing-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:57:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899208",
+   "title": "FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL",
+   "link": "https://www.financialjuice.com/News/9899208/FERC-approves-pipe-for-Oracle-OpenAI-data-center-in-New-Mexico-ORCL.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:56:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899207",
+   "title": "House passes bill to ban Chinese cars from the US market.",
+   "link": "https://www.financialjuice.com/News/9899207/House-passes-bill-to-ban-Chinese-cars-from-the-US-market.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:56:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899206",
+   "title": "US Commerce Secretary Lutnick denies sole responsibility for end-use review rules",
+   "link": "https://www.financialjuice.com/News/9899206/US-Commerce-Secretary-Lutnick-denies-sole-responsibility-for-end-use-review-rules.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:54:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899205",
+   "title": "US Commerce Secretary Lutnick: Don't know if Jensen Huang put national security at risk",
+   "link": "https://www.financialjuice.com/News/9899205/US-Commerce-Secretary-Lutnick-Dont-know-if-Jensen-Huang-put-national-security-at-risk.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:52:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899204",
+   "title": "US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA",
+   "link": "https://www.financialjuice.com/News/9899204/US-Commerce-Secretary-Lutnick-Dont-think-Jensen-Huang-should-be-indicted-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:52:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899203",
+   "title": "US Commerce Secretary Lutnick: I don't think Huang knew Megaspeed was smuggling.",
+   "link": "https://www.financialjuice.com/News/9899203/US-Commerce-Secretary-Lutnick-I-dont-think-Huang-knew-Megaspeed-was-smuggling.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:51:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899202",
+   "title": "Binance: Target single-use addresses for eligible cold-wallet operations by the end of March 2027",
+   "link": "https://www.financialjuice.com/News/9899202/Binance-Target-single-use-addresses-for-eligible-cold-wallet-operations-by-the-end-of-March-2027.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:51:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899201",
+   "title": "Binance: Binance.com to complete post-quantum system upgrades by January 31st, 2027",
+   "link": "https://www.financialjuice.com/News/9899201/Binance-Binancecom-to-complete-post-quantum-system-upgrades-by-January-31st-2027.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:51:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899200",
+   "title": "US Commerce Secretary Lutnick: I do believe Megaspeed is a smuggler.",
+   "link": "https://www.financialjuice.com/News/9899200/US-Commerce-Secretary-Lutnick-I-do-believe-Megaspeed-is-a-smuggler.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:51:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899199",
+   "title": "US Commerce Secretary Lutnick: Working on a rule to include a tracker in chip software; seeking to have chips brick themselves when in China.",
+   "link": "https://www.financialjuice.com/News/9899199/US-Commerce-Secretary-Lutnick-Working-on-a-rule-to-include-a-tracker-in-chip-software-seeking-to-have-chips-brick-themselves-when-in-China.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:50:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899198",
+   "title": "US ban on Chinese cars is on track for final passage in the House",
+   "link": "https://www.financialjuice.com/News/9899198/US-ban-on-Chinese-cars-is-on-track-for-final-passage-in-the-House.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:49:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899197",
+   "title": "US Commerce Secretary Lutnick: There's a rule coming on foreign misuse of US-based data centers.",
+   "link": "https://www.financialjuice.com/News/9899197/US-Commerce-Secretary-Lutnick-Theres-a-rule-coming-on-foreign-misuse-of-US-based-data-centers.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:49:35 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899196",
+   "title": "US Commerce Secretary Lutnick: Nobody asked him not to put Megaspeed on the Commerce entity list.",
+   "link": "https://www.financialjuice.com/News/9899196/US-Commerce-Secretary-Lutnick-Nobody-asked-him-not-to-put-Megaspeed-on-the-Commerce-entity-list.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:49:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899195",
+   "title": "US Commerce Secretary Lutnick: Wouldn't know who is on Megaspeed's no-sell list",
+   "link": "https://www.financialjuice.com/News/9899195/US-Commerce-Secretary-Lutnick-Wouldnt-know-who-is-on-Megaspeeds-no-sell-list.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:48:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899185",
+   "title": "US Commerce Secretary Lutnick: I do not know what entities are on Nvidia's no-sell list $NVDA",
+   "link": "https://www.financialjuice.com/News/9899185/US-Commerce-Secretary-Lutnick-I-do-not-know-what-entities-are-on-Nvidias-no-sell-list-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:47:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899184",
+   "title": "Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA",
+   "link": "https://www.financialjuice.com/News/9899184/Senate-Banking-Committee-requests-Nvidia-board-testimony-before-January-29th-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:46:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899183",
+   "title": "Trump maintains complete confidence in Lutnick - US Official",
+   "link": "https://www.financialjuice.com/News/9899183/Trump-maintains-complete-confidence-in-Lutnick---US-Official.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:46:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899178",
+   "title": "Fitch Ratings: Expect Middle Eastern liquefied natural gas exports to recover steadily over 2027.",
+   "link": "https://www.financialjuice.com/News/9899178/Fitch-Ratings-Expect-Middle-Eastern-liquefied-natural-gas-exports-to-recover-steadily-over-2027.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:44:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899177",
+   "title": "US Commerce Secretary Lutnick: We're able to check the location of licensed chips in China.",
+   "link": "https://www.financialjuice.com/News/9899177/US-Commerce-Secretary-Lutnick-Were-able-to-check-the-location-of-licensed-chips-in-China.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:43:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899176",
+   "title": "Fitch Ratings: Oil prices will fall in 2027, but the geopolitical risk premium will stay.",
+   "link": "https://www.financialjuice.com/News/9899176/Fitch-Ratings-Oil-prices-will-fall-in-2027-but-the-geopolitical-risk-premium-will-stay.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:41:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899175",
+   "title": "US Commerce Secretary Lutnick: 127,000 H200 chips were sold, licensed. $NVDA",
+   "link": "https://www.financialjuice.com/News/9899175/US-Commerce-Secretary-Lutnick-127000-H200-chips-were-sold-licensed-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:40:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899174",
+   "title": "Senate Banking Committee: Teter and Kessler asked to publicly testify",
+   "link": "https://www.financialjuice.com/News/9899174/Senate-Banking-Committee-Teter-and-Kessler-asked-to-publicly-testify-.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:39:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899173",
+   "title": "BoE Market Reactions, Deviations & Sentiment - FJElite",
+   "link": "https://www.financialjuice.com/News/9899173/BoE-Market-Reactions-Deviations--Sentiment---FJElite.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:39:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899172",
+   "title": "Senate Banking on Export Control Probe: Will subpoena if necessary to conduct oversight",
+   "link": "https://www.financialjuice.com/News/9899172/Senate-Banking-on-Export-Control-Probe-Will-subpoena-if-necessary-to-conduct-oversight.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:38:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899171",
+   "title": "Putin: Russia is open to dialogue and restoring ties",
+   "link": "https://www.financialjuice.com/News/9899171/Putin-Russia-is-open-to-dialogue-and-restoring-ties.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:34:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899170",
+   "title": "US Commerce Secretary Lutnick blames Bessent and Greer on Entity List, China.",
+   "link": "https://www.financialjuice.com/News/9899170/US-Commerce-Secretary-Lutnick-blames-Bessent-and-Greer-on-Entity-List-China.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:34:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899169",
+   "title": "US Commerce Secretary Lutnick admits megaspeed entities kept getting Nvidia chips $NVDA",
+   "link": "https://www.financialjuice.com/News/9899169/US-Commerce-Secretary-Lutnick-admits-megaspeed-entities-kept-getting-Nvidia-chips-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:33:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899152",
+   "title": "BoE Gov. Bailey: I haven't seen energy inflation passing through.",
+   "link": "https://www.financialjuice.com/News/9899152/BoE-Gov-Bailey-I-havent-seen-energy-inflation-passing-through.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:30:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899151",
+   "title": "BoE Gov. Bailey: Lower inflation peak due to energy prices",
+   "link": "https://www.financialjuice.com/News/9899151/BoE-Gov-Bailey-Lower-inflation-peak-due-to-energy-prices.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:30:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899150",
+   "title": "BoE Gov. Bailey: can’t rule out that we’ll have to raise rates",
+   "link": "https://www.financialjuice.com/News/9899150/BoE-Gov-Bailey-cant-rule-out-that-well-have-to-raise-rates.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:30:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899149",
+   "title": "BoE Gov. Bailey: Evidence did not justify a back-to-back hike.",
+   "link": "https://www.financialjuice.com/News/9899149/BoE-Gov-Bailey-Evidence-did-not-justify-a-back-to-back-hike.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:30:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899145",
+   "title": "BoE Gov. Bailey: Services inflation strong, watching carefully.",
+   "link": "https://www.financialjuice.com/News/9899145/BoE-Gov-Bailey-Services-inflation-strong-watching-carefully.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:30:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899141",
+   "title": "US Commerce Secretary Lutnick: Did not know Trump was trading Nvidia stock $NVDA",
+   "link": "https://www.financialjuice.com/News/9899141/US-Commerce-Secretary-Lutnick-Did-not-know-Trump-was-trading-Nvidia-stock-NVDA.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:30:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899140",
+   "title": "EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)",
+   "link": "https://www.financialjuice.com/News/9899140/EIA-Natural-Gas-Change-BCF-Actual--55B-Forecast--42B-Previous--23B.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:30:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899139",
+   "title": "US Commerce Secretary Lutnick: Nobody asked me not to put Megaspeed on Commerce Entity List.",
+   "link": "https://www.financialjuice.com/News/9899139/US-Commerce-Secretary-Lutnick-Nobody-asked-me-not-to-put-Megaspeed-on-Commerce-Entity-List.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:29:35 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9899138",
+   "title": "A hike in February is highly unlikely; the first opportunity for a move would be in March if data confirms trends - ECB Sources",
+   "link": "https://www.financialjuice.com/News/9899138/A-hike-in-February-is-highly-unlikely-the-first-opportunity-for-a-move-would-be-in-March-if-data-confirms-trends---ECB-Sources.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 15:28:32 GMT",
+   "desc": ""
+  },
   {
    "id": "9899136",
    "title": "US Commerce Secretary Lutnick: Chinese compute is based on Biden-approved chips",
@@ -139300,706 +140000,6 @@
    "title": "US 3-Month Bill Bid-to-Cover Actual 2.61 (Forecast -, Previous 2.770)",
    "link": "https://www.financialjuice.com/News/9754301/US-3-Month-Bill-Bid-to-Cover-Actual-261-Forecast---Previous-2770.aspx?xy=rss",
    "pubDate": "Tue, 08 Sep 2026 15:32:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754300",
-   "title": "US 3-Month Bill High Yield Actual 3.8% (Forecast -, Previous 3.770%)",
-   "link": "https://www.financialjuice.com/News/9754300/US-3-Month-Bill-High-Yield-Actual-38-Forecast---Previous-3770.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:32:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754297",
-   "title": "US 6-Month Bill High Yield Actual 3.89% (Forecast -, Previous 3.885%)",
-   "link": "https://www.financialjuice.com/News/9754297/US-6-Month-Bill-High-Yield-Actual-389-Forecast---Previous-3885.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:32:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754291",
-   "title": "US Treasury Secretary Bessent: We've got to get more supply going in the housing market.",
-   "link": "https://www.financialjuice.com/News/9754291/US-Treasury-Secretary-Bessent-Weve-got-to-get-more-supply-going-in-the-housing-market.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:30:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754290",
-   "title": "US Treasury Secretary Bessent: Higher interest rates haven't pulled down house prices.",
-   "link": "https://www.financialjuice.com/News/9754290/US-Treasury-Secretary-Bessent-Higher-interest-rates-havent-pulled-down-house-prices.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:29:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754289",
-   "title": "US Treasury Secretary Bessent: We're seeing the opposite of people buying German bunds vs US bonds.",
-   "link": "https://www.financialjuice.com/News/9754289/US-Treasury-Secretary-Bessent-Were-seeing-the-opposite-of-people-buying-German-bunds-vs-US-bonds.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:29:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754288",
-   "title": "US Treasury Secretary Bessent: If people were worried, they'd buy bunds vs treasuries.",
-   "link": "https://www.financialjuice.com/News/9754288/US-Treasury-Secretary-Bessent-If-people-were-worried-theyd-buy-bunds-vs-treasuries.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:28:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754287",
-   "title": "US Treasury Secretary Bessent rejects the idea that investors are scared about US credit.",
-   "link": "https://www.financialjuice.com/News/9754287/US-Treasury-Secretary-Bessent-rejects-the-idea-that-investors-are-scared-about-US-credit.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:28:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754286",
-   "title": "US Treasury Secretary Bessent: Fever was building in the bond market pre-buyback news.",
-   "link": "https://www.financialjuice.com/News/9754286/US-Treasury-Secretary-Bessent-Fever-was-building-in-the-bond-market-pre-buyback-news.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:26:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754285",
-   "title": "US Treasury Secretary Bessent: We make a market buying older bonds.",
-   "link": "https://www.financialjuice.com/News/9754285/US-Treasury-Secretary-Bessent-We-make-a-market-buying-older-bonds.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:26:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754284",
-   "title": "US Treasury Secretary Bessent: We can't pause on AI. China won't pause.",
-   "link": "https://www.financialjuice.com/News/9754284/US-Treasury-Secretary-Bessent-We-cant-pause-on-AI-China-wont-pause.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:24:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754283",
-   "title": "US Treasury Secretary Bessent: The American people must understand what AI does for them.",
-   "link": "https://www.financialjuice.com/News/9754283/US-Treasury-Secretary-Bessent-The-American-people-must-understand-what-AI-does-for-them.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:24:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754282",
-   "title": "US Treasury Secretary Bessent repeats: Hyperscalers did a bad job on AI communication.",
-   "link": "https://www.financialjuice.com/News/9754282/US-Treasury-Secretary-Bessent-repeats-Hyperscalers-did-a-bad-job-on-AI-communication.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:21:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754281",
-   "title": "US Treasury Secretary Bessent: Iron dome and US defense wouldn't matter if China wins AI.",
-   "link": "https://www.financialjuice.com/News/9754281/US-Treasury-Secretary-Bessent-Iron-dome-and-US-defense-wouldnt-matter-if-China-wins-AI.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:20:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754280",
-   "title": "US Treasury Secretary Bessent: Nothing would matter if China pulled away on AI.",
-   "link": "https://www.financialjuice.com/News/9754280/US-Treasury-Secretary-Bessent-Nothing-would-matter-if-China-pulled-away-on-AI.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:20:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754279",
-   "title": "Trump ends remarks at the event in DC.",
-   "link": "https://www.financialjuice.com/News/9754279/Trump-ends-remarks-at-the-event-in-DC.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:18:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754278",
-   "title": "US Treasury Secretary Bessent: We want Europe to do better, we're pulling for our allies.",
-   "link": "https://www.financialjuice.com/News/9754278/US-Treasury-Secretary-Bessent-We-want-Europe-to-do-better-were-pulling-for-our-allies.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:17:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754261",
-   "title": "US Treasury Secretary Bessent: Oil to be well supplied when the Iran and Ukraine wars are over.",
-   "link": "https://www.financialjuice.com/News/9754261/US-Treasury-Secretary-Bessent-Oil-to-be-well-supplied-when-the-Iran-and-Ukraine-wars-are-over.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:16:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754257",
-   "title": "Fed bids for 3-month bills total $7.1 bln.",
-   "link": "https://www.financialjuice.com/News/9754257/Fed-bids-for-3-month-bills-total-71-bln.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:15:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754256",
-   "title": "Fed bids for 6-month bills total $6.1 bln.",
-   "link": "https://www.financialjuice.com/News/9754256/Fed-bids-for-6-month-bills-total-61-bln.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:15:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754253",
-   "title": "US Treasury Secretary Bessent: There is a path for Ukraine.",
-   "link": "https://www.financialjuice.com/News/9754253/US-Treasury-Secretary-Bessent-There-is-a-path-for-Ukraine.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:15:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754252",
-   "title": "US Treasury Secretary Bessent: Europeans don't want to engage on Russia-Ukraine.",
-   "link": "https://www.financialjuice.com/News/9754252/US-Treasury-Secretary-Bessent-Europeans-dont-want-to-engage-on-Russia-Ukraine.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:14:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754251",
-   "title": "US Treasury Secretary Bessent: Wew want to work with the G7 plus and others on China trade.",
-   "link": "https://www.financialjuice.com/News/9754251/US-Treasury-Secretary-Bessent-Wew-want-to-work-with-the-G7-plus-and-others-on-China-trade.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:12:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754250",
-   "title": "US Treasury Secretary Bessent: We want to work with the EU and Canada on China.",
-   "link": "https://www.financialjuice.com/News/9754250/US-Treasury-Secretary-Bessent-We-want-to-work-with-the-EU-and-Canada-on-China.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:11:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754249",
-   "title": "US Treasury Secretary Bessent: The rest of the world is waking up on China.",
-   "link": "https://www.financialjuice.com/News/9754249/US-Treasury-Secretary-Bessent-The-rest-of-the-world-is-waking-up-on-China.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:10:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754248",
-   "title": "US Treasury Secretary Bessent: We're now seeing China's manufacturing jobs go down.",
-   "link": "https://www.financialjuice.com/News/9754248/US-Treasury-Secretary-Bessent-Were-now-seeing-Chinas-manufacturing-jobs-go-down.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:09:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754247",
-   "title": "US Treasury Secretary Bessent: I expect that the economy will pull more people back to workforce.",
-   "link": "https://www.financialjuice.com/News/9754247/US-Treasury-Secretary-Bessent-I-expect-that-the-economy-will-pull-more-people-back-to-workforce.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:07:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754246",
-   "title": "The EU and Canada plan far-reaching deal to strengthen partnership.",
-   "link": "https://www.financialjuice.com/News/9754246/The-EU-and-Canada-plan-far-reaching-deal-to-strengthen-partnership.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:06:30 GMT",
-   "desc": "The European Union and Canada are pursuing a new, all-encompassing relationship that will cover everything from trade to security, as the transatlantic partners seek to form a new alliance to counter the global power politics dominated by the United States and China. According to people familiar with the preparations, European Commission President von der Leyen, the EU&#39;s top executive, is expected to announce the plans during her state of the union address on September 16 in Strasbourg, France. Canadian Prime Minister Mark Carney will attend the speech and then address European lawmakers the next day."
-  },
-  {
-   "id": "9754245",
-   "title": "US Treasury Secretary Bessent hints at a coming government modernization initiative.",
-   "link": "https://www.financialjuice.com/News/9754245/US-Treasury-Secretary-Bessent-hints-at-a-coming-government-modernization-initiative.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:04:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754244",
-   "title": "US Treasury Secretary Bessent: I will unveil something on the government next week.",
-   "link": "https://www.financialjuice.com/News/9754244/US-Treasury-Secretary-Bessent-I-will-unveil-something-on-the-government-next-week.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:03:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754243",
-   "title": "Trump touts the stock market and economic data.",
-   "link": "https://www.financialjuice.com/News/9754243/Trump-touts-the-stock-market-and-economic-data.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:03:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754241",
-   "title": "NY Fed: Views about current and future personal financial situations deteriorated in August.",
-   "link": "https://www.financialjuice.com/News/9754241/NY-Fed-Views-about-current-and-future-personal-financial-situations-deteriorated-in-August.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:02:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754240",
-   "title": "NY Fed: Consumers in August projected higher future gasoline prices.",
-   "link": "https://www.financialjuice.com/News/9754240/NY-Fed-Consumers-in-August-projected-higher-future-gasoline-prices.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:02:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754239",
-   "title": "NY Fed: Labor market expectations were mixed in August.",
-   "link": "https://www.financialjuice.com/News/9754239/NY-Fed-Labor-market-expectations-were-mixed-in-August.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:01:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754238",
-   "title": "NY Fed: Expectations in August of higher unemployment rate were highest since April 2020.",
-   "link": "https://www.financialjuice.com/News/9754238/NY-Fed-Expectations-in-August-of-higher-unemployment-rate-were-highest-since-April-2020.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:01:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754224",
-   "title": "NY Fed: 3-year-ahead expected inflation at 3.2% in august versus July's 3.3%.",
-   "link": "https://www.financialjuice.com/News/9754224/NY-Fed-3-year-ahead-expected-inflation-at-32-in-august-versus-Julys-33.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:01:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754223",
-   "title": "NY Fed: US 5-year inflation expectations unchanged in august at 3%.",
-   "link": "https://www.financialjuice.com/News/9754223/NY-Fed-US-5-year-inflation-expectations-unchanged-in-august-at-3.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:00:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754218",
-   "title": "NY Fed 1 Yr Inflation Expectations Actual 3.58% (Forecast 3.6%, Previous 3.63%)",
-   "link": "https://www.financialjuice.com/News/9754218/NY-Fed-1-Yr-Inflation-Expectations-Actual-358-Forecast-36-Previous-363.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 15:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754217",
-   "title": "US Treasury Secretary Bessent repeats on inflation: There's short-term energy spike.",
-   "link": "https://www.financialjuice.com/News/9754217/US-Treasury-Secretary-Bessent-repeats-on-inflation-Theres-short-term-energy-spike.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:58:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754216",
-   "title": "Trump: US Commerce Secretary Lutnick has some faults but is excellent overall.",
-   "link": "https://www.financialjuice.com/News/9754216/Trump-US-Commerce-Secretary-Lutnick-has-some-faults-but-is-excellent-overall.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:58:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754215",
-   "title": "Trump reiterates Iran will never have a nuclear weapon.",
-   "link": "https://www.financialjuice.com/News/9754215/Trump-reiterates-Iran-will-never-have-a-nuclear-weapon.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:54:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754214",
-   "title": "US Treasury Secretary Bessent: A Canada trade war would add 0.02% to US inflation.",
-   "link": "https://www.financialjuice.com/News/9754214/US-Treasury-Secretary-Bessent-A-Canada-trade-war-would-add-002-to-US-inflation.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:53:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754213",
-   "title": "US Treasury Secretary Bessent: I think we will get through the Canada trade spat.",
-   "link": "https://www.financialjuice.com/News/9754213/US-Treasury-Secretary-Bessent-I-think-we-will-get-through-the-Canada-trade-spat.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:52:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754212",
-   "title": "Iran's IRGC Navy: We have captured an unmanned US submersible at entrance of the Strait of Hormuz - State Media.",
-   "link": "https://www.financialjuice.com/News/9754212/Irans-IRGC-Navy-We-have-captured-an-unmanned-US-submersible-at-entrance-of-the-Strait-of-Hormuz---State-Media.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:51:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754211",
-   "title": "US Treasury Secretary Bessent on Canada moves: Canada's PM Carney needs to stop campaigning.",
-   "link": "https://www.financialjuice.com/News/9754211/US-Treasury-Secretary-Bessent-on-Canada-moves-Canadas-PM-Carney-needs-to-stop-campaigning.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:50:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754210",
-   "title": "Kyiv’s allies see the war going into 2027 after Putin met with the US envoys.",
-   "link": "https://www.financialjuice.com/News/9754210/Kyivs-allies-see-the-war-going-into-2027-after-Putin-met-with-the-US-envoys.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:48:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754182",
-   "title": "BoE Gov. Bailey: We want to achieve a better quality debate on global imbalances when the UK hosts the G20 next year.",
-   "link": "https://www.financialjuice.com/News/9754182/BoE-Gov-Bailey-We-want-to-achieve-a-better-quality-debate-on-global-imbalances-when-the-UK-hosts-the-G20-next-year.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:43:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754181",
-   "title": "Canada extends it's federal fuel excise tax relief on gasoline.",
-   "link": "https://www.financialjuice.com/News/9754181/Canada-extends-its-federal-fuel-excise-tax-relief-on-gasoline.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:37:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754164",
-   "title": "Trump honors 9/11 victims, first responders at White House - WATCH LIVE",
-   "link": "https://www.financialjuice.com/News/9754164/Trump-honors-911-victims-first-responders-at-White-House---WATCH-LIVE.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:25:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754163",
-   "title": "BoE Gov. Bailey: We are seeing some signs of productivity picking up, not necessarily all in sectors that are exposed to AI.",
-   "link": "https://www.financialjuice.com/News/9754163/BoE-Gov-Bailey-We-are-seeing-some-signs-of-productivity-picking-up-not-necessarily-all-in-sectors-that-are-exposed-to-AI.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:24:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754162",
-   "title": "BoE Gov. Bailey: The labour market is softening, and the hiring rate is lower.",
-   "link": "https://www.financialjuice.com/News/9754162/BoE-Gov-Bailey-The-labour-market-is-softening-and-the-hiring-rate-is-lower.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:23:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754161",
-   "title": "BoE Gov. Bailey: Activity has been reasonable resilient, but weak by historic standards.",
-   "link": "https://www.financialjuice.com/News/9754161/BoE-Gov-Bailey-Activity-has-been-reasonable-resilient-but-weak-by-historic-standards.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:20:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754160",
-   "title": "BoE Gov. Bailey: The latest data is looking a bit stronger.",
-   "link": "https://www.financialjuice.com/News/9754160/BoE-Gov-Bailey-The-latest-data-is-looking-a-bit-stronger.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:20:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754159",
-   "title": "BoE Gov. Bailey: I do not think we are on the verge of a recession.",
-   "link": "https://www.financialjuice.com/News/9754159/BoE-Gov-Bailey-I-do-not-think-we-are-on-the-verge-of-a-recession.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:20:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754158",
-   "title": "Trump and Putin discussed outcome of the US envoys' visit to Moscow and Kyiv - Kremlin",
-   "link": "https://www.financialjuice.com/News/9754158/Trump-and-Putin-discussed-outcome-of-the-US-envoys-visit-to-Moscow-and-Kyiv---Kremlin.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:17:25 GMT",
-   "desc": "Trump focused on trying to get swift end to war in Ukraine The&nbsp;end of war would immediately open up impressive potential to restore US-Russia ties. Trump would like US-Russia ties to be restored during his presidency. Russia has no hostile plans towards Europe. Putin supports idea of restoring US-Russia ties"
-  },
-  {
-   "id": "9754131",
-   "title": "BoE's Ramsden: It is unclear if the slightly higher estimate of the QT impact reflects the extra year of QT, or better estimates.",
-   "link": "https://www.financialjuice.com/News/9754131/BoEs-Ramsden-It-is-unclear-if-the-slightly-higher-estimate-of-the-QT-impact-reflects-the-extra-year-of-QT-or-better-estimates.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:08:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754130",
-   "title": "BoE's Ramsden: The impact of QT on yields is still very much in the background.",
-   "link": "https://www.financialjuice.com/News/9754130/BoEs-Ramsden-The-impact-of-QT-on-yields-is-still-very-much-in-the-background.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:07:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754129",
-   "title": "BoE's Ramsden: The increased frequency of supply shocks may lead to the ratcheting-up of prices.",
-   "link": "https://www.financialjuice.com/News/9754129/BoEs-Ramsden-The-increased-frequency-of-supply-shocks-may-lead-to-the-ratcheting-up-of-prices.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 14:04:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754101",
-   "title": "BoE Gov. Bailey: Risks to food price inflation are to the upside.",
-   "link": "https://www.financialjuice.com/News/9754101/BoE-Gov-Bailey-Risks-to-food-price-inflation-are-to-the-upside.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:59:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754100",
-   "title": "BoE's Ramsden: Communications in April and in July were well received by the market.",
-   "link": "https://www.financialjuice.com/News/9754100/BoEs-Ramsden-Communications-in-April-and-in-July-were-well-received-by-the-market.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:57:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754099",
-   "title": "Goldman Sachs brings forward their RBA rate hike estimate to September from November.",
-   "link": "https://www.financialjuice.com/News/9754099/Goldman-Sachs-brings-forward-their-RBA-rate-hike-estimate-to-September-from-November.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:55:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754080",
-   "title": "BoE Gov. Bailey: I want to dispel idea that we have secret plan to raise rates, unconditionally.",
-   "link": "https://www.financialjuice.com/News/9754080/BoE-Gov-Bailey-I-want-to-dispel-idea-that-we-have-secret-plan-to-raise-rates-unconditionally.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:45:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754074",
-   "title": "BoE Gov. Bailey: The market's BoE rate curve reflects investors' concern about further energy price rises.",
-   "link": "https://www.financialjuice.com/News/9754074/BoE-Gov-Bailey-The-markets-BoE-rate-curve-reflects-investors-concern-about-further-energy-price-rises.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:45:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754073",
-   "title": "BoE Gov. Bailey: Risks to inflation are to the upside.",
-   "link": "https://www.financialjuice.com/News/9754073/BoE-Gov-Bailey-Risks-to-inflation-are-to-the-upside.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:43:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754072",
-   "title": "BoE’s Greene: There different views on the MPC about inflation path pre-war.",
-   "link": "https://www.financialjuice.com/News/9754072/BoEs-Greene-There-different-views-on-the-MPC-about-inflation-path-pre-war.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:43:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754071",
-   "title": "BoE Gov. Bailey: The rise in UK mortgage rates is larger than almost anywhere in the G7.",
-   "link": "https://www.financialjuice.com/News/9754071/BoE-Gov-Bailey-The-rise-in-UK-mortgage-rates-is-larger-than-almost-anywhere-in-the-G7.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:38:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754070",
-   "title": "BoE's Ramsden: I am comfortable with policy but I am very conscious of upside risk.",
-   "link": "https://www.financialjuice.com/News/9754070/BoEs-Ramsden-I-am-comfortable-with-policy-but-I-am-very-conscious-of-upside-risk.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:36:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754069",
-   "title": "BoE's Ramsden: Global inflationary picture is much more of upside inflation risk.",
-   "link": "https://www.financialjuice.com/News/9754069/BoEs-Ramsden-Global-inflationary-picture-is-much-more-of-upside-inflation-risk.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:34:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754068",
-   "title": "BoE's Ramsden: UK wages have come in below what we expected before conflict.",
-   "link": "https://www.financialjuice.com/News/9754068/BoEs-Ramsden-UK-wages-have-come-in-below-what-we-expected-before-conflict.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:33:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754067",
-   "title": "BoE's Ramsden: I get reassurance on inflation from the labour market.",
-   "link": "https://www.financialjuice.com/News/9754067/BoEs-Ramsden-I-get-reassurance-on-inflation-from-the-labour-market.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:33:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754061",
-   "title": "US Defense Official: We must be prepared for a protracted conflict in Ukraine.",
-   "link": "https://www.financialjuice.com/News/9754061/US-Defense-Official-We-must-be-prepared-for-a-protracted-conflict-in-Ukraine.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:32:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754060",
-   "title": "BoE's Ramsden: The domestic inflation position is relatively benign.",
-   "link": "https://www.financialjuice.com/News/9754060/BoEs-Ramsden-The-domestic-inflation-position-is-relatively-benign.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:32:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754044",
-   "title": "MOO Imbalance",
-   "link": "https://www.financialjuice.com/News/9754044/MOO-Imbalance.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:30:35 GMT",
-   "desc": "S&amp;P 500: -302 mln Nasdaq 100: -29 mln Dow 30: -57 mln Mag 7: -9 mln"
-  },
-  {
-   "id": "9754039",
-   "title": "BoE’s Greene: The length of time that oil prices have been high worries me about 2nd round effects down the line.",
-   "link": "https://www.financialjuice.com/News/9754039/BoEs-Greene-The-length-of-time-that-oil-prices-have-been-high-worries-me-about-2nd-round-effects-down-the-line.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:29:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754038",
-   "title": "NATO Sec. Gen. Rutte: Nations have no choice but to dig deeper to support Ukraine.",
-   "link": "https://www.financialjuice.com/News/9754038/NATO-Sec-Gen-Rutte-Nations-have-no-choice-but-to-dig-deeper-to-support-Ukraine.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:28:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754037",
-   "title": "BoE Gov. Bailey: The Ukrainian attacks on Russian refineries are pushing up cost of refined oil products.",
-   "link": "https://www.financialjuice.com/News/9754037/BoE-Gov-Bailey-The-Ukrainian-attacks-on-Russian-refineries-are-pushing-up-cost-of-refined-oil-products.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:25:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754036",
-   "title": "BoE Gov. Bailey: The US-Iran war has led to high energy prices, they could be higher still.",
-   "link": "https://www.financialjuice.com/News/9754036/BoE-Gov-Bailey-The-US-Iran-war-has-led-to-high-energy-prices-they-could-be-higher-still.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:23:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754020",
-   "title": "German Economy Ministry: German gas storage levels in range of 60-70% at the start of winter, with import options sufficient to meet expected winter demand - Document.",
-   "link": "https://www.financialjuice.com/News/9754020/German-Economy-Ministry-German-gas-storage-levels-in-range-of-60-70-at-the-start-of-winter-with-import-options-sufficient-to-meet-expected-winter-demand---Document.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:15:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754019",
-   "title": "Bank of America: If Middle East skirmishes continue into year end, brent could trade in a $95-120/bbl range.",
-   "link": "https://www.financialjuice.com/News/9754019/Bank-of-America-If-Middle-East-skirmishes-continue-into-year-end-brent-could-trade-in-a-95-120bbl-range.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:09:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754018",
-   "title": "Qualcomm: 3.75m shares of warrant to vest upon issuance. $QCOM",
-   "link": "https://www.financialjuice.com/News/9754018/Qualcomm-375m-shares-of-warrant-to-vest-upon-issuance-QCOM.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:07:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754017",
-   "title": "Bank of England Governor Andrew Bailey & MPC members Speak at the UK Treasury Committee - WATCH LIVE",
-   "link": "https://www.financialjuice.com/News/9754017/Bank-of-England-Governor-Andrew-Bailey--MPC-members-Speak-at-the-UK-Treasury-Committee---WATCH-LIVE.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:07:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754016",
-   "title": "Iran's State Media citing Army: US drone downed over Bandar Abbas. No US confirmation.",
-   "link": "https://www.financialjuice.com/News/9754016/Irans-State-Media-citing-Army-US-drone-downed-over-Bandar-Abbas-No-US-confirmation.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:06:22 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754015",
-   "title": "ING: Don't Call it a Dollar Comeback - FJElite",
-   "link": "https://www.financialjuice.com/News/9754015/ING-Dont-Call-it-a-Dollar-Comeback---FJElite.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:05:36 GMT",
-   "desc": "The Fed decision remains a close call, but the base case now favours a rate hike later this month. A bearish flattening of the US yield curve would typically support the dollar, especially against lower-yielding currencies, leading to a revised year-end EUR/USD forecast of around 1.16 from 1.18 previously. Even so, this is not viewed as the start of a major tightening cycle, and the expected cyclical dollar decline is delayed rather than cancelled. That weaker-dollar move is now pushed back to next spring, when inflation is expected to be closer to 2% and markets may begin pricing policy normalisation toward 3.25%. USD/JPY is still seen more likely in a 155-160 range than below 150, despite faster BoJ tightening expectations. Elsewhere, higher rates should support the Australian dollar and Norwegian krone, while the Swiss franc may stay under pressure. High-yielding EM currencies are also expected to remain favoured in a relatively low-volatility environment."
-  },
-  {
-   "id": "9754014",
-   "title": "Goldman Sachs: Yen Strength, Energy Risk and AI Momentum Drive Markets - FJElite",
-   "link": "https://www.financialjuice.com/News/9754014/Goldman-Sachs-Yen-Strength-Energy-Risk-and-AI-Momentum-Drive-Markets---FJElite.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:04:20 GMT",
-   "desc": "Asian technology and semiconductor stocks rallied as GPT-6 momentum continued, with SoftBank up roughly 30% in three days. The bigger surprise was the yen’s sharp appreciation after stronger Japanese wage data reinforced expectations for further BoJ tightening. That raises fresh questions around a potential yen carry-trade unwind and the implications for global equities and credit, while Japanese exporters are underperforming as they face both a stronger currency and higher energy costs. Energy remains the clearest near-term risk to equities. Iran’s proposed exclusion zone could further restrict ship-to-ship transfers, while Hormuz flows are still only around 10mb/d and refined-product markets remain tight. There is some optimism around diplomacy as Iran says talks with Oman are nearing agreement, but there is still no operational solution or broader US deal. Russia-Ukraine tensions are also adding risk for Europe, while copper continues to make new LME highs despite stagflation concerns, reflecting supply constraints, tariff distortions and still-strong spending rather than a pure growth signal."
-  },
-  {
-   "id": "9754013",
-   "title": "Qualcomm issues a warrant to Amazon for up to 25M shares, the warrant priced at $161.26/share, expires 2036. $AMZN $QCOM",
-   "link": "https://www.financialjuice.com/News/9754013/Qualcomm-issues-a-warrant-to-Amazon-for-up-to-25M-shares-the-warrant-priced-at-16126share-expires-2036-AMZN-QCOM.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:02:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754010",
-   "title": "Germany's Wadephul: The growing China trade deficit is alarming.",
-   "link": "https://www.financialjuice.com/News/9754010/Germanys-Wadephul-The-growing-China-trade-deficit-is-alarming.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:01:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9754009",
-   "title": "ECB bond holdings under PEPP €1.28 tln as of last week.",
-   "link": "https://www.financialjuice.com/News/9754009/ECB-bond-holdings-under-PEPP-128-tln-as-of-last-week.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:01:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753994",
-   "title": "ECB settled €216.7 bln corporate bond purchases.",
-   "link": "https://www.financialjuice.com/News/9753994/ECB-settled-2167-bln-corporate-bond-purchases.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:01:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753991",
-   "title": "ECB Settled €1,667.7 bln public-sector bond purchases.",
-   "link": "https://www.financialjuice.com/News/9753991/ECB-Settled-16677-bln-public-sector-bond-purchases.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:00:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753990",
-   "title": "Effective Fed funds rate 3.63% September 4rg vs 3.63% September 3rd.",
-   "link": "https://www.financialjuice.com/News/9753990/Effective-Fed-funds-rate-363-September-4rg-vs-363-September-3rd.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 13:00:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753986",
-   "title": "Qualcomm reports a multi-generational product pact with Amazon. $QCOM $AMZN",
-   "link": "https://www.financialjuice.com/News/9753986/Qualcomm-reports-a-multi-generational-product-pact-with-Amazon-QCOM-AMZN.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:59:46 GMT",
-   "desc": "Qualcomm collaborating with Amazon across multiple generations of customized silicon to support AWS&#39;s growing AI infrastructure. Qualcomm advanced optical connectivity solutions will support high-bandwidth interconnects within Amazon data center networks."
-  },
-  {
-   "id": "9753985",
-   "title": "Credit Agricole: EU-China Trade Imbalance and Strategic Dependence Are Deepening - FJElite",
-   "link": "https://www.financialjuice.com/News/9753985/Credit-Agricole-EU-China-Trade-Imbalance-and-Strategic-Dependence-Are-Deepening---FJElite.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:57:52 GMT",
-   "desc": "China’s trade surplus with the EU continues to widen as Chinese manufactured exports grow faster than European exports to China. The largest imbalances are concentrated in electrical equipment, machinery, automobiles and e-commerce-related goods. At the same time, the EU is becoming more dependent on China for critical minerals, batteries, magnets, solar products and other strategic inputs, raising economic-security concerns. The likely response is a mix of dialogue, targeted trade-defence measures, procurement rules and supply-chain resilience policies, but China retains significant capacity to retaliate through export controls and restrictions on commercial cooperation, increasing the risk of further trade tensions."
-  },
-  {
-   "id": "9753968",
-   "title": "EU's Trade Chief Sefcovic: Current situation with China is unsustainable.",
-   "link": "https://www.financialjuice.com/News/9753968/EUs-Trade-Chief-Sefcovic-Current-situation-with-China-is-unsustainable.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:45:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753963",
-   "title": "US Sentiment: Holiday-Shortened Trading Week Starts off Cautiously - FJElite",
-   "link": "https://www.financialjuice.com/News/9753963/US-Sentiment-Holiday-Shortened-Trading-Week-Starts-off-Cautiously---FJElite.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:44:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753962",
-   "title": "Medians show Bank of England to hold bank rate at 3.75% until Q2 2027 - Poll",
-   "link": "https://www.financialjuice.com/News/9753962/Medians-show-Bank-of-England-to-hold-bank-rate-at-375-until-Q2-2027---Poll.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:36:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753961",
-   "title": "Bank of England to hold bank rate at 3.75% in September, said all 65 economists surveyed - Poll",
-   "link": "https://www.financialjuice.com/News/9753961/Bank-of-England-to-hold-bank-rate-at-375-in-September-said-all-65-economists-surveyed---Poll.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:36:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753940",
-   "title": "South Korea's Defence Ministry: Will dispatch an investigation team to assess the situation in the Strait of Hormuz- Yonhap",
-   "link": "https://www.financialjuice.com/News/9753940/South-Koreas-Defence-Ministry-Will-dispatch-an-investigation-team-to-assess-the-situation-in-the-Strait-of-Hormuz--Yonhap.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:20:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753928",
-   "title": "Accenture and Google Cloud deploy FDES on-site for AI buildout - WSJ $GOOGL",
-   "link": "https://www.financialjuice.com/News/9753928/Accenture-and-Google-Cloud-deploy-FDES-on-site-for-AI-buildout---WSJ-GOOGL.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:04:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753926",
-   "title": "Google Cloud to train up to 1,000 Accenture FDES - WSJ $GOOGL",
-   "link": "https://www.financialjuice.com/News/9753926/Google-Cloud-to-train-up-to-1000-Accenture-FDES---WSJ-GOOGL.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:02:45 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753897",
-   "title": "Secured overnight financing rate 3.65% September 4th vs 3.66% September 3rd.",
-   "link": "https://www.financialjuice.com/News/9753897/Secured-overnight-financing-rate-365-September-4th-vs-366-September-3rd.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 12:00:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753890",
-   "title": "Russia’s Deputy PM Novak proposes pre-set fuel import volumes to Russia - IFX",
-   "link": "https://www.financialjuice.com/News/9753890/Russias-Deputy-PM-Novak-proposes-pre-set-fuel-import-volumes-to-Russia---IFX.aspx?xy=rss",
-   "pubDate": "Tue, 08 Sep 2026 11:45:38 GMT",
    "desc": ""
   }
  ]
