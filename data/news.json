@@ -1,7 +1,287 @@
 {
- "updated_at": "2026-12-16T22:23:40.313307+00:00",
+ "updated_at": "2026-12-17T02:37:10.069730+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9898003",
+   "title": "Japan mulls new levy on electric and hybrid vehicles from 27,000 yen to 87,000 yen annually: Nikkei",
+   "link": "https://www.financialjuice.com/News/9898003/Japan-mulls-new-levy-on-electric-and-hybrid-vehicles-from-27000-yen-to-87000-yen-annually-Nikkei.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 02:35:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897985",
+   "title": "Saudi-led coalition: destroyed two ballistic missiles launched by Yemen's Houthis towards kingdom's eastern region",
+   "link": "https://www.financialjuice.com/News/9897985/Saudi-led-coalition-destroyed-two-ballistic-missiles-launched-by-Yemens-Houthis-towards-kingdoms-eastern-region.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 02:30:49 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897854",
+   "title": "China cbank injects 262.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "link": "https://www.financialjuice.com/News/9897854/China-cbank-injects-2625-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 01:22:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897853",
+   "title": "China’s official yuan midpoint set stronger than expected for first time since March",
+   "link": "https://www.financialjuice.com/News/9897853/Chinas-official-yuan-midpoint-set-stronger-than-expected-for-first-time-since-March.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 01:18:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897840",
+   "title": "Microsoft's Brad Smith: committed to enforcing accord and collaborating with task force and members",
+   "link": "https://www.financialjuice.com/News/9897840/Microsofts-Brad-Smith-committed-to-enforcing-accord-and-collaborating-with-task-force-and-members.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 01:12:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897839",
+   "title": "Microsoft's Brad Smith: Microsoft pleased to join White House accord on super intelligence",
+   "link": "https://www.financialjuice.com/News/9897839/Microsofts-Brad-Smith-Microsoft-pleased-to-join-White-House-accord-on-super-intelligence.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 01:11:30 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897825",
+   "title": "Taiwan stocks climb over 2%",
+   "link": "https://www.financialjuice.com/News/9897825/Taiwan-stocks-climb-over-2.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 01:01:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897824",
+   "title": "Taiwan overnight interbank rate starts at 0.805% vs 0.805% at previous session open",
+   "link": "https://www.financialjuice.com/News/9897824/Taiwan-overnight-interbank-rate-starts-at-0805-vs-0805-at-previous-session-open.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 01:01:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897820",
+   "title": "Entergy: Louisiana PSC approves infrastructure investment; Meta to cover full power costs",
+   "link": "https://www.financialjuice.com/News/9897820/Entergy-Louisiana-PSC-approves-infrastructure-investment-Meta-to-cover-full-power-costs.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:53:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897819",
+   "title": "Entergy: Meta data center to deliver $4 billion in customer benefits, save Entergy Louisiana customers $100 annually",
+   "link": "https://www.financialjuice.com/News/9897819/Entergy-Meta-data-center-to-deliver-4-billion-in-customer-benefits-save-Entergy-Louisiana-customers-100-annually.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:53:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897793",
+   "title": "Australia Nov participation rate rises 66.5%, s/adj (Poll: 66.7%)",
+   "link": "https://www.financialjuice.com/News/9897793/Australia-Nov-participation-rate-rises-665-sadj-Poll-667.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897787",
+   "title": "Australian Unemployment Rate Actual 4.8% (Forecast 4.9%, Previous 4.9%)",
+   "link": "https://www.financialjuice.com/News/9897787/Australian-Unemployment-Rate-Actual-48-Forecast-49-Previous-49.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897792",
+   "title": "Australia November jobs increase 17.9k seasonally adjusted vs poll 25k",
+   "link": "https://www.financialjuice.com/News/9897792/Australia-November-jobs-increase-179k-seasonally-adjusted-vs-poll-25k.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897786",
+   "title": "Australian Full Time Employment Chg. Actual -41.8k (Forecast -, Previous -2.9k)",
+   "link": "https://www.financialjuice.com/News/9897786/Australian-Full-Time-Employment-Chg-Actual--418k-Forecast---Previous--29k.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897791",
+   "title": "Australia Nov unemployment rate rises 4.8%, seasonally adjusted (Poll: 4.9%)",
+   "link": "https://www.financialjuice.com/News/9897791/Australia-Nov-unemployment-rate-rises-48-seasonally-adjusted-Poll-49.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897790",
+   "title": "Australia November full-time employment drops 41.8k seasonally adjusted",
+   "link": "https://www.financialjuice.com/News/9897790/Australia-November-full-time-employment-drops-418k-seasonally-adjusted.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897789",
+   "title": "Australian Participation Rate Actual 66.5% (Forecast 66.7%, Previous 66.6%)",
+   "link": "https://www.financialjuice.com/News/9897789/Australian-Participation-Rate-Actual-665-Forecast-667-Previous-666.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897788",
+   "title": "Australian Employment Change Actual 17.9k (Forecast 20k, Previous -43.5k)",
+   "link": "https://www.financialjuice.com/News/9897788/Australian-Employment-Change-Actual-179k-Forecast-20k-Previous--435k.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:30:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897784",
+   "title": "Saudi Arabia: danger has passed in eastern province",
+   "link": "https://www.financialjuice.com/News/9897784/Saudi-Arabia-danger-has-passed-in-eastern-province.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:21:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897772",
+   "title": "China PBOC expected to set yuan central rate at 6.7241 per dollar: estimate",
+   "link": "https://www.financialjuice.com/News/9897772/China-PBOC-expected-to-set-yuan-central-rate-at-67241-per-dollar-estimate.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:13:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897771",
+   "title": "Saudi Arabia issues caution over possible threat in eastern province",
+   "link": "https://www.financialjuice.com/News/9897771/Saudi-Arabia-issues-caution-over-possible-threat-in-eastern-province.aspx?xy=rss",
+   "pubDate": "Thu, 17 Dec 2026 00:11:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897744",
+   "title": "Trump: approved two major U.S. tech firms, Amazon and Microsoft, to join White House accord",
+   "link": "https://www.financialjuice.com/News/9897744/Trump-approved-two-major-US-tech-firms-Amazon-and-Microsoft-to-join-White-House-accord.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 23:51:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897743",
+   "title": "Japanese Foreign Stock Investment Actual 793.9B (Forecast -, Previous 682.6B ,Revision 682.5B)",
+   "link": "https://www.financialjuice.com/News/9897743/Japanese-Foreign-Stock-Investment-Actual-7939B-Forecast---Previous-6826B-Revision-6825B.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 23:50:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897742",
+   "title": "Foreign Investment Japanese Bonds Actual 728.0B (Forecast -, Previous 1,940.3B)",
+   "link": "https://www.financialjuice.com/News/9897742/Foreign-Investment-Japanese-Bonds-Actual-7280B-Forecast---Previous-19403B.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 23:50:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897741",
+   "title": "Foreign Investment Japanese Stocks Actual -547.1B (Forecast -, Previous -260.8B)",
+   "link": "https://www.financialjuice.com/News/9897741/Foreign-Investment-Japanese-Stocks-Actual--5471B-Forecast---Previous--2608B.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 23:50:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897740",
+   "title": "Japanese Foreign Bond Investment Actual 611.5B (Forecast -, Previous -789.6B)",
+   "link": "https://www.financialjuice.com/News/9897740/Japanese-Foreign-Bond-Investment-Actual-6115B-Forecast---Previous--7896B.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 23:50:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897709",
+   "title": "EU's Costa: next EU leaders meeting to debate 7-year budget set for January 21",
+   "link": "https://www.financialjuice.com/News/9897709/EUs-Costa-next-EU-leaders-meeting-to-debate-7-year-budget-set-for-January-21.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 23:11:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897703",
+   "title": "US Senate approves prohibition on Chinese vehicles through at least 2042",
+   "link": "https://www.financialjuice.com/News/9897703/US-Senate-approves-prohibition-on-Chinese-vehicles-through-at-least-2042.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 23:01:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897700",
+   "title": "White House: Colombia committed to simplifying regulatory approvals for US pharma and medical device exports",
+   "link": "https://www.financialjuice.com/News/9897700/White-House-Colombia-committed-to-simplifying-regulatory-approvals-for-US-pharma-and-medical-device-exports.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:57:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897699",
+   "title": "White House: United States and Colombia to continue talks in coming weeks, aiming to finalize agreement",
+   "link": "https://www.financialjuice.com/News/9897699/White-House-United-States-and-Colombia-to-continue-talks-in-coming-weeks-aiming-to-finalize-agreement.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:57:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897698",
+   "title": "White House: Colombia pledges to remove and prevent non-tariff barriers to US agricultural exports",
+   "link": "https://www.financialjuice.com/News/9897698/White-House-Colombia-pledges-to-remove-and-prevent-non-tariff-barriers-to-US-agricultural-exports.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:56:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897697",
+   "title": "White House: United States pledges preferential or most-favored nation treatment for select Colombian exports to US",
+   "link": "https://www.financialjuice.com/News/9897697/White-House-United-States-pledges-preferential-or-most-favored-nation-treatment-for-select-Colombian-exports-to-US.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:56:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897696",
+   "title": "White House: Colombia pledges to remove remaining tariffs and quotas on U.S. agricultural imports",
+   "link": "https://www.financialjuice.com/News/9897696/White-House-Colombia-pledges-to-remove-remaining-tariffs-and-quotas-on-US-agricultural-imports.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:56:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897695",
+   "title": "White House: US and Colombia substantially finish negotiation of reciprocal trade pact",
+   "link": "https://www.financialjuice.com/News/9897695/White-House-US-and-Colombia-substantially-finish-negotiation-of-reciprocal-trade-pact.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:55:50 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897694",
+   "title": "Colombia president: 81% of Colombian exports to US exempt from reciprocal tariffs, up from 69%",
+   "link": "https://www.financialjuice.com/News/9897694/Colombia-president-81-of-Colombian-exports-to-US-exempt-from-reciprocal-tariffs-up-from-69.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:53:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897693",
+   "title": "Colombia president: exports worth nearly $2.1 billion to be exempt from 12.5% tariff",
+   "link": "https://www.financialjuice.com/News/9897693/Colombia-president-exports-worth-nearly-21-billion-to-be-exempt-from-125-tariff.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:52:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897692",
+   "title": "Taiwan Semiconductor Manufacturing Company Limited: TSMC unveils plan to build and operate advanced semiconductor fab in Texas",
+   "link": "https://www.financialjuice.com/News/9897692/Taiwan-Semiconductor-Manufacturing-Company-Limited-TSMC-unveils-plan-to-build-and-operate-advanced-semiconductor-fab-in-Texas.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:51:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897691",
+   "title": "Colombia president: agreement includes zero reciprocal tariffs for flowers, apparel, palm oil, emeralds, and handicrafts among other products",
+   "link": "https://www.financialjuice.com/News/9897691/Colombia-president-agreement-includes-zero-reciprocal-tariffs-for-flowers-apparel-palm-oil-emeralds-and-handicrafts-among-other-products.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:51:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897690",
+   "title": "Colombia president: concluded negotiations for reciprocal trade pact with US",
+   "link": "https://www.financialjuice.com/News/9897690/Colombia-president-concluded-negotiations-for-reciprocal-trade-pact-with-US.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:50:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9897677",
+   "title": "Apollo, Goldman devise innovative structure to back $500 billion Nvidia chip project: the information",
+   "link": "https://www.financialjuice.com/News/9897677/Apollo-Goldman-devise-innovative-structure-to-back-500-billion-Nvidia-chip-project-the-information.aspx?xy=rss",
+   "pubDate": "Wed, 16 Dec 2026 22:35:59 GMT",
+   "desc": ""
+  },
   {
    "id": "9897643",
    "title": "IMF on Sierra Leone: executive board finishes fourth review under extended credit and first review under resilience and sustainability facility",
@@ -139720,286 +140000,6 @@
    "title": "Japan July unadjusted current account surplus 2,988.9 billion yen, Ministry of Finance poll was 2,869.8 billion yen",
    "link": "https://www.financialjuice.com/News/9753019/Japan-July-unadjusted-current-account-surplus-29889-billion-yen-Ministry-of-Finance-poll-was-28698-billion-yen.aspx?xy=rss",
    "pubDate": "Mon, 07 Sep 2026 23:50:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753018",
-   "title": "Japanese GDP Rev QoQ Annualised Actual 1.4% (Forecast 1.8%, Previous 1.1%)",
-   "link": "https://www.financialjuice.com/News/9753018/Japanese-GDP-Rev-QoQ-Annualised-Actual-14-Forecast-18-Previous-11.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:50:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753017",
-   "title": "Japanese Current Account NSA Yen Actual 2988.9B (Forecast 2849.5B, Previous -92.3B)",
-   "link": "https://www.financialjuice.com/News/9753017/Japanese-Current-Account-NSA-Yen-Actual-29889B-Forecast-28495B-Previous--923B.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:50:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753004",
-   "title": "Japanese Overtime Pay Actual 3.1% (Forecast -, Previous 2.8% ,Revision 3.4%)",
-   "link": "https://www.financialjuice.com/News/9753004/Japanese-Overtime-Pay-Actual-31-Forecast---Previous-28-Revision-34.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:30:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753007",
-   "title": "Japan July inflation-adjusted real wages rise 2.4% yr/yr: govt",
-   "link": "https://www.financialjuice.com/News/9753007/Japan-July-inflation-adjusted-real-wages-rise-24-yryr-govt.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:30:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753006",
-   "title": "Japan July total cash earnings rise 4.7% year on year: govt",
-   "link": "https://www.financialjuice.com/News/9753006/Japan-July-total-cash-earnings-rise-47-year-on-year-govt.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:30:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753005",
-   "title": "Japan July overtime pay rises 3.1% year-on-year: government",
-   "link": "https://www.financialjuice.com/News/9753005/Japan-July-overtime-pay-rises-31-year-on-year-government.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:30:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753003",
-   "title": "Japanese Average Cash Earnings YoY Actual 4.7% (Forecast 3.8%, Previous 3.4%4.0%)",
-   "link": "https://www.financialjuice.com/News/9753003/Japanese-Average-Cash-Earnings-YoY-Actual-47-Forecast-38-Previous-3440.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:30:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9753002",
-   "title": "Argentina to file criminal charges against Navitas Oil and executives for operating in Falkland Islands: statement",
-   "link": "https://www.financialjuice.com/News/9753002/Argentina-to-file-criminal-charges-against-Navitas-Oil-and-executives-for-operating-in-Falkland-Islands-statement.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:28:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752988",
-   "title": "British Retail Consortium August like-for-like sales rise 0.5% yy vs July 1.0% yy",
-   "link": "https://www.financialjuice.com/News/9752988/British-Retail-Consortium-August-like-for-like-sales-rise-05-yy-vs-July-10-yy.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:01:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752987",
-   "title": "Barclays uk consumer confidence 26% in august vs 21-month peak of 30% in july",
-   "link": "https://www.financialjuice.com/News/9752987/Barclays-uk-consumer-confidence-26-in-august-vs-21-month-peak-of-30-in-july.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:01:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752986",
-   "title": "British Retail Consortium August total sales rise 0.7% year on year, slowest growth since April after July's 1.3% increase",
-   "link": "https://www.financialjuice.com/News/9752986/British-Retail-Consortium-August-total-sales-rise-07-year-on-year-slowest-growth-since-April-after-Julys-13-increase.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:01:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752985",
-   "title": "Barclays: UK August consumer spending rises 2.1% year-on-year versus 2.0% in July",
-   "link": "https://www.financialjuice.com/News/9752985/Barclays-UK-August-consumer-spending-rises-21-year-on-year-versus-20-in-July.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:01:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752983",
-   "title": "UK BRC Retail Sales YoY Actual 0.5% (Forecast -, Previous 1.0%)",
-   "link": "https://www.financialjuice.com/News/9752983/UK-BRC-Retail-Sales-YoY-Actual-05-Forecast---Previous-10.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:01:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752980",
-   "title": "Colombia's annual inflation reached 6.24% through last month: government statistics agency",
-   "link": "https://www.financialjuice.com/News/9752980/Colombias-annual-inflation-reached-624-through-last-month-government-statistics-agency.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752979",
-   "title": "S.Korea revised Q2 GDP growth 0.6% quarter on quarter vs 0.6% estimated earlier: central bank",
-   "link": "https://www.financialjuice.com/News/9752979/SKorea-revised-Q2-GDP-growth-06-quarter-on-quarter-vs-06-estimated-earlier-central-bank.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752978",
-   "title": "Colombia inflation rose 0.39% last month: government statistics agency",
-   "link": "https://www.financialjuice.com/News/9752978/Colombia-inflation-rose-039-last-month-government-statistics-agency.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752977",
-   "title": "S. Korea revises Q2 facilities investment to +0.2% q/q vs +0.2% estimated earlier: c.bank",
-   "link": "https://www.financialjuice.com/News/9752977/S-Korea-revises-Q2-facilities-investment-to-02-qq-vs-02-estimated-earlier-cbank.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752976",
-   "title": "S.Korea revises Q2 construction investment to -0.1% q/q from earlier -0.2%: central bank",
-   "link": "https://www.financialjuice.com/News/9752976/SKorea-revises-Q2-construction-investment-to--01-qq-from-earlier--02-central-bank.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752975",
-   "title": "S. Korea revised Q2 private consumption 0.4% q/q vs 0.4% estimated earlier: central bank",
-   "link": "https://www.financialjuice.com/News/9752975/S-Korea-revised-Q2-private-consumption-04-qq-vs-04-estimated-earlier-central-bank.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752974",
-   "title": "S.Korea revised Q2 GDP to 3.7% y/y vs 3.7% estimated earlier: central bank",
-   "link": "https://www.financialjuice.com/News/9752974/SKorea-revised-Q2-GDP-to-37-yy-vs-37-estimated-earlier-central-bank.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752973",
-   "title": "S. Korean GDP QoQ Revised Actual 0.6% (Forecast 0.6%, Previous 0.6%)",
-   "link": "https://www.financialjuice.com/News/9752973/S-Korean-GDP-QoQ-Revised-Actual-06-Forecast-06-Previous-06.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752972",
-   "title": "S. Korean GDP YoY Revised Actual 3.7% (Forecast 3.7%, Previous 3.7%)",
-   "link": "https://www.financialjuice.com/News/9752972/S-Korean-GDP-YoY-Revised-Actual-37-Forecast-37-Previous-37.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 23:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752969",
-   "title": "New Zealand 2-year swap-adjusted manufacturing sales volumes rise 0.8% on previous quarter",
-   "link": "https://www.financialjuice.com/News/9752969/New-Zealand-2-year-swap-adjusted-manufacturing-sales-volumes-rise-08-on-previous-quarter.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 22:45:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752968",
-   "title": "New Zealand Manufacturing Sales Actual 0.8% (Forecast -, Previous 3.6%)",
-   "link": "https://www.financialjuice.com/News/9752968/New-Zealand-Manufacturing-Sales-Actual-08-Forecast---Previous-36.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 22:45:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752885",
-   "title": "Nvidia's CEO Huang is on the UK King Charles' AI meeting guest list - Politico $NVDA",
-   "link": "https://www.financialjuice.com/News/9752885/Nvidias-CEO-Huang-is-on-the-UK-King-Charles-AI-meeting-guest-list---Politico-NVDA.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 19:43:25 GMT",
-   "desc": "The meeting is scheduled to take palce this month."
-  },
-  {
-   "id": "9752882",
-   "title": "Tuesday FX Option Expiries",
-   "link": "https://www.financialjuice.com/News/9752882/Tuesday-FX-Option-Expiries.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 19:22:23 GMT",
-   "desc": "EUR/USD: 1.1700 (EU1.28b), 1.1650 (EU1.2b), 1.1400 (EU862.8m) USD/JPY: 158.00 ($3.19b), 160.85 ($940m), 157.00 ($900.3m) AUD/USD : 0.7065 (AUD1.91b), 0.7135 (AUD1.07b), 0.7150 (AUD542.3m) USD/BRL: 5.2330 ($490m), 5.0900 ($480m), 4.8000 ($340m) USD/CAD: 1.4250 ($551.7m), 1.3785 ($505.8m), 1.3800 ($336.5m) NZD/USD: 0.5810 (NZD444.2m), 0.5720 (NZD308.2m) USD/MXN: 17.10 ($366.9m) EUR/GBP: 0.8600 (EU695.1m)"
-  },
-  {
-   "id": "9752839",
-   "title": "Brent crude futures settle at $97.31/bbl, up $1.03, 1.1%",
-   "link": "https://www.financialjuice.com/News/9752839/Brent-crude-futures-settle-at-9731bbl-up-103-11.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 17:41:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752838",
-   "title": "Trump on Canada: If they want our market, they must build here.",
-   "link": "https://www.financialjuice.com/News/9752838/Trump-on-Canada-If-they-want-our-market-they-must-build-here.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 17:41:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752837",
-   "title": "Trump: No more selling Bombardier in the United States.",
-   "link": "https://www.financialjuice.com/News/9752837/Trump-No-more-selling-Bombardier-in-the-United-States.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 17:40:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752811",
-   "title": "The White House: Trump will never stop fighting for Made in America.",
-   "link": "https://www.financialjuice.com/News/9752811/The-White-House-Trump-will-never-stop-fighting-for-Made-in-America.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 16:31:22 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752765",
-   "title": "Germany said to discuss gas storage help with SEFE and Uniper.",
-   "link": "https://www.financialjuice.com/News/9752765/Germany-said-to-discuss-gas-storage-help-with-SEFE-and-Uniper.aspx",
-   "pubDate": "Mon, 07 Sep 2026 15:54:41 GMT",
-   "desc": "The German government has been in negotiations with state-owned energy companies about how to increase the country&#39;s natural gas supplies without resorting to blatant state intervention, which risks spooking the market. Officials have been discussing how Uniper SE and SEFE may help with stockpiling efforts since an initial ceasefire in the Middle East failed and gas prices began to rise again, according to people familiar with the situation."
-  },
-  {
-   "id": "9752751",
-   "title": "Qatar LNG ship nears Hormuz in attempt to exit strait - Data",
-   "link": "https://www.financialjuice.com/News/9752751/Qatar-LNG-ship-nears-Hormuz-in-attempt-to-exit-strait---Data.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 15:44:12 GMT",
-   "desc": "A liquefied natural gas ship loaded in Qatar early last month is making its way toward the Strait of Hormuz, potentially marking the first visible effort to evacuate the critical waterway since July. According to ship-tracking data,&nbsp; the Al Marrouna vessel approached the strait on Monday, identifying Port Qasim in Pakistan as its next destination, with an expected arrival on Thursday. It was unclear whether the ship would continue its journey through Hormuz, an uncommon move following an attack on another Qatari gas tanker nearly two months earlier."
-  },
-  {
-   "id": "9752731",
-   "title": "Copper surges to an all-time high above $14,530 a ton on the LME.",
-   "link": "https://www.financialjuice.com/News/9752731/Copper-surges-to-an-all-time-high-above-14530-a-ton-on-the-LME.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 15:01:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752721",
-   "title": "Iran warns ships face strike risk near Oman's Khasab - Fars",
-   "link": "https://www.financialjuice.com/News/9752721/Iran-warns-ships-face-strike-risk-near-Omans-Khasab---Fars.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 14:56:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752720",
-   "title": "UFORCE Funding $SPCX",
-   "link": "https://www.financialjuice.com/News/9752720/UFORCE-Funding-SPCX.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 14:53:06 GMT",
-   "desc": "Defense startup UFORCE is in talks to raise $500M at a $5B valuation. SpaceX backer Valor is in discussions to lead the round."
-  },
-  {
-   "id": "9752692",
-   "title": "Crypto Fear & Greed Index: 71/100 - Greed",
-   "link": "https://www.financialjuice.com/News/9752692/Crypto-Fear--Greed-Index-71100---Greed.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 14:18:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752676",
-   "title": "French Official confirms to send SAMP/T defense systems to Kyiv.",
-   "link": "https://www.financialjuice.com/News/9752676/French-Official-confirms-to-send-SAMPT-defense-systems-to-Kyiv.aspx",
-   "pubDate": "Mon, 07 Sep 2026 14:01:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752651",
-   "title": "Russian Foreign Ministry closes the German consulate in St. Petersburg - Ria.",
-   "link": "https://www.financialjuice.com/News/9752651/Russian-Foreign-Ministry-closes-the-German-consulate-in-St-Petersburg---Ria.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 13:45:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752621",
-   "title": "China Commerce Minister Wang: China seeks to handle trade conflicts with the EU via talks.",
-   "link": "https://www.financialjuice.com/News/9752621/China-Commerce-Minister-Wang-China-seeks-to-handle-trade-conflicts-with-the-EU-via-talks.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 12:44:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9752620",
-   "title": "China Commerce Minister Wang: Stable EU ties are important currently.",
-   "link": "https://www.financialjuice.com/News/9752620/China-Commerce-Minister-Wang-Stable-EU-ties-are-important-currently.aspx?xy=rss",
-   "pubDate": "Mon, 07 Sep 2026 12:44:42 GMT",
    "desc": ""
   }
  ]
