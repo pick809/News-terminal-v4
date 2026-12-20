@@ -1,7 +1,63 @@
 {
- "updated_at": "2026-12-20T14:41:52.875440+00:00",
+ "updated_at": "2026-12-20T18:52:40.390773+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9902382",
+   "title": "Week Ahead Sentiment: PCE Data Only Major Event - FJElite",
+   "link": "https://www.financialjuice.com/News/9902382/Week-Ahead-Sentiment-PCE-Data-Only-Major-Event---FJElite.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 18:23:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902373",
+   "title": "No Saudi confirmation of Houthi claim",
+   "link": "https://www.financialjuice.com/News/9902373/No-Saudi-confirmation-of-Houthi-claim.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 17:55:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902372",
+   "title": "Yemen's Houthis: Attack on pumping station along east-west pipeline in Riyadh region",
+   "link": "https://www.financialjuice.com/News/9902372/Yemens-Houthis-Attack-on-pumping-station-along-east-west-pipeline-in-Riyadh-region.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 17:55:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902371",
+   "title": "Yemen's Houthis: attack on Jizan port",
+   "link": "https://www.financialjuice.com/News/9902371/Yemens-Houthis-attack-on-Jizan-port.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 17:55:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902370",
+   "title": "Yemen’s Houthis: attack on gas firm in Saudi Arabia’s Jeddah",
+   "link": "https://www.financialjuice.com/News/9902370/Yemens-Houthis-attack-on-gas-firm-in-Saudi-Arabias-Jeddah.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 17:54:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902337",
+   "title": "Pakistan foreign ministry: pakistan's diplomatic mission in Iran in touch with Iranian authorities",
+   "link": "https://www.financialjuice.com/News/9902337/Pakistan-foreign-ministry-pakistans-diplomatic-mission-in-Iran-in-touch-with-Iranian-authorities.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 15:30:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902336",
+   "title": "Pakistan foreign ministry: strongly condemns attack in Iran's Sistan and Balochistan province that killed 4 Pakistanis, injured 2 seriously",
+   "link": "https://www.financialjuice.com/News/9902336/Pakistan-foreign-ministry-strongly-condemns-attack-in-Irans-Sistan-and-Balochistan-province-that-killed-4-Pakistanis-injured-2-seriously.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 15:29:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902327",
+   "title": "Lebanese army detains suspected gunman after Beirut Hezbollah rally incident",
+   "link": "https://www.financialjuice.com/News/9902327/Lebanese-army-detains-suspected-gunman-after-Beirut-Hezbollah-rally-incident.aspx?xy=rss",
+   "pubDate": "Sun, 20 Dec 2026 14:54:12 GMT",
+   "desc": ""
+  },
   {
    "id": "9902301",
    "title": "One killed, three injured in unknown gunfire after Hezbollah rally in Beirut: security sources",
@@ -139944,62 +140000,6 @@
    "title": "60-Day Correlation Matrix",
    "link": "https://www.financialjuice.com/News/9756931/60-Day-Correlation-Matrix.aspx",
    "pubDate": "Thu, 10 Sep 2026 05:47:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756930",
-   "title": "30-Day Correlation Matrix",
-   "link": "https://www.financialjuice.com/News/9756930/30-Day-Correlation-Matrix.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:46:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756923",
-   "title": "BoJ's Masu: Yen is rising while crude oil, global food prices rising so will scrutinize these factors comprehensively at next week's meeting in deciding on rates.",
-   "link": "https://www.financialjuice.com/News/9756923/BoJs-Masu-Yen-is-rising-while-crude-oil-global-food-prices-rising-so-will-scrutinize-these-factors-comprehensively-at-next-weeks-meeting-in-deciding-on-rates.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:44:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756922",
-   "title": "BoJ's Masu: It is unnatural for BoJ's policy rate to stay below its estimated range of neutral level.",
-   "link": "https://www.financialjuice.com/News/9756922/BoJs-Masu-It-is-unnatural-for-BoJs-policy-rate-to-stay-below-its-estimated-range-of-neutral-level.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:42:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756921",
-   "title": "BoJ's Masu: BoJ's policy rate is still below our estimated range on neutral rate, and has been below that level for a very long time so this needs to be fixed soon.",
-   "link": "https://www.financialjuice.com/News/9756921/BoJs-Masu-BoJs-policy-rate-is-still-below-our-estimated-range-on-neutral-rate-and-has-been-below-that-level-for-a-very-long-time-so-this-needs-to-be-fixed-soon.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:41:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756920",
-   "title": "BoJ's Masu: Important to stabilize price trend around 2%.",
-   "link": "https://www.financialjuice.com/News/9756920/BoJs-Masu-Important-to-stabilize-price-trend-around-2.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:39:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756919",
-   "title": "BoJ's Masu when asked about chance of 50-basis-point rate hike: We should proceed at a cautious approach in pushing up borrowing costs.",
-   "link": "https://www.financialjuice.com/News/9756919/BoJs-Masu-when-asked-about-chance-of-50-basis-point-rate-hike-We-should-proceed-at-a-cautious-approach-in-pushing-up-borrowing-costs.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:38:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756918",
-   "title": "BoJ's Masu: Underlying inflation gradually approaching 2% but don't see it overshooting sharply above that level now.",
-   "link": "https://www.financialjuice.com/News/9756918/BoJs-Masu-Underlying-inflation-gradually-approaching-2-but-dont-see-it-overshooting-sharply-above-that-level-now.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:38:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9756902",
-   "title": "China chipmakers raised prices for AI processors, including Huawei and Cambricon.",
-   "link": "https://www.financialjuice.com/News/9756902/China-chipmakers-raised-prices-for-AI-processors-including-Huawei-and-Cambricon.aspx",
-   "pubDate": "Thu, 10 Sep 2026 05:16:45 GMT",
    "desc": ""
   }
  ]
