@@ -1,7 +1,385 @@
 {
- "updated_at": "2026-12-21T07:11:34.495684+00:00",
+ "updated_at": "2026-12-21T16:53:26.102015+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9903432",
+   "title": "House has not yet passed AI chip export controls bill",
+   "link": "https://www.financialjuice.com/News/9903432/House-has-not-yet-passed-AI-chip-export-controls-bill.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:43:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903430",
+   "title": "JPMorgan to open blockchain payment system to Japanese banks - Nikkei. $JPM",
+   "link": "https://www.financialjuice.com/News/9903430/JPMorgan-to-open-blockchain-payment-system-to-Japanese-banks---Nikkei-JPM.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:42:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903429",
+   "title": "Turkey's Erdogan: Excluding Turkey from 'Made in Europe' rules will lead to more problems for Europe, Turkey will have to retaliate",
+   "link": "https://www.financialjuice.com/News/9903429/Turkeys-Erdogan-Excluding-Turkey-from-Made-in-Europe-rules-will-lead-to-more-problems-for-Europe-Turkey-will-have-to-retaliate.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:33:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903428",
+   "title": "US 6-Month Bill Auction",
+   "link": "https://www.financialjuice.com/News/9903428/US-6-Month-Bill-Auction.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:33:22 GMT",
+   "desc": "High Yield 4.500% Bid-to-cover 2.69 Awards 10.68% of bids at high Sells $82 bln"
+  },
+  {
+   "id": "9903425",
+   "title": "US 3-Month Bill Auction",
+   "link": "https://www.financialjuice.com/News/9903425/US-3-Month-Bill-Auction.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:32:48 GMT",
+   "desc": "High Yield 4.345% Bid-to-cover 2.82 Awards 4.00% of bids at high Sells $95 bln"
+  },
+  {
+   "id": "9903413",
+   "title": "US 6-Month Bill High Yield Actual 4.5% (Forecast -, Previous 4.435%)",
+   "link": "https://www.financialjuice.com/News/9903413/US-6-Month-Bill-High-Yield-Actual-45-Forecast---Previous-4435.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:31:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903412",
+   "title": "US 6-Month Bill Bid-to-Cover Actual 2.69 (Forecast -, Previous 2.760)",
+   "link": "https://www.financialjuice.com/News/9903412/US-6-Month-Bill-Bid-to-Cover-Actual-269-Forecast---Previous-2760.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:31:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903411",
+   "title": "US 3-Month Bill High Yield Actual 4.345% (Forecast -, Previous 4.280%)",
+   "link": "https://www.financialjuice.com/News/9903411/US-3-Month-Bill-High-Yield-Actual-4345-Forecast---Previous-4280.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:31:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903410",
+   "title": "US 3-Month Bill Bid-to-Cover Actual 2.82 (Forecast -, Previous 2.720)",
+   "link": "https://www.financialjuice.com/News/9903410/US-3-Month-Bill-Bid-to-Cover-Actual-282-Forecast---Previous-2720.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:31:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903408",
+   "title": "Israel's PM Eisenkot: There are many steps that must be taken on Iran",
+   "link": "https://www.financialjuice.com/News/9903408/Israels-PM-Eisenkot-There-are-many-steps-that-must-be-taken-on-Iran.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:25:50 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903407",
+   "title": "Israel's PM Eisenkot: Will do all to stop Iran obtaining nuclear arms",
+   "link": "https://www.financialjuice.com/News/9903407/Israels-PM-Eisenkot-Will-do-all-to-stop-Iran-obtaining-nuclear-arms.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:24:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903406",
+   "title": "Israel's PM Eisenkot: Iran to be main topic in meeting with Trump.",
+   "link": "https://www.financialjuice.com/News/9903406/Israels-PM-Eisenkot-Iran-to-be-main-topic-in-meeting-with-Trump.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:21:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903395",
+   "title": "Fed bids for 6-Month bills total $7.1 bln",
+   "link": "https://www.financialjuice.com/News/9903395/Fed-bids-for-6-Month-bills-total-71-bln.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:15:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903394",
+   "title": "Fed bids for 3-Month bills total $8.2 bln",
+   "link": "https://www.financialjuice.com/News/9903394/Fed-bids-for-3-Month-bills-total-82-bln.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 16:15:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903359",
+   "title": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 259.4 mln barrels last week, the lowest level on record.",
+   "link": "https://www.financialjuice.com/News/9903359/Stocks-of-Crude-oil-in-the-US-Strategic-Petroleum-Reserve-fell-to-2594-mln-barrels-last-week-the-lowest-level-on-record.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 15:41:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903341",
+   "title": "Fear & Greed Index: 40/100 - Fear",
+   "link": "https://www.financialjuice.com/News/9903341/Fear--Greed-Index-40100---Fear.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 15:18:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903340",
+   "title": "Crypto Fear & Greed Index: 14/100 - Extreme Fear",
+   "link": "https://www.financialjuice.com/News/9903340/Crypto-Fear--Greed-Index-14100---Extreme-Fear.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 15:17:50 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903319",
+   "title": "US House to vote Monday on export control legislation in bid to crack down on Chinese access to sensitive American technology.",
+   "link": "https://www.financialjuice.com/News/9903319/US-House-to-vote-Monday-on-export-control-legislation-in-bid-to-crack-down-on-Chinese-access-to-sensitive-American-technology.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 15:14:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903299",
+   "title": "Eurozone Consumer Confidence Flash Actual -16.1 (Forecast -16.6, Previous -16.9)",
+   "link": "https://www.financialjuice.com/News/9903299/Eurozone-Consumer-Confidence-Flash-Actual--161-Forecast--166-Previous--169.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 15:00:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903276",
+   "title": "Trump: Iran is losing badly and desperate to surrender, or make a deal - Truth Social",
+   "link": "https://www.financialjuice.com/News/9903276/Trump-Iran-is-losing-badly-and-desperate-to-surrender-or-make-a-deal---Truth-Social.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:31:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903275",
+   "title": "MOO Imbalance",
+   "link": "https://www.financialjuice.com/News/9903275/MOO-Imbalance.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:30:36 GMT",
+   "desc": "S&amp;P 500: -71 mln Nasdaq 100: -52 mln Dow 30: -49 mln Mag 7: -30 mln"
+  },
+  {
+   "id": "9903273",
+   "title": "Deutsche Bank's US Eco Forecasts - FJElite",
+   "link": "https://www.financialjuice.com/News/9903273/Deutsche-Banks-US-Eco-Forecasts---FJElite.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:26:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903272",
+   "title": "Credit Agricole on USD - FJElite",
+   "link": "https://www.financialjuice.com/News/9903272/Credit-Agricole-on-USD---FJElite.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:23:57 GMT",
+   "desc": "The USD outperformed its G10 FX peers again last week. US stocks and rates/yields rose in unison in that period, whereas the USD had rather made the most of its inverted relationship to US equities prior to that. In this context, the expected Santa rally going into year-end may thus not necessarily force the USD to take a break, while the usually negative USD seasonality in December is yet to play out. Although FX market participants may still be willing to stick to positive carry positions over a fortnight that usually brings more subdued price action, profit taking on long USD positions may still emerge in the coming days. We may have seen the first glimpse of that in October, as last week’s TIC data showed that international investors were net sellers of US securities for the first time since January, with both Treasuries and equities experiencing net outflows. That coincided with the USD taking a breather that month following the steep rebound of September. The next report could thus be more closely scrutinised to see how foreign investors have reacted to the dip in equities, while Anthropic’s record IPO still likely attracted strong interest from overseas buyers. A strong USD and concerns over the AI cycle may nonetheless reduce somewhat the external appeal of US assets, as just a lasting slowdown in inflows could be enough to weigh on the USD in the coming months. Aside from keeping a very close eye on other asset classes, a very light US calendar for the week ahead should not offer much distraction to the USD, with the PCE report for November being the main highlight on Wednesday."
+  },
+  {
+   "id": "9903271",
+   "title": "MUFG: Yields still the top threat to AI sentiment - FJElite",
+   "link": "https://www.financialjuice.com/News/9903271/MUFG-Yields-still-the-top-threat-to-AI-sentiment---FJElite.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:19:01 GMT",
+   "desc": "The US dollar remains stronger against all other G10 currencies on a month-to-date basis with the FOMC rate hike in December and a signal of more to come keeping US Treasury bond yields elevated with the 10-year yield trading close to the 5.00% level. The positive close for US equities on Friday has helped extend the favourable risk sentiment to Asian trading today helped by positive news last week from Anthropic, Apple and Samsung Electronics. The pessimism has given way for now and even the news of the US Senate passing legislation that will tighten chip export controls has failed to alter the renewed positive sentiment. It has been described as the strongest package of export control measures of all time. The package, aimed at China, will be put to the House under a fast-track approach, requiring a two-thirds majority underlining the support for curtailing China’s access to Al-related technologies. Certain chip-related stocks in Asia fell on the news but it wasn’t enough to undermine overall confidence. The key though for sustained positive AI sentiment will be indications that financing flows are being maintained. That could certainly prove more challenging given the elevated level of rates."
+  },
+  {
+   "id": "9903260",
+   "title": "EU Commission Spokesperson: EU, UK agree to two-year flexibility for trade in EVs and batteries to avoid tariffs",
+   "link": "https://www.financialjuice.com/News/9903260/EU-Commission-Spokesperson-EU-UK-agree-to-two-year-flexibility-for-trade-in-EVs-and-batteries-to-avoid-tariffs.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:16:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903254",
+   "title": "Russia's Deputy PM Novak: Russian gas exports seen rising to 155 bcm in 2026",
+   "link": "https://www.financialjuice.com/News/9903254/Russias-Deputy-PM-Novak-Russian-gas-exports-seen-rising-to-155-bcm-in-2026.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:09:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903253",
+   "title": "AT&T, T-Mobile and Verizon joint venture names AST SpaceMobile as first strategic direct-to-device satellite partner. $T $TMUS",
+   "link": "https://www.financialjuice.com/News/9903253/ATT-T-Mobile-and-Verizon-joint-venture-names-AST-SpaceMobile-as-first-strategic-direct-to-device-satellite-partner-T-TMUS.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:03:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903248",
+   "title": "Meta to begin capping staff AI usage in January - The Information. $META",
+   "link": "https://www.financialjuice.com/News/9903248/Meta-to-begin-capping-staff-AI-usage-in-January---The-Information-META.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:02:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903245",
+   "title": "Amazon strikes first AI shopping assistant deal with instinct. $AMZN",
+   "link": "https://www.financialjuice.com/News/9903245/Amazon-strikes-first-AI-shopping-assistant-deal-with-instinct-AMZN.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:00:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903242",
+   "title": "Effective Fed Funds Rate 4.14% Dec. 18th vs 4.14% Dec. 17th",
+   "link": "https://www.financialjuice.com/News/9903242/Effective-Fed-Funds-Rate-414-Dec-18th-vs-414-Dec-17th.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 14:00:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903240",
+   "title": "OpenAI debuts GPT-Ada through Voyager, offering select customers unreleased models, for chip design, software engineering, animation, game development, robotics",
+   "link": "https://www.financialjuice.com/News/9903240/OpenAI-debuts-GPT-Ada-through-Voyager-offering-select-customers-unreleased-models-for-chip-design-software-engineering-animation-game-development-robotics.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:50:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903239",
+   "title": "OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.",
+   "link": "https://www.financialjuice.com/News/9903239/OpenAI-GPT-Ada-meets-critical-threshold-for-cybersecurity-high-thresholds-for-biological-and-chemical-capabilities-and-AI-self-improvement.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:50:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903221",
+   "title": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios.",
+   "link": "https://www.financialjuice.com/News/9903221/OpenAI-Anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-AI---Axios.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:47:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903220",
+   "title": "OpenAI to offer select customers access to unreleased AI models; unreleased GPT-Ada model better at chip design, offers early access to Shopify, Mazda, Epic Games.",
+   "link": "https://www.financialjuice.com/News/9903220/OpenAI-to-offer-select-customers-access-to-unreleased-AI-models-unreleased-GPT-Ada-model-better-at-chip-design-offers-early-access-to-Shopify-Mazda-Epic-Games.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:47:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903219",
+   "title": "OpenAI: Unreleased GPT-Ada model better at chip design.",
+   "link": "https://www.financialjuice.com/News/9903219/OpenAI-Unreleased-GPT-Ada-model-better-at-chip-design.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:45:59 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903209",
+   "title": "Amazon and Instinct launch AI shopping experience via iMessage and RCS in the US. $AMZN",
+   "link": "https://www.financialjuice.com/News/9903209/Amazon-and-Instinct-launch-AI-shopping-experience-via-iMessage-and-RCS-in-the-US-AMZN.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:34:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903196",
+   "title": "Chicago National Activity Index Actual -0.15 (Forecast -0.02, Previous -0.06)",
+   "link": "https://www.financialjuice.com/News/9903196/Chicago-National-Activity-Index-Actual--015-Forecast--002-Previous--006.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:30:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903176",
+   "title": "BitGo: Plans to introduce automated migration in Q1 2027 to help clients move bitcoin away from addresses with exposed public keys",
+   "link": "https://www.financialjuice.com/News/9903176/BitGo-Plans-to-introduce-automated-migration-in-Q1-2027-to-help-clients-move-bitcoin-away-from-addresses-with-exposed-public-keys.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:04:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903166",
+   "title": "Strategy buys 1,500 bitcoin for aggregate purchase price $68.3m.",
+   "link": "https://www.financialjuice.com/News/9903166/Strategy-buys-1500-bitcoin-for-aggregate-purchase-price-683m.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 13:01:34 GMT",
+   "desc": "Average purchase price $45,551 December 14 to December 20"
+  },
+  {
+   "id": "9903165",
+   "title": "Secured Overnight Financing Rate 4.18% December 18 vs 4.17% December 17.",
+   "link": "https://www.financialjuice.com/News/9903165/Secured-Overnight-Financing-Rate-418-December-18-vs-417-December-17.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 12:59:49 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903164",
+   "title": "Oracle joins White House's SI workforce hub as founding partner.",
+   "link": "https://www.financialjuice.com/News/9903164/Oracle-joins-White-Houses-SI-workforce-hub-as-founding-partner.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 12:53:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903101",
+   "title": "ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
+   "link": "https://www.financialjuice.com/News/9903101/ECBs-Pereira-Inflation-has-risen-more-than-expected-although-second-round-effects-remain-contained.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 11:49:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903100",
+   "title": "UKMTO gets report of incident 8NM North of Sohar, Oman.",
+   "link": "https://www.financialjuice.com/News/9903100/UKMTO-gets-report-of-incident-8NM-North-of-Sohar-Oman.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 11:48:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903069",
+   "title": "EU talks on ‘made in Europe’ rules and car emissions collapse - FT.",
+   "link": "https://www.financialjuice.com/News/9903069/EU-talks-on-made-in-Europe-rules-and-car-emissions-collapse---FT.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 11:23:55 GMT",
+   "desc": "Negotiations on the laws will be pushed back to 2027"
+  },
+  {
+   "id": "9903068",
+   "title": "Fitch Ratings: French budget adoption reduces uncertainty, but fiscal challenges have grown.",
+   "link": "https://www.financialjuice.com/News/9903068/Fitch-Ratings-French-budget-adoption-reduces-uncertainty-but-fiscal-challenges-have-grown.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 11:23:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903043",
+   "title": "Iran's IRGC: We will soon break US naval blockade - Fars",
+   "link": "https://www.financialjuice.com/News/9903043/Irans-IRGC-We-will-soon-break-US-naval-blockade---Fars.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 11:02:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903040",
+   "title": "UK CBI Distributive Trades Actual -16 (Forecast -, Previous 9)",
+   "link": "https://www.financialjuice.com/News/9903040/UK-CBI-Distributive-Trades-Actual--16-Forecast---Previous-9.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 11:00:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9903039",
+   "title": "Commission to Assess Nvidia's Proposed Hugging Face Acquisition, Expects Notification - Statement",
+   "link": "https://www.financialjuice.com/News/9903039/Commission-to-Assess-Nvidias-Proposed-Hugging-Face-Acquisition-Expects-Notification---Statement.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 10:53:42 GMT",
+   "desc": "Deal Cannot Proceed Before Clearance"
+  },
+  {
+   "id": "9902986",
+   "title": "Goldman Sachs: Germany - FJElite",
+   "link": "https://www.financialjuice.com/News/9902986/Goldman-Sachs-Germany---FJElite.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 09:59:17 GMT",
+   "desc": "Despite this year’s energy-driven inflation surge, German collective wage agreements show no acceleration. Settlements reached since March—covering more than 8 million employees, or roughly 20% of total employment—typically run for two years or more and have averaged 2.5% or less annualised, sitting at or below the lower bound consistent with 2% inflation. Multi-year contracts anchor negotiated pay next year, with over 60% of covered employees locked into active agreements through end-2027. After a modest pickup towards 3% in 2027H1, our wage tracker projects negotiated wage growth to ease to 2.2%yoy in 2027Q4 if upcoming deals match recent agreements—and to remain moderate at 2.6%yoy even if new settlements land 1pp higher, in line with recent Indeed posted wage growth. In contrast to slower negotiated pay, effective wage growth remained firm at 4.1%yoy in 2026Q3, pushing up wage drift—the gap between effective and negotiated pay growth—from 0.2pp in late 2025 to 1.7pp. Because wage drift typically rises when labour markets are tight, this pickup appears puzzling given loose labour conditions and a materially negative output gap. Evaluating four potential drivers, we find that firmer labour utilisation (stabilising hours per employee) and elevated severance payouts amid manufacturing downsizing each explain roughly one-third of recent wage drift, leaving one-third unexplained. By contrast, sectoral composition shifts and January’s 8% minimum wage hike show no material impact on aggregate drift. Because severance-led drift reflects downsizing rather than overheating, it is unlikely to prove inflationary and should subside as manufacturing stabilises and one-off payouts normalise. Combined with subdued negotiated pay growth from 2027H2, Germany’s labour market thus implies limited upward inflation pressure through 2027, with upside risks to underlying wage growth shifting to 2028 as more contracts reset."
+  },
+  {
+   "id": "9902985",
+   "title": "Goldman Sachs: Oil - FJElite",
+   "link": "https://www.financialjuice.com/News/9902985/Goldman-Sachs-Oil---FJElite.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 09:57:08 GMT",
+   "desc": "Despite the recent rebound, oil prices have trended lower since early November as markets shift from pricing geopolitical escalation risks towards expectations of a sizeable supply surplus. However, there remains considerable uncertainty over whether the global oil market is currently oversupplied, with recent estimates suggesting fundamentals have tightened more than market pricing implies. Analysis combining global inventory changes, updated supply-demand balances and external forecasts suggests the market recorded a surplus of around 1.3mb/d in October before tightening towards balance in November. Preliminary December estimates point to a modest surplus of around 0.8mb/d, although the wide range of estimates highlights significant uncertainty surrounding the underlying market balance. While Brent is expected to decline towards the high $70s/bbl by end-2027, risks to market pricing in the first half of the year remain skewed to the upside. Investors already appear confident that a sizeable surplus will materialise in 2027, leaving prices vulnerable to stronger-than-expected fundamentals. Persistent geopolitical risks surrounding Iran, particularly from Q2 onwards, provide an additional potential source of upside pressure."
+  },
+  {
+   "id": "9902984",
+   "title": "rench European Affairs Minister Haddad: France aims to reach EU budget agreement in January",
+   "link": "https://www.financialjuice.com/News/9902984/rench-European-Affairs-Minister-Haddad-France-aims-to-reach-EU-budget-agreement-in-January.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 09:56:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902906",
+   "title": "Malaysia tells data centers to screen clients for US compliance",
+   "link": "https://www.financialjuice.com/News/9902906/Malaysia-tells-data-centers-to-screen-clients-for-US-compliance.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 08:35:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902892",
+   "title": "Attack on Sunday on Saudi Jazan port caused limited fire that was controlled - SPA",
+   "link": "https://www.financialjuice.com/News/9902892/Attack-on-Sunday-on-Saudi-Jazan-port-caused-limited-fire-that-was-controlled---SPA.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 08:31:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9902865",
+   "title": "Currency Strength Chart: Strongest: AUD, NZD, EUR, CHF, CAD, JPY, USD, GBP - Weakest",
+   "link": "https://www.financialjuice.com/News/9902865/Currency-Strength-Chart-Strongest-AUD-NZD-EUR-CHF-CAD-JPY-USD-GBP---Weakest.aspx?xy=rss",
+   "pubDate": "Mon, 21 Dec 2026 08:01:01 GMT",
+   "desc": ""
+  },
   {
    "id": "9902799",
    "title": "SNB Interest Rate Probabilities",
@@ -139622,384 +140000,6 @@
    "title": "ECB's Lagarde: Cancellation of debt would be a pure violation of the treaty.",
    "link": "https://www.financialjuice.com/News/9757724/ECBs-Lagarde-Cancellation-of-debt-would-be-a-pure-violation-of-the-treaty.aspx?xy=rss",
    "pubDate": "Thu, 10 Sep 2026 13:26:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757723",
-   "title": "ECB's Lagarde: Spread is a reflection of market perception of a country's bond.",
-   "link": "https://www.financialjuice.com/News/9757723/ECBs-Lagarde-Spread-is-a-reflection-of-market-perception-of-a-countrys-bond.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:25:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757722",
-   "title": "ECB's Lagarde: Won't comment on spreads.",
-   "link": "https://www.financialjuice.com/News/9757722/ECBs-Lagarde-Wont-comment-on-spreads.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:25:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757720",
-   "title": "SpaceX overhauls data center build-out, potentially slowing expansion - The Information $SPCX",
-   "link": "https://www.financialjuice.com/News/9757720/SpaceX-overhauls-data-center-build-out-potentially-slowing-expansion---The-Information-SPCX.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:24:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757719",
-   "title": "ECB's Lagarde: Euro-Yen intervention had a volume of €500m.",
-   "link": "https://www.financialjuice.com/News/9757719/ECBs-Lagarde-Euro-Yen-intervention-had-a-volume-of-500m.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:23:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757718",
-   "title": "ECB's Lagarde: Won't comment on any FX intervention.",
-   "link": "https://www.financialjuice.com/News/9757718/ECBs-Lagarde-Wont-comment-on-any-FX-intervention.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:22:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757717",
-   "title": "JPMorgan: Equity Risk Premium Falls to Lowest Since 2002 - FJElite",
-   "link": "https://www.financialjuice.com/News/9757717/JPMorgan-Equity-Risk-Premium-Falls-to-Lowest-Since-2002---FJElite.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:21:40 GMT",
-   "desc": "The sharp rise in real bond yields, combined with the equity rally, has pushed the estimated S&amp;P 500 equity risk premium down to around 2.1%, below the previous cycle low of 2.4% seen in 2007 and the lowest level since 2002. This means the expected real return advantage of equities over bonds has narrowed significantly. The estimate is derived by comparing the S&amp;P 500’s implied equity discount rate with the 10-year real Treasury yield. Because equity discount rates are not directly observable, they are inferred using a long-term fair value model based on the Dividend Discount Model, which estimates the return investors require from equities based on expected future cash flows."
-  },
-  {
-   "id": "9757716",
-   "title": "Traders see more than 50% chance of ECB hike in October.",
-   "link": "https://www.financialjuice.com/News/9757716/Traders-see-more-than-50-chance-of-ECB-hike-in-October.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:21:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757715",
-   "title": "Yemen's Houthis reached the Red Sea islands of Hanish - Two Yemeni governmental military sources",
-   "link": "https://www.financialjuice.com/News/9757715/Yemens-Houthis-reached-the-Red-Sea-islands-of-Hanish---Two-Yemeni-governmental-military-sources.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:21:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757714",
-   "title": "ECB's Lagarde: Very hopeful digital euro legislation voted on before year-end.",
-   "link": "https://www.financialjuice.com/News/9757714/ECBs-Lagarde-Very-hopeful-digital-euro-legislation-voted-on-before-year-end.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:21:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757713",
-   "title": "ECB's Lagarde: The ECB was surprised by longer-lasting inflation.",
-   "link": "https://www.financialjuice.com/News/9757713/ECBs-Lagarde-The-ECB-was-surprised-by-longer-lasting-inflation.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:18:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757709",
-   "title": "ECB's Lagarde: Inflation has been lower recently than anticipated, especially food.",
-   "link": "https://www.financialjuice.com/News/9757709/ECBs-Lagarde-Inflation-has-been-lower-recently-than-anticipated-especially-food.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:17:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757708",
-   "title": "ECB's Lagarde: post-cutoff data suggest even higher 2026 growth than in projection.",
-   "link": "https://www.financialjuice.com/News/9757708/ECBs-Lagarde-post-cutoff-data-suggest-even-higher-2026-growth-than-in-projection.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:17:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757707",
-   "title": "US Sentiment: PPI Does Little to Ease Inflation Fears, as Risk Appetite Remains Subdued - FJElite",
-   "link": "https://www.financialjuice.com/News/9757707/US-Sentiment-PPI-Does-Little-to-Ease-Inflation-Fears-as-Risk-Appetite-Remains-Subdued---FJElite.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:16:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757706",
-   "title": "ECB's Lagarde: Surprised by economic resilience.",
-   "link": "https://www.financialjuice.com/News/9757706/ECBs-Lagarde-Surprised-by-economic-resilience.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:16:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757695",
-   "title": "ECB's Lagarde: We are monitoring attentively the bond market, particularly the long end",
-   "link": "https://www.financialjuice.com/News/9757695/ECBs-Lagarde-We-are-monitoring-attentively-the-bond-market-particularly-the-long-end.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:16:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757689",
-   "title": "ECB's Lagarde: Significant financing needs from AI is a key driver.",
-   "link": "https://www.financialjuice.com/News/9757689/ECBs-Lagarde-Significant-financing-needs-from-AI-is-a-key-driver.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:15:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757681",
-   "title": "ECB's Lagarde: Yield rise is not a euro-specific issue; bond repricing is happening across the world.",
-   "link": "https://www.financialjuice.com/News/9757681/ECBs-Lagarde-Yield-rise-is-not-a-euro-specific-issue-bond-repricing-is-happening-across-the-world.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:15:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757680",
-   "title": "ECB's Lagarde: The decison was a no brainer.",
-   "link": "https://www.financialjuice.com/News/9757680/ECBs-Lagarde-The-decison-was-a-no-brainer.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:13:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757679",
-   "title": "ECB's Lagarde: Not attaching great importance to the neutral rate.",
-   "link": "https://www.financialjuice.com/News/9757679/ECBs-Lagarde-Not-attaching-great-importance-to-the-neutral-rate.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:13:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757678",
-   "title": "ECB's Lagarde: Neutral band highly conceptual.",
-   "link": "https://www.financialjuice.com/News/9757678/ECBs-Lagarde-Neutral-band-highly-conceptual.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:12:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757677",
-   "title": "ECB's Lagarde: Neutral rate band is a work in progress on a constant basis.",
-   "link": "https://www.financialjuice.com/News/9757677/ECBs-Lagarde-Neutral-rate-band-is-a-work-in-progress-on-a-constant-basis.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:12:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757676",
-   "title": "ECB's Lagarde: Uncertainty can change things almost overnight.",
-   "link": "https://www.financialjuice.com/News/9757676/ECBs-Lagarde-Uncertainty-can-change-things-almost-overnight.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:10:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757675",
-   "title": "ECB's Lagarde: Not taking a view on which direction to go at the next meeting.",
-   "link": "https://www.financialjuice.com/News/9757675/ECBs-Lagarde-Not-taking-a-view-on-which-direction-to-go-at-the-next-meeting.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:09:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757674",
-   "title": "ECB's Lagarde: Did not debate future rate path.",
-   "link": "https://www.financialjuice.com/News/9757674/ECBs-Lagarde-Did-not-debate-future-rate-path.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:08:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757673",
-   "title": "ECB's Lagarde: The discussion was focused on today's decision.",
-   "link": "https://www.financialjuice.com/News/9757673/ECBs-Lagarde-The-discussion-was-focused-on-todays-decision.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:07:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757672",
-   "title": "ECB's Lagarde: Markets do what they have to do, and so do we.",
-   "link": "https://www.financialjuice.com/News/9757672/ECBs-Lagarde-Markets-do-what-they-have-to-do-and-so-do-we.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:07:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757671",
-   "title": "ECB's Lagarde: Markets do what they have to do.",
-   "link": "https://www.financialjuice.com/News/9757671/ECBs-Lagarde-Markets-do-what-they-have-to-do.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:07:16 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757670",
-   "title": "ECB's Lagarde: This is predominantly a supply shock.",
-   "link": "https://www.financialjuice.com/News/9757670/ECBs-Lagarde-This-is-predominantly-a-supply-shock.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:07:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757665",
-   "title": "ECB's Lagarde: Gas prices, in particular, could increase in the event of further supply disruptions or an unusually cold winter coinciding with low storage levels.",
-   "link": "https://www.financialjuice.com/News/9757665/ECBs-Lagarde-Gas-prices-in-particular-could-increase-in-the-event-of-further-supply-disruptions-or-an-unusually-cold-winter-coinciding-with-low-storage-levels.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:01:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757651",
-   "title": "ECB's Lagarde: Extreme weather events, potentially reinforced by intensifying “El Niño” conditions, and the unfolding climate and nature crises more broadly, could drive up food prices.",
-   "link": "https://www.financialjuice.com/News/9757651/ECBs-Lagarde-Extreme-weather-events-potentially-reinforced-by-intensifying-El-Ni%c3%b1o-conditions-and-the-unfolding-climate-and-nature-crises-more-broadly-could-drive-up-food-prices.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:01:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757646",
-   "title": "ECB's Lagarde: The energy shock could intensify further, and its effects on other prices and wages could be stronger than currently expected.",
-   "link": "https://www.financialjuice.com/News/9757646/ECBs-Lagarde-The-energy-shock-could-intensify-further-and-its-effects-on-other-prices-and-wages-could-be-stronger-than-currently-expected.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:00:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757634",
-   "title": "ECB's Lagarde: energy disruptions, worsening market sentiment, and trade frictions are risks to growth.",
-   "link": "https://www.financialjuice.com/News/9757634/ECBs-Lagarde-energy-disruptions-worsening-market-sentiment-and-trade-frictions-are-risks-to-growth.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 13:00:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757633",
-   "title": "ECB's Lagarde: Will monitor the feed-through of energy.",
-   "link": "https://www.financialjuice.com/News/9757633/ECBs-Lagarde-Will-monitor-the-feed-through-of-energy.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:59:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757632",
-   "title": "Effective Fed Funds Rate 3.63% Sept. 9th vs 3.63% Sept. 8th",
-   "link": "https://www.financialjuice.com/News/9757632/Effective-Fed-Funds-Rate-363-Sept-9th-vs-363-Sept-8th.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:59:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757631",
-   "title": "ECB's Lagarde: Risks to the growth outlook are to the downside.",
-   "link": "https://www.financialjuice.com/News/9757631/ECBs-Lagarde-Risks-to-the-growth-outlook-are-to-the-downside.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:59:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757630",
-   "title": "ECB's Lagarde: Headline inflation to return to target towards the end of 2027.",
-   "link": "https://www.financialjuice.com/News/9757630/ECBs-Lagarde-Headline-inflation-to-return-to-target-towards-the-end-of-2027.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:59:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757629",
-   "title": "ECB's Lagarde: Better economic outlook to feed into core.",
-   "link": "https://www.financialjuice.com/News/9757629/ECBs-Lagarde-Better-economic-outlook-to-feed-into-core.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:59:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757628",
-   "title": "ECB's Lagarde: Higher energy prices to feed through to core, food gradually.",
-   "link": "https://www.financialjuice.com/News/9757628/ECBs-Lagarde-Higher-energy-prices-to-feed-through-to-core-food-gradually.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:59:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757627",
-   "title": "Michael warns against falling into 'doom loop' on AI risks",
-   "link": "https://www.financialjuice.com/News/9757627/Michael-warns-against-falling-into-doom-loop-on-AI-risks.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:58:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757626",
-   "title": "Pentagon's Emil Michael: Anthropic remains a supply chain threat",
-   "link": "https://www.financialjuice.com/News/9757626/Pentagons-Emil-Michael-Anthropic-remains-a-supply-chain-threat.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:58:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757625",
-   "title": "ECB's Lagarde: Most measures of longer-term inflation expectations stand at around 2%.",
-   "link": "https://www.financialjuice.com/News/9757625/ECBs-Lagarde-Most-measures-of-longer-term-inflation-expectations-stand-at-around-2.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:58:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757624",
-   "title": "ECB's Lagarde: Wage tracker points to modest uptick in 1st half of 2027.",
-   "link": "https://www.financialjuice.com/News/9757624/ECBs-Lagarde-Wage-tracker-points-to-modest-uptick-in-1st-half-of-2027.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:58:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757623",
-   "title": "ECB's Lagarde: Inflation expectations over shorter horizons remain at elevated levels.",
-   "link": "https://www.financialjuice.com/News/9757623/ECBs-Lagarde-Inflation-expectations-over-shorter-horizons-remain-at-elevated-levels.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:57:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757622",
-   "title": "ECB's Lagarde: Wage tracker points to modest uptick in negotiated wage growth.",
-   "link": "https://www.financialjuice.com/News/9757622/ECBs-Lagarde-Wage-tracker-points-to-modest-uptick-in-negotiated-wage-growth.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:57:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757621",
-   "title": "ECB's Lagarde: Wages not showing material response to energy shock.",
-   "link": "https://www.financialjuice.com/News/9757621/ECBs-Lagarde-Wages-not-showing-material-response-to-energy-shock.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:57:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757620",
-   "title": "ECB's Lagarde: Rising labour productivity has helped contain growth in unit labour costs.",
-   "link": "https://www.financialjuice.com/News/9757620/ECBs-Lagarde-Rising-labour-productivity-has-helped-contain-growth-in-unit-labour-costs.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:57:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757619",
-   "title": "ECB's Lagarde: Most measures of underlying inflation are broadly stable.",
-   "link": "https://www.financialjuice.com/News/9757619/ECBs-Lagarde-Most-measures-of-underlying-inflation-are-broadly-stable.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:56:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757618",
-   "title": "ECB's Lagarde: Refining margins made a strong contribution to inflation.",
-   "link": "https://www.financialjuice.com/News/9757618/ECBs-Lagarde-Refining-margins-made-a-strong-contribution-to-inflation.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:56:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757617",
-   "title": "ECB's Lagarde: Reiterate the importance of agreeing on a single currency package.",
-   "link": "https://www.financialjuice.com/News/9757617/ECBs-Lagarde-Reiterate-the-importance-of-agreeing-on-a-single-currency-package.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:55:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757616",
-   "title": "ECB's Lagarde: Higher potential growth requires structural reforms.",
-   "link": "https://www.financialjuice.com/News/9757616/ECBs-Lagarde-Higher-potential-growth-requires-structural-reforms.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:54:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757615",
-   "title": "ECB's Lagarde: Exports held back by competitiveness challenges, trade policies.",
-   "link": "https://www.financialjuice.com/News/9757615/ECBs-Lagarde-Exports-held-back-by-competitiveness-challenges-trade-policies.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:54:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757614",
-   "title": "ECB's Lagarde: Growth will be bolstered by business and housing investment.",
-   "link": "https://www.financialjuice.com/News/9757614/ECBs-Lagarde-Growth-will-be-bolstered-by-business-and-housing-investment.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:54:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757613",
-   "title": "ECB's Lagarde: This reflects the resilience of consumption, public investment.",
-   "link": "https://www.financialjuice.com/News/9757613/ECBs-Lagarde-This-reflects-the-resilience-of-consumption-public-investment.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:54:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9757612",
-   "title": "ECB's Lagarde: Near-term growth outlook has improved.",
-   "link": "https://www.financialjuice.com/News/9757612/ECBs-Lagarde-Near-term-growth-outlook-has-improved.aspx?xy=rss",
-   "pubDate": "Thu, 10 Sep 2026 12:54:03 GMT",
    "desc": ""
   }
  ]
