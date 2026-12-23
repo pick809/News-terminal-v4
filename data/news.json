@@ -1,7 +1,336 @@
 {
- "updated_at": "2026-12-23T09:29:50.732221+00:00",
+ "updated_at": "2026-12-23T16:48:42.476153+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9906356",
+   "title": "US plans for possible Cuba strikes - NYT.",
+   "link": "https://www.financialjuice.com/News/9906356/US-plans-for-possible-Cuba-strikes---NYT.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:41:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906354",
+   "title": "Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA",
+   "link": "https://www.financialjuice.com/News/9906354/Specific-change-ASML-is-seeking-concerns-the-companys-ability-to-service-its-hundred-million-dollar-machines---CNBC-ASML-NVDA.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:37:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906353",
+   "title": "ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML",
+   "link": "https://www.financialjuice.com/News/9906353/ASML-plans-lobbying-push-against-US-AI-chip-bill-that-targeted-Nvidia---CNBC-NVDA-ASML.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:35:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906340",
+   "title": "UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.",
+   "link": "https://www.financialjuice.com/News/9906340/UKMTO-Received-a-report-of-an-incident-south-of-Basra-Iraq-CSO-reports-that-the-tanker-has-been-struck-by-an-unknown-projectile.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:31:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906337",
+   "title": "Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.",
+   "link": "https://www.financialjuice.com/News/9906337/Canada-Foreign-Ministry-A-drone-strike-launched-on-Tuesday-by-Russia-damaged-a-building-housing-Government-of-Canada-accommodations-in-Kyiv.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:27:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906336",
+   "title": "Third oil tanker attacked off Iraq's Basra port - Security and port sources",
+   "link": "https://www.financialjuice.com/News/9906336/Third-oil-tanker-attacked-off-Iraqs-Basra-port---Security-and-port-sources.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:25:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906319",
+   "title": "US to sell $70 bln 5-Year Notes on December 28, to settle on December 31; 5-Year Notes auction on Dec 28 could lead to unscheduled reopening of 7-Year Notes if high yield at auction is between 4.500%-4.624%",
+   "link": "https://www.financialjuice.com/News/9906319/US-to-sell-70-bln-5-Year-Notes-on-December-28-to-settle-on-December-31-5-Year-Notes-auction-on-Dec-28-could-lead-to-unscheduled-reopening-of-7-Year-Notes-if-high-yield-at-auction-is-between-4500-4624.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:01:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906318",
+   "title": "US Treasury Auction Schedule",
+   "link": "https://www.financialjuice.com/News/9906318/US-Treasury-Auction-Schedule.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 16:00:50 GMT",
+   "desc": "US to sell $95 bln of 3-Month Bills on December 28, to settle on December 31 US to sell $82 bln of 6-Month Bills on December 28, to settle on December 31 US to sell $69 bln of 2-Year Notes on December 28, to settle on December 31 US to sell $70 bln of 5-Year Notes on December 28, to settle on December 31"
+  },
+  {
+   "id": "9906275",
+   "title": "EIA Crude Cushing Inventories  Actual 1.218M (Forecast -, Previous -0.257M)",
+   "link": "https://www.financialjuice.com/News/9906275/EIA-Crude-Cushing-Inventories--Actual-1218M-Forecast---Previous--0257M.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:30:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906274",
+   "title": "EIA Distillate Inventories Actual 1.661M (Forecast 1M, Previous 0.637M)",
+   "link": "https://www.financialjuice.com/News/9906274/EIA-Distillate-Inventories-Actual-1661M-Forecast-1M-Previous-0637M.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:30:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906273",
+   "title": "EIA Gasoline Inventories Actual 0.877M (Forecast 2M, Previous 3.109M)",
+   "link": "https://www.financialjuice.com/News/9906273/EIA-Gasoline-Inventories-Actual-0877M-Forecast-2M-Previous-3109M.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:30:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906272",
+   "title": "EIA Crude Oil Inventories Actual 0.828M (Forecast -1M, Previous -2.074M)",
+   "link": "https://www.financialjuice.com/News/9906272/EIA-Crude-Oil-Inventories-Actual-0828M-Forecast--1M-Previous--2074M.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:30:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906271",
+   "title": "Kuwait: Thwarted planned attack on vital institutions - KUNA",
+   "link": "https://www.financialjuice.com/News/9906271/Kuwait-Thwarted-planned-attack-on-vital-institutions---KUNA.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:30:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906269",
+   "title": "Fear & Greed Index: 52/100 - Neutral",
+   "link": "https://www.financialjuice.com/News/9906269/Fear--Greed-Index-52100---Neutral.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:19:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906268",
+   "title": "Crypto Fear & Greed Index: 10/100 - Extreme Fear",
+   "link": "https://www.financialjuice.com/News/9906268/Crypto-Fear--Greed-Index-10100---Extreme-Fear.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:18:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906254",
+   "title": "French presidential election first round set for April 11 - Elysee",
+   "link": "https://www.financialjuice.com/News/9906254/French-presidential-election-first-round-set-for-April-11---Elysee.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:03:00 GMT",
+   "desc": "Second round on April 25"
+  },
+  {
+   "id": "9906236",
+   "title": "US New Home Sales - Units Actual 0.562M (Forecast 0.65M, Previous 0.701M)",
+   "link": "https://www.financialjuice.com/News/9906236/US-New-Home-Sales---Units-Actual-0562M-Forecast-065M-Previous-0701M.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:00:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906235",
+   "title": "US New Home Sales Change MoM Actual -11.1% (Forecast -7.3%, Previous 14.2%)",
+   "link": "https://www.financialjuice.com/News/9906235/US-New-Home-Sales-Change-MoM-Actual--111-Forecast--73-Previous-142.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 15:00:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906199",
+   "title": "MOO Imbalance",
+   "link": "https://www.financialjuice.com/News/9906199/MOO-Imbalance.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 14:30:35 GMT",
+   "desc": "S&amp;P 500: +67 mln Nasdaq 100: -19 mln Dow 30: +11 mln Mag 7: -3 mln"
+  },
+  {
+   "id": "9906198",
+   "title": "Iran army claims vessel carrying gas hit mine in Hormuz - Tasnim",
+   "link": "https://www.financialjuice.com/News/9906198/Iran-army-claims-vessel-carrying-gas-hit-mine-in-Hormuz---Tasnim.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 14:18:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906181",
+   "title": "Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.",
+   "link": "https://www.financialjuice.com/News/9906181/Finland-Air-Force-Declines-to-comment-on-country-of-origin-of-object-shot-down-in-Finnish-airspace.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 14:17:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906167",
+   "title": "Effective Fed Funds Rate 4.14% Dec. 22 vs 4.14% Dec. 21",
+   "link": "https://www.financialjuice.com/News/9906167/Effective-Fed-Funds-Rate-414-Dec-22-vs-414-Dec-21.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:59:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906127",
+   "title": "US short-term interest-rate futures little changed after economic data, traders keep bets on January Fed rate hike.",
+   "link": "https://www.financialjuice.com/News/9906127/US-short-term-interest-rate-futures-little-changed-after-economic-data-traders-keep-bets-on-January-Fed-rate-hike.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:31:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906113",
+   "title": "US GDP Deflator SA Final Actual 2.0% (Forecast -, Previous 1.8%)",
+   "link": "https://www.financialjuice.com/News/9906113/US-GDP-Deflator-SA-Final-Actual-20-Forecast---Previous-18.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906110",
+   "title": "US Core PCE Prices Final Actual 2.6% (Forecast 2.5%, Previous 2.5%)",
+   "link": "https://www.financialjuice.com/News/9906110/US-Core-PCE-Prices-Final-Actual-26-Forecast-25-Previous-25.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906109",
+   "title": "US PCE Prices Final Actual 2.2% (Forecast -, Previous 2.1%)",
+   "link": "https://www.financialjuice.com/News/9906109/US-PCE-Prices-Final-Actual-22-Forecast---Previous-21.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906108",
+   "title": "US GDP QoQ Final Actual 4.3% (Forecast 4.3%, Previous 4.3%)",
+   "link": "https://www.financialjuice.com/News/9906108/US-GDP-QoQ-Final-Actual-43-Forecast-43-Previous-43.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906119",
+   "title": "US GDP Price Index Actual 2.1% (Forecast 1.9%, Previous 1.9%)",
+   "link": "https://www.financialjuice.com/News/9906119/US-GDP-Price-Index-Actual-21-Forecast-19-Previous-19.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906118",
+   "title": "US Core PCE Price Index YoY Actual 3.4% (Forecast 3.3%, Previous 3.3%)",
+   "link": "https://www.financialjuice.com/News/9906118/US-Core-PCE-Price-Index-YoY-Actual-34-Forecast-33-Previous-33.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:15 GMT",
+   "desc": "new TradingView.chart({width:\"100%\",height:\"400\",chart:\"c6Fix1pU\",container_id:\"desc_{{NewsID}}\"});"
+  },
+  {
+   "id": "9906117",
+   "title": "US PCE Price Index YoY Actual 3.8% (Forecast 3.7%, Previous 3.8%)",
+   "link": "https://www.financialjuice.com/News/9906117/US-PCE-Price-Index-YoY-Actual-38-Forecast-37-Previous-38.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906116",
+   "title": "US Core PCE Price Index MoM Actual 0.2% (Forecast 0.2%, Previous 0.3%)",
+   "link": "https://www.financialjuice.com/News/9906116/US-Core-PCE-Price-Index-MoM-Actual-02-Forecast-02-Previous-03.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906115",
+   "title": "US Real Personal Consumption MoM Actual 0.3% (Forecast 0.3%, Previous 0.0%)",
+   "link": "https://www.financialjuice.com/News/9906115/US-Real-Personal-Consumption-MoM-Actual-03-Forecast-03-Previous-00.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906114",
+   "title": "US PCE Price Index MoM Actual 0.1% (Forecast 0%, Previous 0.3%)",
+   "link": "https://www.financialjuice.com/News/9906114/US-PCE-Price-Index-MoM-Actual-01-Forecast-0-Previous-03.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906112",
+   "title": "US Personal Income MoM Actual 0.3% (Forecast 0.3%, Previous 0.7%)",
+   "link": "https://www.financialjuice.com/News/9906112/US-Personal-Income-MoM-Actual-03-Forecast-03-Previous-07.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906111",
+   "title": "US Consumer Spending MoM Actual 0.4% (Forecast 0.3%, Previous 0.3%)",
+   "link": "https://www.financialjuice.com/News/9906111/US-Consumer-Spending-MoM-Actual-04-Forecast-03-Previous-03.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906107",
+   "title": "US Initial Jobless Claims Actual 181k (Forecast 180k, Previous 181k)",
+   "link": "https://www.financialjuice.com/News/9906107/US-Initial-Jobless-Claims-Actual-181k-Forecast-180k-Previous-181k.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906106",
+   "title": "US Continued Jobless Claims Actual 1.652M (Forecast 1.68M, Previous 1.683M)",
+   "link": "https://www.financialjuice.com/News/9906106/US-Continued-Jobless-Claims-Actual-1652M-Forecast-168M-Previous-1683M.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906105",
+   "title": "Canadian GDP MoM Actual 0.2% (Forecast 0.2%, Previous -0.3%)",
+   "link": "https://www.financialjuice.com/News/9906105/Canadian-GDP-MoM-Actual-02-Forecast-02-Previous--03.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906104",
+   "title": "US Core Durable Goods Actual -0.2% (Forecast 0.4%, Previous 0.5%)",
+   "link": "https://www.financialjuice.com/News/9906104/US-Core-Durable-Goods-Actual--02-Forecast-04-Previous-05.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906103",
+   "title": "US Durable Goods Actual -1.6% (Forecast -0.7%, Previous 0.2%)",
+   "link": "https://www.financialjuice.com/News/9906103/US-Durable-Goods-Actual--16-Forecast--07-Previous-02.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:30:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906102",
+   "title": "IDF Chief hints at possible near-term 'decisive' missions.",
+   "link": "https://www.financialjuice.com/News/9906102/IDF-Chief-hints-at-possible-near-term-decisive-missions.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:29:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906101",
+   "title": "Two oil tankers attacked off Basra port - Iraq's State News Agency citing Security Information Service",
+   "link": "https://www.financialjuice.com/News/9906101/Two-oil-tankers-attacked-off-Basra-port---Iraqs-State-News-Agency-citing-Security-Information-Service.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 13:24:49 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906071",
+   "title": "Secured Overnight Financing Rate 4.17% December 22 vs 4.17% December 21.",
+   "link": "https://www.financialjuice.com/News/9906071/Secured-Overnight-Financing-Rate-417-December-22-vs-417-December-21.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 12:59:52 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9906069",
+   "title": "Democrats ask watchdog to probe US statistics integrity - NPR",
+   "link": "https://www.financialjuice.com/News/9906069/Democrats-ask-watchdog-to-probe-US-statistics-integrity---NPR.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 12:51:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9905998",
+   "title": "US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)",
+   "link": "https://www.financialjuice.com/News/9905998/US-MBA-30-Yr-Mortgage-Rate-Actual-730-Forecast---Previous-732.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 12:00:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9905997",
+   "title": "US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)",
+   "link": "https://www.financialjuice.com/News/9905997/US-MBA-Mortgage-Applications-Actual--6-Forecast---Previous--09.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 12:00:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9905895",
+   "title": "Goldman Sachs: Euro Area December Inflation - FJElite",
+   "link": "https://www.financialjuice.com/News/9905895/Goldman-Sachs-Euro-Area-December-Inflation---FJElite.aspx?xy=rss",
+   "pubDate": "Wed, 23 Dec 2026 09:35:43 GMT",
+   "desc": "We expect Euro area headline HICP inflation to move broadly sideways at 3.66%yoy in December compared to 3.65%yoy in November and core HICP inflation to go up to 2.53%yoy in the flash release to be published on Wednesday, 6 January. We see services inflation ticking up to 3.16%yoy, and core goods inflation increasing to 1.34%yoy, and year-over-year energy inflation likely ticking down to 16.9%yoy from 17.9%yoy in November. Our estimates suggest that seasonally adjusted sequential core inflation will rebound to 0.26%mom in December, after printing at 0.08%mom in November. This reflects an increase in sequential core services inflation to 0.32%mom and an increase to 0.15%mom for sequential core goods inflation. Incorporating the updated December forecast, we continue to expect core inflation to peak at 2.8%yoy in 2027Q2 before gradually declining to 1.9%yoy in 2028Q4. As for headline inflation, we continue to see the peak at 3.9%yoy in 2027Q1."
+  },
   {
    "id": "9905881",
    "title": "Trump: Chip exports legislation would “likely cause a large-scale trade war, and worse.” - WSJ.",
@@ -139671,335 +140000,6 @@
    "title": "USD CFTC Positions Week September 8th - FJElite",
    "link": "https://www.financialjuice.com/News/9759945/USD-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
    "pubDate": "Fri, 11 Sep 2026 19:45:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759944",
-   "title": "EUR CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759944/EUR-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:44:45 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759943",
-   "title": "AUD CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759943/AUD-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:44:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759942",
-   "title": "JPY CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759942/JPY-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:44:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759941",
-   "title": "GBP CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759941/GBP-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:43:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759940",
-   "title": "CHF CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759940/CHF-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:43:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759939",
-   "title": "NZD CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759939/NZD-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:42:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759938",
-   "title": "CAD CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759938/CAD-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:42:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759937",
-   "title": "ZN CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759937/ZN-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:42:22 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759936",
-   "title": "ZT CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759936/ZT-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:42:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759935",
-   "title": "VIX CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759935/VIX-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:41:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759934",
-   "title": "NQ CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759934/NQ-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:41:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759933",
-   "title": "ES CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759933/ES-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:41:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759932",
-   "title": "WTI CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759932/WTI-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:40:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759931",
-   "title": "Copper CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759931/Copper-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:40:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759930",
-   "title": "Gold CFTC Positions Week September 8th - FJElite",
-   "link": "https://www.financialjuice.com/News/9759930/Gold-CFTC-Positions-Week-September-8th---FJElite.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:40:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759916",
-   "title": "CFTC Positions in the Week Ended September 8th",
-   "link": "https://www.financialjuice.com/News/9759916/CFTC-Positions-in-the-Week-Ended-September-8th.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:30:39 GMT",
-   "desc": "Equity fund speculators increase S&amp;P 500 CME net short position by 29,085 contracts to 336,643 Equity fund managers cut S&amp;P 500 CME net long position by 19,683 contracts to 907,770 Speculators trim CBOT US 5-year Treasury futures net short position by 113,020 contracts to 1,267,493 Speculators trim CBOT US 10-year Treasury futures net short position by 74,492 contracts to 834,783 Speculators increase CBOT US 2-year Treasury futures net short position by 46,589 contracts to 929,107 Speculators trim CBOT US UltraBond Treasury futures net short position by 24,171 contracts to 345,140 Speculators increase CBOT US Treasury bonds futures net short position by 1,016 contracts to 200,517 Bitcoin net long position is 1,524 contracts Swiss franc posts net short position of -29,985 contracts British pound net short position is -58,836 contracts Euro net short position is -42,616 contracts Japanese yen net long position is 10,796 contracts"
-  },
-  {
-   "id": "9759912",
-   "title": "Iran Foreign Ministry spokesperson: Iran will hold Saudi Arabia, Japan and Jordan accountable for supporting anti-Iran IAEA resolution - Fars News",
-   "link": "https://www.financialjuice.com/News/9759912/Iran-Foreign-Ministry-spokesperson-Iran-will-hold-Saudi-Arabia-Japan-and-Jordan-accountable-for-supporting-anti-Iran-IAEA-resolution---Fars-News.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:29:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759911",
-   "title": "Iran Foreign Ministry spokesperson: Saudi Arabia, Japan and Jordan will face consequences for backing anti-Iran IAEA resolution - Fars News",
-   "link": "https://www.financialjuice.com/News/9759911/Iran-Foreign-Ministry-spokesperson-Saudi-Arabia-Japan-and-Jordan-will-face-consequences-for-backing-anti-Iran-IAEA-resolution---Fars-News.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:28:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759910",
-   "title": "Iran's foreign Ministry Spokesperson: Our strikes have been against the source of the attacks, not the countries - Tasnim News",
-   "link": "https://www.financialjuice.com/News/9759910/Irans-foreign-Ministry-Spokesperson-Our-strikes-have-been-against-the-source-of-the-attacks-not-the-countries---Tasnim-News.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:27:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759909",
-   "title": "Monday FX Options Expiries",
-   "link": "https://www.financialjuice.com/News/9759909/Monday-FX-Options-Expiries.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:22:51 GMT",
-   "desc": "EUR/USD: 1.1620 (EU1.18b), 1.1800 (EU1.16b), 1.1600 (EU1.15b) USD/JPY: 161.00 ($1.33b), 157.50 ($1.08b), 160.00 ($754.8m) AUD/USD: 0.6850 (AUD744.1m), 0.6700 (AUD612.3m), 0.7200 (AUD476.7m) USD/CAD: 1.3690 ($479m), 1.4030 ($350m), 1.4385 ($342m) USD/KRW: 1400.00 ($1.05b), 1360.00 ($860m), 1440.00 ($727.5m) USD/CNY: 6.6960 ($300m), 6.6910 ($300m) EUR/GBP: 0.8700 (EU325.5m) USD/MXN: 17.09 ($306.2m) NZD/USD: 0.5750 (NZD619.5m), 0.5550 (NZD303.2m) GBP/USD: 1.2700 (GBP521.7m), 1.4000 (GBP516.4m)"
-  },
-  {
-   "id": "9759894",
-   "title": "Trump: The dividend will happen despite criticism from Democrats.",
-   "link": "https://www.financialjuice.com/News/9759894/Trump-The-dividend-will-happen-despite-criticism-from-Democrats.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:10:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759893",
-   "title": "Trump citing trillions of dollars in economic development and investment: $5,000 dividend will be given to all US adults - Truth Social",
-   "link": "https://www.financialjuice.com/News/9759893/Trump-citing-trillions-of-dollars-in-economic-development-and-investment-5000-dividend-will-be-given-to-all-US-adults---Truth-Social.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:09:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759892",
-   "title": "Citi expects Fed rate hike in September and cuts by mid-2027",
-   "link": "https://www.financialjuice.com/News/9759892/Citi-expects-Fed-rate-hike-in-September-and-cuts-by-mid-2027.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:07:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759891",
-   "title": "Apple’s always-on AI features test eavesdropping laws - Lawyers. $AAPL",
-   "link": "https://www.financialjuice.com/News/9759891/Apples-always-on-AI-features-test-eavesdropping-laws---Lawyers-AAPL.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 19:05:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759881",
-   "title": "Turkish Foreign Minister discussed regional developments, attacks against Saudi Arabia in call with Saudi counterpart - Turkish diplomatic source.",
-   "link": "https://www.financialjuice.com/News/9759881/Turkish-Foreign-Minister-discussed-regional-developments-attacks-against-Saudi-Arabia-in-call-with-Saudi-counterpart---Turkish-diplomatic-source.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:52:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759880",
-   "title": "Iran has launched drones towards ships in the Strait of Hormuz - Israel's Channel 12 News",
-   "link": "https://www.financialjuice.com/News/9759880/Iran-has-launched-drones-towards-ships-in-the-Strait-of-Hormuz---Israels-Channel-12-News.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:46:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759877",
-   "title": "Brent Crude futures settle at $104.61/bbl, down $3.02, 2.81%",
-   "link": "https://www.financialjuice.com/News/9759877/Brent-Crude-futures-settle-at-10461bbl-down-302-281.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:45:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759873",
-   "title": "NYMEX Nat Gas Oct. futures settle at $2.8310/MMBTU",
-   "link": "https://www.financialjuice.com/News/9759873/NYMEX-Nat-Gas-Oct-futures-settle-at-28310MMBTU.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:31:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759872",
-   "title": "Saudi Arabia: Taking steps to secure pipeline, assess safety.",
-   "link": "https://www.financialjuice.com/News/9759872/Saudi-Arabia-Taking-steps-to-secure-pipeline-assess-safety.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:31:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759864",
-   "title": "NYMEX Gasoline Oct. futures settle at $3.3072 a gallon",
-   "link": "https://www.financialjuice.com/News/9759864/NYMEX-Gasoline-Oct-futures-settle-at-33072-a-gallon.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:31:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759863",
-   "title": "NYMEX Diesel Oct. futures settle at $4.9593 a gallon",
-   "link": "https://www.financialjuice.com/News/9759863/NYMEX-Diesel-Oct-futures-settle-at-49593-a-gallon.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:31:16 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759862",
-   "title": "NYMEX WTI Crude Oct. futures settle at $100.05 a barrel down $2.43, 2.3%",
-   "link": "https://www.financialjuice.com/News/9759862/NYMEX-WTI-Crude-Oct-futures-settle-at-10005-a-barrel-down-243-23.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:31:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759857",
-   "title": "Saudi Energy Ministry: East-West pipeline was temporarily shut down after several attacks on the pipeline in the Riyadh and Medina regions on Thursday.",
-   "link": "https://www.financialjuice.com/News/9759857/Saudi-Energy-Ministry-East-West-pipeline-was-temporarily-shut-down-after-several-attacks-on-the-pipeline-in-the-Riyadh-and-Medina-regions-on-Thursday.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:28:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759856",
-   "title": "Saudi Arabia: East-West pipeline shut down as a precaution.",
-   "link": "https://www.financialjuice.com/News/9759856/Saudi-Arabia-East-West-pipeline-shut-down-as-a-precaution.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:27:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759834",
-   "title": "Yemeni military source: Saudi-backed mercenary positions in eastern Al-Jawf targeted, dozens of military vehicles set ablaze - Tasnim News",
-   "link": "https://www.financialjuice.com/News/9759834/Yemeni-military-source-Saudi-backed-mercenary-positions-in-eastern-Al-Jawf-targeted-dozens-of-military-vehicles-set-ablaze---Tasnim-News.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 18:08:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759826",
-   "title": "US Federal Budget Balance Actual -166.797B (Forecast -211.1B, Previous -432.00B)",
-   "link": "https://www.financialjuice.com/News/9759826/US-Federal-Budget-Balance-Actual--166797B-Forecast--2111B-Previous--43200B.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 17:58:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759798",
-   "title": "A Russian Official will attend the G20 energy meeting in Houston next week - White House Official.",
-   "link": "https://www.financialjuice.com/News/9759798/A-Russian-Official-will-attend-the-G20-energy-meeting-in-Houston-next-week---White-House-Official.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 17:20:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759771",
-   "title": "US Baker Hughes Oil Rig Count Actual 450 (Forecast -, Previous 449)",
-   "link": "https://www.financialjuice.com/News/9759771/US-Baker-Hughes-Oil-Rig-Count-Actual-450-Forecast---Previous-449.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 17:01:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759770",
-   "title": "US Baker Hughes Total Rig Count Actual 591 (Forecast -, Previous 588)",
-   "link": "https://www.financialjuice.com/News/9759770/US-Baker-Hughes-Total-Rig-Count-Actual-591-Forecast---Previous-588.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 17:01:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759767",
-   "title": "The US weighs how to use DPA to expand oil refining capacity - Sources.",
-   "link": "https://www.financialjuice.com/News/9759767/The-US-weighs-how-to-use-DPA-to-expand-oil-refining-capacity---Sources.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:47:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759757",
-   "title": "Saudi Arabia oil pipeline was struck by projectiles yesterday - CNN.",
-   "link": "https://www.financialjuice.com/News/9759757/Saudi-Arabia-oil-pipeline-was-struck-by-projectiles-yesterday---CNN.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:32:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759729",
-   "title": "US Commerce Secretary Lutnick when asked about $5k payments, cites the US' Intel stake - NBC.",
-   "link": "https://www.financialjuice.com/News/9759729/US-Commerce-Secretary-Lutnick-when-asked-about-5k-payments-cites-the-US-Intel-stake---NBC.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:30:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759728",
-   "title": "US Commerce Secretary Lutnick: The US could try to 'earn' money for $5,000 checks, it won't rely on tax funds - NBC.",
-   "link": "https://www.financialjuice.com/News/9759728/US-Commerce-Secretary-Lutnick-The-US-could-try-to-earn-money-for-5000-checks-it-wont-rely-on-tax-funds---NBC.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:28:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759717",
-   "title": "Apple: Starting September 12th at 5 AM PT, customers can pre-order iPhone 18 Pro & iPhone 18 Pro Max on Apple .com and in the Apple Store App. $AAPL",
-   "link": "https://www.financialjuice.com/News/9759717/Apple-Starting-September-12th-at-5-AM-PT-customers-can-pre-order-iPhone-18-Pro--iPhone-18-Pro-Max-on-Apple-com-and-in-the-Apple-Store-App-AAPL.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:08:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759706",
-   "title": "Fed: US 2Q household net worth rises $12.803 trln",
-   "link": "https://www.financialjuice.com/News/9759706/Fed-US-2Q-household-net-worth-rises-12803-trln.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:01:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759701",
-   "title": "WASDE Corn End Stocks Actual 1567M (Forecast 1521.5M, Previous 1653M)",
-   "link": "https://www.financialjuice.com/News/9759701/WASDE-Corn-End-Stocks-Actual-1567M-Forecast-15215M-Previous-1653M.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9759700",
-   "title": "WASDE Cotton End Stocks Actual 3.6M (Forecast 3.9M, Previous 4M)",
-   "link": "https://www.financialjuice.com/News/9759700/WASDE-Cotton-End-Stocks-Actual-36M-Forecast-39M-Previous-4M.aspx?xy=rss",
-   "pubDate": "Fri, 11 Sep 2026 16:00:01 GMT",
    "desc": ""
   }
  ]
