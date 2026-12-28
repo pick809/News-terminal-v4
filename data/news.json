@@ -1,7 +1,385 @@
 {
- "updated_at": "2026-12-28T02:04:48.688468+00:00",
+ "updated_at": "2026-12-28T09:40:07.338192+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9909068",
+   "title": "Japan's PM Takaichi: No plans for phone call with President Trump",
+   "link": "https://www.financialjuice.com/News/9909068/Japans-PM-Takaichi-No-plans-for-phone-call-with-President-Trump.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:19:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909067",
+   "title": "Japan's PM Takaichi: Gathering information about US strike on Cuba",
+   "link": "https://www.financialjuice.com/News/9909067/Japans-PM-Takaichi-Gathering-information-about-US-strike-on-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:19:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909054",
+   "title": "Kremlin aide: US strike on Cuba could affect Russia-US relations to some degree",
+   "link": "https://www.financialjuice.com/News/9909054/Kremlin-aide-US-strike-on-Cuba-could-affect-Russia-US-relations-to-some-degree.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:10:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909053",
+   "title": "Iran: No extraordinary development with regard to talks",
+   "link": "https://www.financialjuice.com/News/9909053/Iran-No-extraordinary-development-with-regard-to-talks.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:10:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909052",
+   "title": "Trump: Cuba is ‘ready to talk’ following US military strikes - Politico",
+   "link": "https://www.financialjuice.com/News/9909052/Trump-Cuba-is-ready-to-talk-following-US-military-strikes---Politico.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:10:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909051",
+   "title": "US ready to engage in talks with Cuba - Trump tells Politico",
+   "link": "https://www.financialjuice.com/News/9909051/US-ready-to-engage-in-talks-with-Cuba---Trump-tells-Politico.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:03:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909043",
+   "title": "The US was in touch with Cuba leaders hours before strikes - WSJ citing phone interview with Trump",
+   "link": "https://www.financialjuice.com/News/9909043/The-US-was-in-touch-with-Cuba-leaders-hours-before-strikes---WSJ-citing-phone-interview-with-Trump.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:53:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909042",
+   "title": "Trump: The strike on Cuba does not involve ground troops - NYT",
+   "link": "https://www.financialjuice.com/News/9909042/Trump-The-strike-on-Cuba-does-not-involve-ground-troops---NYT.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:48:49 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909041",
+   "title": "Trump tells Fox Cuba had ‘a lot of torpedoes and big ones'",
+   "link": "https://www.financialjuice.com/News/9909041/Trump-tells-Fox-Cuba-had-a-lot-of-torpedoes-and-big-ones.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:48:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909040",
+   "title": "Trump administration expected to hold news briefing on US strike in Cuba on Monday morning from Mar-a-Lago - US official",
+   "link": "https://www.financialjuice.com/News/9909040/Trump-administration-expected-to-hold-news-briefing-on-US-strike-in-Cuba-on-Monday-morning-from-Mar-a-Lago---US-official.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:47:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909031",
+   "title": "Iran's state TV citing security official: Negotiations will begin, and the Strait of Hormuz will be reopened if Iran's seven conditions are met",
+   "link": "https://www.financialjuice.com/News/9909031/Irans-state-TV-citing-security-official-Negotiations-will-begin-and-the-Strait-of-Hormuz-will-be-reopened-if-Irans-seven-conditions-are-met.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:43:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909030",
+   "title": "Iran's state TV cites a security official as saying that a letter from the US requesting negotiations with Iran was sent to Iran through Qatar, the UAE, and Iraq",
+   "link": "https://www.financialjuice.com/News/9909030/Irans-state-TV-cites-a-security-official-as-saying-that-a-letter-from-the-US-requesting-negotiations-with-Iran-was-sent-to-Iran-through-Qatar-the-UAE-and-Iraq.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:42:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909029",
+   "title": "Trump cautioned that the US' posture could change if Cuba attempted to retaliate. If there is a response, which there shouldn't be - WSJ",
+   "link": "https://www.financialjuice.com/News/9909029/Trump-cautioned-that-the-US-posture-could-change-if-Cuba-attempted-to-retaliate-If-there-is-a-response-which-there-shouldnt-be---WSJ.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:42:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909028",
+   "title": "Trump: The US is not looking to strike Cuba again - WSJ",
+   "link": "https://www.financialjuice.com/News/9909028/Trump-The-US-is-not-looking-to-strike-Cuba-again---WSJ.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:38:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909010",
+   "title": "US official to Fox: We did not enter Cuban airspace",
+   "link": "https://www.financialjuice.com/News/9909010/US-official-to-Fox-We-did-not-enter-Cuban-airspace.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:17:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909007",
+   "title": "US official to Fox: We are talking to Cuban officials”",
+   "link": "https://www.financialjuice.com/News/9909007/US-official-to-Fox-We-are-talking-to-Cuban-officials.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:17:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908999",
+   "title": "Iran's foreign ministry spokesperson: If they want diplomacy, our written proposal is still existent, which can be a start that leads to a reasonable result",
+   "link": "https://www.financialjuice.com/News/9908999/Irans-foreign-ministry-spokesperson-If-they-want-diplomacy-our-written-proposal-is-still-existent-which-can-be-a-start-that-leads-to-a-reasonable-result.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:08:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908990",
+   "title": "Currency Strength Chart: Strongest: USD, CAD, CHF, GBP, NZD, EUR, JPY, AUD - Weakest",
+   "link": "https://www.financialjuice.com/News/9908990/%09Currency-Strength-Chart-Strongest-USD-CAD-CHF-GBP-NZD-EUR-JPY-AUD---Weakest.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 08:00:58 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908989",
+   "title": "Cuban leaders did not want to leave, believing that the American threat of military force was not credible - NYT",
+   "link": "https://www.financialjuice.com/News/9908989/Cuban-leaders-did-not-want-to-leave-believing-that-the-American-threat-of-military-force-was-not-credible---NYT.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:59:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908987",
+   "title": "Iran's foreign ministry spokesperson: Iran is not interfering in Iraqi internal affairs",
+   "link": "https://www.financialjuice.com/News/9908987/Irans-foreign-ministry-spokesperson-Iran-is-not-interfering-in-Iraqi-internal-affairs.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:55:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908986",
+   "title": "Iran's foreign ministry spokesperson: Iraqi government and political factions possess \"necessary maturity to resolve their internal issues\"",
+   "link": "https://www.financialjuice.com/News/9908986/Irans-foreign-ministry-spokesperson-Iraqi-government-and-political-factions-possess-necessary-maturity-to-resolve-their-internal-issues.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:55:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908984",
+   "title": "Those with Trump in Florida during Cuba action included Marco Rubio, Pete Hegseth and chairman of Joint Chiefs of Staff, Dan Caine - CBS reporter on X",
+   "link": "https://www.financialjuice.com/News/9908984/Those-with-Trump-in-Florida-during-Cuba-action-included-Marco-Rubio-Pete-Hegseth-and-chairman-of-Joint-Chiefs-of-Staff-Dan-Caine---CBS-reporter-on-X.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:49:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908983",
+   "title": "Russia’s Deputy PM Novak: Russian diesel production exceeds domestic demand",
+   "link": "https://www.financialjuice.com/News/9908983/Russias-Deputy-PM-Novak-Russian-diesel-production-exceeds-domestic-demand.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:49:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908982",
+   "title": "Iran's foreign ministry Spokesperson: Iran received a message from US officials three weeks ago, not a letter",
+   "link": "https://www.financialjuice.com/News/9908982/Irans-foreign-ministry-Spokesperson-Iran-received-a-message-from-US-officials-three-weeks-ago-not-a-letter.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:49:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908968",
+   "title": "Iran's foreign minister on talks with US: Our requests are clear, without meeting them, there will be no negotiations",
+   "link": "https://www.financialjuice.com/News/9908968/Irans-foreign-minister-on-talks-with-US-Our-requests-are-clear-without-meeting-them-there-will-be-no-negotiations.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:38:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908967",
+   "title": "US Sec. of Defense Hegseth: Strikes delivered by US F-35 fighter jets",
+   "link": "https://www.financialjuice.com/News/9908967/US-Sec-of-Defense-Hegseth-Strikes-delivered-by-US-F-35-fighter-jets.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:37:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908966",
+   "title": "US Sec. of Defense Hegseth: The US will not tolerate such weapons in reach of our shores and homeland",
+   "link": "https://www.financialjuice.com/News/9908966/US-Sec-of-Defense-Hegseth-The-US-will-not-tolerate-such-weapons-in-reach-of-our-shores-and-homeland.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:37:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908965",
+   "title": "US Sec. of Defense Hegseth: Strike destroyed specifically air and sea attack drones",
+   "link": "https://www.financialjuice.com/News/9908965/US-Sec-of-Defense-Hegseth-Strike-destroyed-specifically-air-and-sea-attack-drones.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:37:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908964",
+   "title": "US Sec. of Defense Hegseth: Know Cuba has been covertly procuring, assembling, storing, and testing attack drones",
+   "link": "https://www.financialjuice.com/News/9908964/US-Sec-of-Defense-Hegseth-Know-Cuba-has-been-covertly-procuring-assembling-storing-and-testing-attack-drones.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:37:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908963",
+   "title": "US Secretary of State Rubio: The President ordered a strike on a drone program developed by the regime in Cuba, which was a threat to the national security of the United States",
+   "link": "https://www.financialjuice.com/News/9908963/US-Secretary-of-State-Rubio-The-President-ordered-a-strike-on-a-drone-program-developed-by-the-regime-in-Cuba-which-was-a-threat-to-the-national-security-of-the-United-States.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:35:34 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908962",
+   "title": "US operation in Cuba was limited, with no further strikes planned - CBS",
+   "link": "https://www.financialjuice.com/News/9908962/US-operation-in-Cuba-was-limited-with-no-further-strikes-planned---CBS.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:34:59 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908950",
+   "title": "SNB Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9908950/%09SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:29:59 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908949",
+   "title": "RBNZ Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9908949/%09RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:29:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908948",
+   "title": "RBA Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9908948/%09RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:29:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908947",
+   "title": "BoJ Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9908947/%09BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:29:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908946",
+   "title": "BoC Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9908946/%09BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:29:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908945",
+   "title": "BoE Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9908945/%09BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:28:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908944",
+   "title": "ECB Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9908944/%09ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:28:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908943",
+   "title": "Fed Interest Rate Probabilties",
+   "link": "https://www.financialjuice.com/News/9908943/%09Fed-Interest-Rate-Probabilties.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:28:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908942",
+   "title": "latility",
+   "link": "https://www.financialjuice.com/News/9908942/%09latility.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:27:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908941",
+   "title": "FX Implied Volatility",
+   "link": "https://www.financialjuice.com/News/9908941/FX-Implied-Volatility.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:27:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908940",
+   "title": "US Index Futures Implied Volatility",
+   "link": "https://www.financialjuice.com/News/9908940/%09US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:27:26 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908939",
+   "title": "Top S&P 500 Stock Names Implied Volatiliy",
+   "link": "https://www.financialjuice.com/News/9908939/Top-SP-500-Stock-Names-Implied-Volatiliy.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:27:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908938",
+   "title": "120-Day Correlation Matrix",
+   "link": "https://www.financialjuice.com/News/9908938/%09120-Day-Correlation-Matrix.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:26:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908937",
+   "title": "90-Day Correlation Matrix",
+   "link": "https://www.financialjuice.com/News/9908937/%0990-Day-Correlation-Matrix.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:26:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908936",
+   "title": "60-Day Correlation Matrix",
+   "link": "https://www.financialjuice.com/News/9908936/%0960-Day-Correlation-Matrix.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:26:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908935",
+   "title": "30-Day Correlation Matrix",
+   "link": "https://www.financialjuice.com/News/9908935/30-Day-Correlation-Matrix.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:25:30 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908927",
+   "title": "China's Mao: US chip bills contradict understanding of Xi and Trump",
+   "link": "https://www.financialjuice.com/News/9908927/Chinas-Mao-US-chip-bills-contradict-understanding-of-Xi-and-Trump.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:14:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908921",
+   "title": "China's foreign ministry, on US export control legislation: This act will deal a blow to relations",
+   "link": "https://www.financialjuice.com/News/9908921/Chinas-foreign-ministry-on-US-export-control-legislation-This-act-will-deal-a-blow-to-relations.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:11:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908926",
+   "title": "Trump: If Cuba makes moves, a more severe attack will come",
+   "link": "https://www.financialjuice.com/News/9908926/Trump-If-Cuba-makes-moves-a-more-severe-attack-will-come.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:08:51 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908925",
+   "title": "Trump: Destroyed military facility and naval shipyard in Havana",
+   "link": "https://www.financialjuice.com/News/9908925/Trump-Destroyed-military-facility-and-naval-shipyard-in-Havana.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:08:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908924",
+   "title": "Trump: US military has launched a precision strike against Cuba",
+   "link": "https://www.financialjuice.com/News/9908924/Trump-US-military-has-launched-a-precision-strike-against-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:08:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908923",
+   "title": "China's foreign ministry, on US export control legislation: Urge the US to listen carefully to the demands of all parties",
+   "link": "https://www.financialjuice.com/News/9908923/Chinas-foreign-ministry-on-US-export-control-legislation-Urge-the-US-to-listen-carefully-to-the-demands-of-all-parties.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:07:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9908922",
+   "title": "China's foreign ministry, on US export control legislation: China is firmly determined to safeguard its legitimate right to development",
+   "link": "https://www.financialjuice.com/News/9908922/Chinas-foreign-ministry-on-US-export-control-legislation-China-is-firmly-determined-to-safeguard-its-legitimate-right-to-development.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 07:06:18 GMT",
+   "desc": ""
+  },
   {
    "id": "9908698",
    "title": "Japan education minister Seki submits resignation to PM Takaichi",
@@ -139623,384 +140001,6 @@
    "link": "https://www.financialjuice.com/News/9762435/Irans-President-Pezeshkian-Our-demands-are-the-same-as-our-previous-demands.aspx?xy=rss",
    "pubDate": "Mon, 14 Sep 2026 19:08:55 GMT",
    "desc": ""
-  },
-  {
-   "id": "9762434",
-   "title": "Iran's President Pezeshkian: How can we negotiate with the United States, when they have never honored their commitments?",
-   "link": "https://www.financialjuice.com/News/9762434/Irans-President-Pezeshkian-How-can-we-negotiate-with-the-United-States-when-they-have-never-honored-their-commitments.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:08:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762433",
-   "title": "US sanction VTB Bank for Iranian sanctions evasion involvement - Treasury.",
-   "link": "https://www.financialjuice.com/News/9762433/US-sanction-VTB-Bank-for-Iranian-sanctions-evasion-involvement---Treasury.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:06:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762432",
-   "title": "US Interior Secretary Burgum: I see the possibility of Venezuelan coal exports as part of deals with the US.",
-   "link": "https://www.financialjuice.com/News/9762432/US-Interior-Secretary-Burgum-I-see-the-possibility-of-Venezuelan-coal-exports-as-part-of-deals-with-the-US.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:05:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762431",
-   "title": "US Interior Secretary Burgum: Oil export bans would be unlikely to help lower energy prices, but all options are on the table -Press Conference.",
-   "link": "https://www.financialjuice.com/News/9762431/US-Interior-Secretary-Burgum-Oil-export-bans-would-be-unlikely-to-help-lower-energy-prices-but-all-options-are-on-the-table--Press-Conference.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:04:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762430",
-   "title": "Fed to purchase $15.6 billion in bills for MBS reinvestment",
-   "link": "https://www.financialjuice.com/News/9762430/Fed-to-purchase-156-billion-in-bills-for-MBS-reinvestment.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:03:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762429",
-   "title": "Fed releases September-October Treasury bill purchase timetable",
-   "link": "https://www.financialjuice.com/News/9762429/Fed-releases-September-October-Treasury-bill-purchase-timetable.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:03:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762428",
-   "title": "Fed extends pause on reserve management asset purchases to mid-October",
-   "link": "https://www.financialjuice.com/News/9762428/Fed-extends-pause-on-reserve-management-asset-purchases-to-mid-October.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:03:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762406",
-   "title": "IRGC Navy Command: The Strait of Hormuz is closed and remains under the intelligent control of the IRGC Navy - IRNA.",
-   "link": "https://www.financialjuice.com/News/9762406/IRGC-Navy-Command-The-Strait-of-Hormuz-is-closed-and-remains-under-the-intelligent-control-of-the-IRGC-Navy---IRNA.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:56:52 GMT",
-   "desc": "Supertanker Algaya Engulfed in Flames After Reportedly Striking Naval Mine South of Strait of Hormuz Algaya reportedly exploded after striking a naval mine while attempting to transit a restricted area south of the Strait of Hormuz Efforts to contain the fire were unsuccessful, leaving the tanker fully engulfed in flames."
-  },
-  {
-   "id": "9762405",
-   "title": "Saudi Civil Defense: The danger has passed in Najran.",
-   "link": "https://www.financialjuice.com/News/9762405/Saudi-Civil-Defense-The-danger-has-passed-in-Najran.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:52:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762404",
-   "title": "Saudis: A warning has been issued in the Najran province.",
-   "link": "https://www.financialjuice.com/News/9762404/Saudis-A-warning-has-been-issued-in-the-Najran-province.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:48:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762397",
-   "title": "Brent Crude futures settle at $105.68/bbl, up $1.07, 1.02%.",
-   "link": "https://www.financialjuice.com/News/9762397/Brent-Crude-futures-settle-at-10568bbl-up-107-102.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:45:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762396",
-   "title": "NYMEX Natural Gas October futures settle at $2.8960/MMBtu.",
-   "link": "https://www.financialjuice.com/News/9762396/NYMEX-Natural-Gas-October-futures-settle-at-28960MMBtu.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:32:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762394",
-   "title": "NYMEX Gasoline October futures settle at $3.3171 a gallon.",
-   "link": "https://www.financialjuice.com/News/9762394/NYMEX-Gasoline-October-futures-settle-at-33171-a-gallon.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:31:38 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762384",
-   "title": "NYMEX Diesel October futures settle at $4.9615 a gallon.",
-   "link": "https://www.financialjuice.com/News/9762384/NYMEX-Diesel-October-futures-settle-at-49615-a-gallon.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:31:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762381",
-   "title": "NYMEX WTI Crude October futures settle at $101.39 a barrel, up $1.34, 1.34%.",
-   "link": "https://www.financialjuice.com/News/9762381/NYMEX-WTI-Crude-October-futures-settle-at-10139-a-barrel-up-134-134.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:31:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762376",
-   "title": "US House Speaker Johnson: Trump will convene with AI executives this week or next.",
-   "link": "https://www.financialjuice.com/News/9762376/US-House-Speaker-Johnson-Trump-will-convene-with-AI-executives-this-week-or-next.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 18:17:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762337",
-   "title": "House Minority Leader Jeffries: Democrats to prioritize regulating AI if we win House",
-   "link": "https://www.financialjuice.com/News/9762337/House-Minority-Leader-Jeffries-Democrats-to-prioritize-regulating-AI-if-we-win-House.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:53:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762336",
-   "title": "Northrop says Entinel missile on track for 2027 flight test",
-   "link": "https://www.financialjuice.com/News/9762336/Northrop-says-Entinel-missile-on-track-for-2027-flight-test.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:46:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762334",
-   "title": "Northrop, Air Force put together first complete Sentinel missile",
-   "link": "https://www.financialjuice.com/News/9762334/Northrop-Air-Force-put-together-first-complete-Sentinel-missile.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:46:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762326",
-   "title": "BofA CEO: If rates go up a lot, that will slow down some of the financing demand. $BAC",
-   "link": "https://www.financialjuice.com/News/9762326/BofA-CEO-If-rates-go-up-a-lot-that-will-slow-down-some-of-the-financing-demand-BAC.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:36:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762325",
-   "title": "Trump: AI taking over world and destroying humanity is a hoax.",
-   "link": "https://www.financialjuice.com/News/9762325/Trump-AI-taking-over-world-and-destroying-humanity-is-a-hoax.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:35:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762324",
-   "title": "Trump: I want Google to change thinking on AI building in Finland - Truth Social $GOOGL",
-   "link": "https://www.financialjuice.com/News/9762324/Trump-I-want-Google-to-change-thinking-on-AI-building-in-Finland---Truth-Social-GOOGL.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:34:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762303",
-   "title": "US House Speaker Johnson: Meeting with AI execs end of this week or early next.",
-   "link": "https://www.financialjuice.com/News/9762303/US-House-Speaker-Johnson-Meeting-with-AI-execs-end-of-this-week-or-early-next.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:28:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762302",
-   "title": "Trump: $5,000 Trump Dividend, to be given to all adults in the US - Truth Social",
-   "link": "https://www.financialjuice.com/News/9762302/Trump-5000-Trump-Dividend-to-be-given-to-all-adults-in-the-US---Truth-Social.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:21:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762301",
-   "title": "BofA CEO: Sales and trading 'relatively flat' to 3Q last year. $BAC",
-   "link": "https://www.financialjuice.com/News/9762301/BofA-CEO-Sales-and-trading-relatively-flat-to-3Q-last-year-BAC.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:20:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762300",
-   "title": "Egyptian Presidential Office announced that Crown Prince Bin Salman of Saudi Arabia will be visiting Cairo tomorrow - Tasnim News",
-   "link": "https://www.financialjuice.com/News/9762300/Egyptian-Presidential-Office-announced-that-Crown-Prince-Bin-Salman-of-Saudi-Arabia-will-be-visiting-Cairo-tomorrow---Tasnim-News.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:16:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762282",
-   "title": "Apple: Siri AI, Apple intelligence not accessible in China due to regulatory demands. $AAPL",
-   "link": "https://www.financialjuice.com/News/9762282/Apple-Siri-AI-Apple-intelligence-not-accessible-in-China-due-to-regulatory-demands-AAPL.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:14:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762281",
-   "title": "Apple launches Siri AI with personal context awareness. $AAPL",
-   "link": "https://www.financialjuice.com/News/9762281/Apple-launches-Siri-AI-with-personal-context-awareness-AAPL.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:13:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762280",
-   "title": "Apple: New child protection tools now available in iOS 27, iPadOS 27, macOS 27",
-   "link": "https://www.financialjuice.com/News/9762280/Apple-New-child-protection-tools-now-available-in-iOS-27-iPadOS-27-macOS-27.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:11:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762278",
-   "title": "Bank of America CEO Brian Moynihan: Consumer credit quality is good.",
-   "link": "https://www.financialjuice.com/News/9762278/Bank-of-America-CEO-Brian-Moynihan-Consumer-credit-quality-is-good.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:08:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762274",
-   "title": "US Treasury Secretary Bessent posts support for final Clarity Act draft on X.",
-   "link": "https://www.financialjuice.com/News/9762274/US-Treasury-Secretary-Bessent-posts-support-for-final-Clarity-Act-draft-on-X.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:01:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762272",
-   "title": "US senators debating requiring al giants to commit to preventing catastrophe - Senate aide and lobbyist.",
-   "link": "https://www.financialjuice.com/News/9762272/US-senators-debating-requiring-al-giants-to-commit-to-preventing-catastrophe---Senate-aide-and-lobbyist.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 17:00:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762268",
-   "title": "US seeks \"step-by-step\" agreement with Iran, reports ILNA citing Pakistani sources",
-   "link": "https://www.financialjuice.com/News/9762268/US-seeks-step-by-step-agreement-with-Iran-reports-ILNA-citing-Pakistani-sources.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:50:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762247",
-   "title": "Trump: Oil to drop after Iran conflict ends, will not be long.",
-   "link": "https://www.financialjuice.com/News/9762247/Trump-Oil-to-drop-after-Iran-conflict-ends-will-not-be-long.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:32:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762246",
-   "title": "Trump: With temporary exception of oil, prices coming down.",
-   "link": "https://www.financialjuice.com/News/9762246/Trump-With-temporary-exception-of-oil-prices-coming-down.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:32:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762224",
-   "title": "Saudis seek to boost Hormuz oil exports as key pipeline attacked.",
-   "link": "https://www.financialjuice.com/News/9762224/Saudis-seek-to-boost-Hormuz-oil-exports-as-key-pipeline-attacked.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:29:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762223",
-   "title": "Trump: Countries who haven't helped will reimburse US, post war.",
-   "link": "https://www.financialjuice.com/News/9762223/Trump-Countries-who-havent-helped-will-reimburse-US-post-war.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:26:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762222",
-   "title": "Trump: Oil is flowing through the Hormuz Strait - Truth Social",
-   "link": "https://www.financialjuice.com/News/9762222/Trump-Oil-is-flowing-through-the-Hormuz-Strait---Truth-Social.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:26:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762221",
-   "title": "Trump: Production is focused on Patriot, THAAD, Tomahawk and other standard missile systems.",
-   "link": "https://www.financialjuice.com/News/9762221/Trump-Production-is-focused-on-Patriot-THAAD-Tomahawk-and-other-standard-missile-systems.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:25:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762220",
-   "title": "Trump: Defense manufacturers are operating around the clock and building 4-5 new large-scale plants on average.",
-   "link": "https://www.financialjuice.com/News/9762220/Trump-Defense-manufacturers-are-operating-around-the-clock-and-building-4-5-new-large-scale-plants-on-average.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:24:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762219",
-   "title": "Trump: weapons are being delivered daily to US forces in the Middle East and elsewhere",
-   "link": "https://www.financialjuice.com/News/9762219/Trump-weapons-are-being-delivered-daily-to-US-forces-in-the-Middle-East-and-elsewhere.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:24:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762218",
-   "title": "Trump: US producing more weapons than any time in history - Truth Social Post",
-   "link": "https://www.financialjuice.com/News/9762218/Trump-US-producing-more-weapons-than-any-time-in-history---Truth-Social-Post.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:23:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762217",
-   "title": "EC Pres. von der Leyen is going to meet with Canada's PM Carney on Wednesday - Spokesperson.",
-   "link": "https://www.financialjuice.com/News/9762217/EC-Pres-von-der-Leyen-is-going-to-meet-with-Canadas-PM-Carney-on-Wednesday---Spokesperson.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:21:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762197",
-   "title": "Ukraine’s President Zelenskiy: Ukraine is not convinced that Russia is willing to abide by any agreement.",
-   "link": "https://www.financialjuice.com/News/9762197/Ukraines-President-Zelenskiy-Ukraine-is-not-convinced-that-Russia-is-willing-to-abide-by-any-agreement.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:12:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762196",
-   "title": "Ukraine’s President Zelenskiy: Ukraine proposed that its partners secure an agreement with Russia that would stop the destruction of critical infrastructure.",
-   "link": "https://www.financialjuice.com/News/9762196/Ukraines-President-Zelenskiy-Ukraine-proposed-that-its-partners-secure-an-agreement-with-Russia-that-would-stop-the-destruction-of-critical-infrastructure.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:11:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762195",
-   "title": "EU kids act draft calls for fines of up to 6% of global revenue.",
-   "link": "https://www.financialjuice.com/News/9762195/EU-kids-act-draft-calls-for-fines-of-up-to-6-of-global-revenue.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:10:33 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762194",
-   "title": "Ukraine’s President Zelenskiy: Ukraine would agree on energy truce if Russia does.",
-   "link": "https://www.financialjuice.com/News/9762194/Ukraines-President-Zelenskiy-Ukraine-would-agree-on-energy-truce-if-Russia-does.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:10:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762193",
-   "title": "Ukraine’s President Zelenskiy: Ukraine ready to ensure a corresponding halt to our strikes.",
-   "link": "https://www.financialjuice.com/News/9762193/Ukraines-President-Zelenskiy-Ukraine-ready-to-ensure-a-corresponding-halt-to-our-strikes.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:10:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762192",
-   "title": "Zelenskyy: Ukraine proposed partners secure agreement with Russia",
-   "link": "https://www.financialjuice.com/News/9762192/Zelenskyy-Ukraine-proposed-partners-secure-agreement-with-Russia.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 16:09:16 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762173",
-   "title": "Saudi Arabia launches air attack on Al-Mukha district in Yemen - Tasnim News",
-   "link": "https://www.financialjuice.com/News/9762173/Saudi-Arabia-launches-air-attack-on-Al-Mukha-district-in-Yemen---Tasnim-News.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 15:49:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762158",
-   "title": "Stocks of Crude oil in US SPR fell by about 3.6 mln barrels to 285 mln barrels last week, lowest since 1982",
-   "link": "https://www.financialjuice.com/News/9762158/Stocks-of-Crude-oil-in-US-SPR-fell-by-about-36-mln-barrels-to-285-mln-barrels-last-week-lowest-since-1982.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 15:44:44 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762157",
-   "title": "US 6-Month Bill Auction",
-   "link": "https://www.financialjuice.com/News/9762157/US-6-Month-Bill-Auction.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 15:43:32 GMT",
-   "desc": "High Yield 4.06% Bid-to-Cover 2.74 Sells $79 bln Awards&nbsp;82.50% of bids at high"
-  },
-  {
-   "id": "9762156",
-   "title": "While Iran has repeatedly stated that it does not seek negotiations for a deal with the terrorist US government - Tasnim News",
-   "link": "https://www.financialjuice.com/News/9762156/While-Iran-has-repeatedly-stated-that-it-does-not-seek-negotiations-for-a-deal-with-the-terrorist-US-government---Tasnim-News.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 15:42:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762154",
-   "title": "US 3-Month Bill Auction",
-   "link": "https://www.financialjuice.com/News/9762154/US-3-Month-Bill-Auction.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 15:32:41 GMT",
-   "desc": "High Rate 3.97% Bid-to-Cover 2.64 Sells $92 bln Awards 13.86% of bids at high"
   }
  ]
 }
