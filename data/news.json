@@ -1,7 +1,693 @@
 {
- "updated_at": "2026-12-28T09:40:07.338192+00:00",
+ "updated_at": "2026-12-28T20:18:43.082998+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9909647",
+   "title": "Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
+   "link": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 19:53:46 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909641",
+   "title": "US turned bulk carrier away from Cuba before strike - WSJ cites US official, ship tracking data",
+   "link": "https://www.financialjuice.com/News/9909641/US-turned-bulk-carrier-away-from-Cuba-before-strike---WSJ-cites-US-official-ship-tracking-data.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 19:45:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909635",
+   "title": "NYMEX Nat Gas Jan. futures settle at $2.9870/MMBTU",
+   "link": "https://www.financialjuice.com/News/9909635/NYMEX-Nat-Gas-Jan-futures-settle-at-29870MMBTU.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 19:32:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909634",
+   "title": "NYMEX gasoline Jan. futures settle at $2.4168 a gallon",
+   "link": "https://www.financialjuice.com/News/9909634/NYMEX-gasoline-Jan-futures-settle-at-24168-a-gallon.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 19:31:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909633",
+   "title": "NYMEX diesel Jan. futures settle at $3.1516 a gallon",
+   "link": "https://www.financialjuice.com/News/9909633/NYMEX-diesel-Jan-futures-settle-at-31516-a-gallon.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 19:31:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909632",
+   "title": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+   "link": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 19:31:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909594",
+   "title": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
+   "link": "https://www.financialjuice.com/News/9909594/Cubas-Diaz-Canel-Cuba-willing-to-establish-constructive-dialogue-with-US.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:28:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909576",
+   "title": "US 3-Month Bill Auction",
+   "link": "https://www.financialjuice.com/News/9909576/US-3-Month-Bill-Auction.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:03:36 GMT",
+   "desc": "High Yield 4.365% Bid-to-cover 2.92 US sells $95 bln Awards 4.86% of bids at high"
+  },
+  {
+   "id": "9909573",
+   "title": "US 5-Year Note Auction",
+   "link": "https://www.financialjuice.com/News/9909573/US-5-Year-Note-Auction.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:02:48 GMT",
+   "desc": "High yield 4.888%, 0.8bp tail (WI 4.880%) Bid-to-cover 2.26 Sells $70B Awarded at high 49.19% Primary dealers 9.83% Direct 28.79% Indirect 61.38%"
+  },
+  {
+   "id": "9909571",
+   "title": "US 5-Year Note Bid-to-Cover Actual 2.26 (Forecast -, Previous 2.370)",
+   "link": "https://www.financialjuice.com/News/9909571/US-5-Year-Note-Bid-to-Cover-Actual-226-Forecast---Previous-2370.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:02:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909569",
+   "title": "US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)",
+   "link": "https://www.financialjuice.com/News/9909569/US-5-Year-Note-High-Yield-Actual-4888-Forecast---Previous-4719.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:01:48 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909568",
+   "title": "US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)",
+   "link": "https://www.financialjuice.com/News/9909568/US-3-Month-Bill-High-Yield-Actual-4365-Forecast---Previous-4345.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:01:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909567",
+   "title": "US 3-Month Bill Bid-to-Cover Actual 2.92 (Forecast -, Previous 2.820)",
+   "link": "https://www.financialjuice.com/News/9909567/US-3-Month-Bill-Bid-to-Cover-Actual-292-Forecast---Previous-2820.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:01:47 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909566",
+   "title": "Treasury WI 5-year yield 4.880% before $70 billion auction.",
+   "link": "https://www.financialjuice.com/News/9909566/Treasury-WI-5-year-yield-4880-before-70-billion-auction.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 18:00:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909560",
+   "title": "Fed bids for 3-month bills total $8.9 bln.",
+   "link": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 17:45:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909559",
+   "title": "Fed bids for 5-year notes total $6.9 bln.",
+   "link": "https://www.financialjuice.com/News/9909559/Fed-bids-for-5-year-notes-total-69-bln.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 17:45:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909528",
+   "title": "Sen. Coons: Will call Rubio to testify in January before Senate panel",
+   "link": "https://www.financialjuice.com/News/9909528/Sen-Coons-Will-call-Rubio-to-testify-in-January-before-Senate-panel.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 17:16:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909510",
+   "title": "US 6-Month Bill Auction",
+   "link": "https://www.financialjuice.com/News/9909510/US-6-Month-Bill-Auction.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:34:36 GMT",
+   "desc": "High Yield 4.510% Bid-to-cover 3.02 US sells $82 bln Awards 74.74% of bids at high"
+  },
+  {
+   "id": "9909508",
+   "title": "US 2-Year Note Auction",
+   "link": "https://www.financialjuice.com/News/9909508/US-2-Year-Note-Auction.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:32:48 GMT",
+   "desc": "High yield 4.864%, 0.4bp tail (WI 4.860%) Bid-to-cover 2.47 Sells $69B Awarded at high 82.0% Primary dealers 9.86% Direct 34.14% Indirect 56.01%"
+  },
+  {
+   "id": "9909498",
+   "title": "US 2-Year Note Bid-to-Cover Actual 2.47 (Forecast -, Previous 2.650)",
+   "link": "https://www.financialjuice.com/News/9909498/US-2-Year-Note-Bid-to-Cover-Actual-247-Forecast---Previous-2650.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:32:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909497",
+   "title": "US 6-Month Bill Bid-to-Cover Actual 3.02 (Forecast -, Previous 2.690)",
+   "link": "https://www.financialjuice.com/News/9909497/US-6-Month-Bill-Bid-to-Cover-Actual-302-Forecast---Previous-2690.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:31:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909496",
+   "title": "US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)",
+   "link": "https://www.financialjuice.com/News/9909496/US-6-Month-Bill-High-Yield-Actual-451-Forecast---Previous-4500.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:31:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909495",
+   "title": "US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)",
+   "link": "https://www.financialjuice.com/News/9909495/US-2-Year-Note-High-Yield-Actual-4864-Forecast---Previous-4700.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:31:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909494",
+   "title": "Treasury WI 2-year yield about 4.86% before $69 billion auction.",
+   "link": "https://www.financialjuice.com/News/9909494/Treasury-WI-2-year-yield-about-486-before-69-billion-auction.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:30:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909477",
+   "title": "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln",
+   "link": "https://www.financialjuice.com/News/9909477/Fed-bids-for-2-year-notes-total-68-bln-Fed-bids-for-6-Month-bills-total-77-bln.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:16:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909475",
+   "title": "WATCH LIVE: Trump at signing ceremony",
+   "link": "https://www.financialjuice.com/News/9909475/WATCH-LIVE-Trump-at-signing-ceremony.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 16:09:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909450",
+   "title": "Trump ends news conference on Cuba",
+   "link": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:40:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909449",
+   "title": "Trump on Cuba: Phase one starts now, but it's not the end",
+   "link": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:35:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909436",
+   "title": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+   "link": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:31:07 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909433",
+   "title": "Trump: Haven't seen activity at Iran's Pickaxe Mountain",
+   "link": "https://www.financialjuice.com/News/9909433/Trump-Havent-seen-activity-at-Irans-Pickaxe-Mountain.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:30:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909431",
+   "title": "Crypto Fear and Greed Index: 13/100 = Extreme Fear",
+   "link": "https://www.financialjuice.com/News/9909431/Crypto-Fear-and-Greed-Index-13100--Extreme-Fear.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:23:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909430",
+   "title": "Trump: Strategically we didn't have to 'go all the way'.",
+   "link": "https://www.financialjuice.com/News/9909430/Trump-Strategically-we-didnt-have-to-go-all-the-way.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:23:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909429",
+   "title": "Trump on Cuba: We may go 'all the way'",
+   "link": "https://www.financialjuice.com/News/9909429/Trump-on-Cuba-We-may-go-all-the-way.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:23:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909428",
+   "title": "Fear and Greed Index: 51/100 = Neutral",
+   "link": "https://www.financialjuice.com/News/9909428/Fear-and-Greed-Index-51100--Neutral.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:22:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909427",
+   "title": "Trump on Cuba: Can't be confident we got every last drone.",
+   "link": "https://www.financialjuice.com/News/9909427/Trump-on-Cuba-Cant-be-confident-we-got-every-last-drone.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:20:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909426",
+   "title": "Trump: If Cuba doesn't satisfy us, we're not finished",
+   "link": "https://www.financialjuice.com/News/9909426/Trump-If-Cuba-doesnt-satisfy-us-were-not-finished.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:18:15 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909406",
+   "title": "Top US General Caine: US assets remain overhead, ready to respond.",
+   "link": "https://www.financialjuice.com/News/9909406/Top-US-General-Caine-US-assets-remain-overhead-ready-to-respond.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:11:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909405",
+   "title": "Top US General Caine: Jets dropped bombs on a Cuban facility at 2:48 AM.",
+   "link": "https://www.financialjuice.com/News/9909405/Top-US-General-Caine-Jets-dropped-bombs-on-a-Cuban-facility-at-248-AM.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:11:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909404",
+   "title": "Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.",
+   "link": "https://www.financialjuice.com/News/9909404/Top-US-General-Caine-on-Cuba-Objectives-included-destroying-Cubas-unmanned-weapons-capability-and-defending-Guantanamo-the-US-was-prepared-to-evacuate-embassy-personnel.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:09:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909403",
+   "title": "US General Caine: At 1:57 AM ET, the US conducted strikes.",
+   "link": "https://www.financialjuice.com/News/9909403/US-General-Caine-At-157-AM-ET-the-US-conducted-strikes.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:08:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909398",
+   "title": "Trump: We're not fighting now with Iran, we're just waiting around to see.",
+   "link": "https://www.financialjuice.com/News/9909398/Trump-Were-not-fighting-now-with-Iran-were-just-waiting-around-to-see.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:00:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909392",
+   "title": "Trump: Iran is in final period.",
+   "link": "https://www.financialjuice.com/News/9909392/Trump-Iran-is-in-final-period.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 15:00:08 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909391",
+   "title": "Trump on Cuba: Willing to talk to them for a short while.",
+   "link": "https://www.financialjuice.com/News/9909391/Trump-on-Cuba-Willing-to-talk-to-them-for-a-short-while.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:59:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909390",
+   "title": "Trump: Patience with Cuba is not unlimited.",
+   "link": "https://www.financialjuice.com/News/9909390/Trump-Patience-with-Cuba-is-not-unlimited.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:59:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909389",
+   "title": "Trump: Rubio outlined our vision for a new, free future for Cuba.",
+   "link": "https://www.financialjuice.com/News/9909389/Trump-Rubio-outlined-our-vision-for-a-new-free-future-for-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:58:49 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909388",
+   "title": "Trump on Cuba: Don't think more action would be necessary",
+   "link": "https://www.financialjuice.com/News/9909388/Trump-on-Cuba-Dont-think-more-action-would-be-necessary.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:57:31 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909387",
+   "title": "Trump: We're ready to go if force is necessary",
+   "link": "https://www.financialjuice.com/News/9909387/Trump-Were-ready-to-go-if-force-is-necessary.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:57:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909386",
+   "title": "Trump to Cuba: Would be foolish to retaliate.",
+   "link": "https://www.financialjuice.com/News/9909386/Trump-to-Cuba-Would-be-foolish-to-retaliate.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:57:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909385",
+   "title": "Trump: Shipping lane near Cuba is a powerful one.",
+   "link": "https://www.financialjuice.com/News/9909385/Trump-Shipping-lane-near-Cuba-is-a-powerful-one.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:54:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909384",
+   "title": "Trump: Will find out where Cuba got its torpedoes from.",
+   "link": "https://www.financialjuice.com/News/9909384/Trump-Will-find-out-where-Cuba-got-its-torpedoes-from.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:54:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909383",
+   "title": "Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.",
+   "link": "https://www.financialjuice.com/News/9909383/Trump-Cuba-has-been-covertly-developing-a-weapons-program-They-were-testing-missiles-aerial-drones-underwater-drones-and-had-highly-sophisticated-torpedoes.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:54:11 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909382",
+   "title": "Trump: The evolving nature of warfare created a deadly threat to the US.",
+   "link": "https://www.financialjuice.com/News/9909382/Trump-The-evolving-nature-of-warfare-created-a-deadly-threat-to-the-US.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:53:27 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909381",
+   "title": "Trump: Cuba allowed its territory to be used as a spy base.",
+   "link": "https://www.financialjuice.com/News/9909381/Trump-Cuba-allowed-its-territory-to-be-used-as-a-spy-base.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:51:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909380",
+   "title": "Trump: The Cuban regime provided a foothold for our adversaries.",
+   "link": "https://www.financialjuice.com/News/9909380/Trump-The-Cuban-regime-provided-a-foothold-for-our-adversaries.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:51:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909379",
+   "title": "Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.",
+   "link": "https://www.financialjuice.com/News/9909379/Trump-on-Cuba-We-sought-to-eliminate-attack-drones-and-the-missile-program-Strikes-were-a-complete-success.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:50:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909357",
+   "title": "Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked",
+   "link": "https://www.financialjuice.com/News/9909357/Mexicos-President-Sheinbaum-Mexico-can-help-mediate-between-the-US-and-Cuba-if-asked.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:34:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909345",
+   "title": "MOO Imbalance",
+   "link": "https://www.financialjuice.com/News/9909345/MOO-Imbalance.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:30:35 GMT",
+   "desc": "S&amp;P 500: +8 mln Nasdaq 100: -7 mln Dow 30: +8 mln Mag 7: +3 mln"
+  },
+  {
+   "id": "9909342",
+   "title": "Trump: There could be more US strikes against Cuba - NBC News.",
+   "link": "https://www.financialjuice.com/News/9909342/Trump-There-could-be-more-US-strikes-against-Cuba---NBC-News.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:29:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909322",
+   "title": "Trump asked about more attacks in Cuba: We’ll see’ - NBC.",
+   "link": "https://www.financialjuice.com/News/9909322/Trump-asked-about-more-attacks-in-Cuba-Well-see---NBC.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:14:29 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909321",
+   "title": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+   "link": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:13:25 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909320",
+   "title": "Trump tells NBC nobody was shot in strikes against Cuba.",
+   "link": "https://www.financialjuice.com/News/9909320/Trump-tells-NBC-nobody-was-shot-in-strikes-against-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:11:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909319",
+   "title": "Cuba's Foreign Minister Rodriguez: Cuba doesn't develop offensive weapon.",
+   "link": "https://www.financialjuice.com/News/9909319/Cubas-Foreign-Minister-Rodriguez-Cuba-doesnt-develop-offensive-weapon.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:08:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909315",
+   "title": "US Sentiment: Cuba Strikes & Chip Export Concerns, Merry Christmas! - FJElite",
+   "link": "https://www.financialjuice.com/News/9909315/US-Sentiment-Cuba-Strikes--Chip-Export-Concerns-Merry-Christmas---FJElite.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:02:21 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909312",
+   "title": "Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
+   "link": "https://www.financialjuice.com/News/9909312/Cubas-foreign-minister-Rodriguez-Cuba-severs-diplomatic-ties-with-US.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 14:01:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909309",
+   "title": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+   "link": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:59:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909307",
+   "title": "US removes Changxin Memory Technologies from China 1260H list.",
+   "link": "https://www.financialjuice.com/News/9909307/US-removes-Changxin-Memory-Technologies-from-China-1260H-list.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:48:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909279",
+   "title": "US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)",
+   "link": "https://www.financialjuice.com/News/9909279/US-Retail-Inventories-Ex-Auto-Adv-Actual--03-Forecast---Previous-06.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:30:39 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909276",
+   "title": "US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)",
+   "link": "https://www.financialjuice.com/News/9909276/US-Wholesale-Inventories-MoM-Advance-Actual-02-Forecast-06-Previous-10.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:30:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909275",
+   "title": "US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)",
+   "link": "https://www.financialjuice.com/News/9909275/US-Advance-Goods-Trade-Balance-Actual--1627B-Forecast--1464B-Previous--14968B.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:30:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909274",
+   "title": "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+   "link": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:29:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909253",
+   "title": "Schumer: Trump did not present evidence to justify the Cuba strike, neither I nor Congress was consulted.",
+   "link": "https://www.financialjuice.com/News/9909253/Schumer-Trump-did-not-present-evidence-to-justify-the-Cuba-strike-neither-I-nor-Congress-was-consulted.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:10:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909252",
+   "title": "Trump: Cubans told Rubio they want peace - Fox News.",
+   "link": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:09:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909251",
+   "title": "Trump: Rubio spoke with Cuba - Fox News.",
+   "link": "https://www.financialjuice.com/News/9909251/Trump-Rubio-spoke-with-Cuba---Fox-News.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:08:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909250",
+   "title": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 255.7 mln barrels last week, the lowest level on record.",
+   "link": "https://www.financialjuice.com/News/9909250/Stocks-of-Crude-oil-in-the-US-Strategic-Petroleum-Reserve-fell-to-2557-mln-barrels-last-week-the-lowest-level-on-record.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:06:30 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909244",
+   "title": "Secured overnight financing rate: 4.22% December 24th vs 4.19% December 23rd",
+   "link": "https://www.financialjuice.com/News/9909244/Secured-overnight-financing-rate-422-December-24th-vs-419-December-23rd.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 13:00:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909234",
+   "title": "UK Government Spokesperson on US strikes against Cuba: We are clear that the Cuban people must be free to choose their government and political system, and urge the government in Havana to respect their demands",
+   "link": "https://www.financialjuice.com/News/9909234/UK-Government-Spokesperson-on-US-strikes-against-Cuba-We-are-clear-that-the-Cuban-people-must-be-free-to-choose-their-government-and-political-system-and-urge-the-government-in-Havana-to-respect-their-demands.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 12:38:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909233",
+   "title": "UK Government spokesperson on US strikes against Cuba: We were not involved in the US military operation",
+   "link": "https://www.financialjuice.com/News/9909233/UK-Government-spokesperson-on-US-strikes-against-Cuba-We-were-not-involved-in-the-US-military-operation.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 12:37:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909178",
+   "title": "France’s President Macron: Condemns US strikes against Cuba",
+   "link": "https://www.financialjuice.com/News/9909178/Frances-President-Macron-Condemns-US-strikes-against-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:43:04 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909177",
+   "title": "France’s President Macron: US strikes against Cuba are a violation of international law",
+   "link": "https://www.financialjuice.com/News/9909177/Frances-President-Macron-US-strikes-against-Cuba-are-a-violation-of-international-law.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:42:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909176",
+   "title": "France’s President Macron: Military action in Cuba in violation of international law",
+   "link": "https://www.financialjuice.com/News/9909176/Frances-President-Macron-Military-action-in-Cuba-in-violation-of-international-law.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:41:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909150",
+   "title": "Cuba's Díaz-Cané: Cuba calls on the UN to fulfill its duty to preserve international peace and security, and on the international community to defend Cuba",
+   "link": "https://www.financialjuice.com/News/9909150/Cubas-D%c3%adaz-Can%c3%a9-Cuba-calls-on-the-UN-to-fulfill-its-duty-to-preserve-international-peace-and-security-and-on-the-international-community-to-defend-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:11:12 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909149",
+   "title": "Cuba's Díaz-Canel: Cuba will do everything possible to avoid a military escalation",
+   "link": "https://www.financialjuice.com/News/9909149/Cubas-D%c3%adaz-Canel-Cuba-will-do-everything-possible-to-avoid-a-military-escalation.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:10:50 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909148",
+   "title": "Diaz-Canel: Cuba won't renounce its right to defend itself",
+   "link": "https://www.financialjuice.com/News/9909148/Diaz-Canel-Cuba-wont-renounce-its-right-to-defend-itself.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:10:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909147",
+   "title": "Cuba's Díaz-Canel: Cuba warns the American people that their government is trying to drag them into another war that will cause massive loss of life",
+   "link": "https://www.financialjuice.com/News/9909147/Cubas-D%c3%adaz-Canel-Cuba-warns-the-American-people-that-their-government-is-trying-to-drag-them-into-another-war-that-will-cause-massive-loss-of-life.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:09:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909146",
+   "title": "Cuba's Díaz-Cané: Cuba will not renounce its sovereign right to defend itself and to take all legitimate measures to do so",
+   "link": "https://www.financialjuice.com/News/9909146/Cubas-D%c3%adaz-Can%c3%a9-Cuba-will-not-renounce-its-sovereign-right-to-defend-itself-and-to-take-all-legitimate-measures-to-do-so.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:09:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909145",
+   "title": "Cuba's Díaz-Canel: Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future",
+   "link": "https://www.financialjuice.com/News/9909145/Cubas-D%c3%adaz-Canel-Cuba-has-neither-acquired-nor-developed-offensive-weapons-to-attack-US-territory-and-it-will-not-do-so-in-the-future.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:08:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909144",
+   "title": "Cuba's Díaz-Canel: Pretext used by the US government is false",
+   "link": "https://www.financialjuice.com/News/9909144/Cubas-D%c3%adaz-Canel-Pretext-used-by-the-US-government-is-false.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:07:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909143",
+   "title": "Cuba's Díaz-Canel: Armed forces remain ready to repel any aggression",
+   "link": "https://www.financialjuice.com/News/9909143/Cubas-D%c3%adaz-Canel-Armed-forces-remain-ready-to-repel-any-aggression.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:07:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909142",
+   "title": "Cuba's Díaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire",
+   "link": "https://www.financialjuice.com/News/9909142/Cubas-D%c3%adaz-Canel-It-was-a-limited-strike-that-left-one-person-injured-and-units-of-the-Cuban-fire-department-extinguished-the-small-fire.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:07:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909141",
+   "title": "China condemns the US for attacking Cuba",
+   "link": "https://www.financialjuice.com/News/9909141/China-condemns-the-US-for-attacking-Cuba.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 11:05:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909128",
+   "title": "Cuba does not represent any threat to the US - Foreign Ministry",
+   "link": "https://www.financialjuice.com/News/9909128/Cuba-does-not-represent-any-threat-to-the-US---Foreign-Ministry.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 10:34:33 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909110",
+   "title": "Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations",
+   "link": "https://www.financialjuice.com/News/9909110/Cuban-Foreign-Ministry-US-attack-on-Cuba-is-an-unjustified-act-of-aggression-and-a-flagrant-violation-of-international-law-and-the-Charter-of-the-United-Nations.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 10:22:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909100",
+   "title": "Deputy PM Tajani: Italy says the US should cease Cuba attacks",
+   "link": "https://www.financialjuice.com/News/9909100/Deputy-PM-Tajani-Italy-says-the-US-should-cease-Cuba-attacks.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 10:14:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909091",
+   "title": "Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system",
+   "link": "https://www.financialjuice.com/News/9909091/Russian-Foreign-Ministry-Its-clear-the-US-wants-to-destroy-Cubas-political-system.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:49:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909090",
+   "title": "Russia: US wants EU in Ukraine talks, stalling next round - IFX",
+   "link": "https://www.financialjuice.com/News/9909090/Russia-US-wants-EU-in-Ukraine-talks-stalling-next-round---IFX.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:48:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909089",
+   "title": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
+   "link": "https://www.financialjuice.com/News/9909089/Russian-Foreign-Ministry-US-strike-was-irresponsible-and-aimed-at-undermining-stability-and-security-in-Latin-America.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:48:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909088",
+   "title": "Russian Foreign Ministry: US strike on Cuba violated international law",
+   "link": "https://www.financialjuice.com/News/9909088/Russian-Foreign-Ministry-US-strike-on-Cuba-violated-international-law.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:48:10 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9909219",
+   "title": "Morgan Stanley Global Economics Outlook - FJElite",
+   "link": "https://www.financialjuice.com/News/9909219/Morgan-Stanley-Global-Economics-Outlook---FJElite.aspx?xy=rss",
+   "pubDate": "Mon, 28 Dec 2026 09:27:04 GMT",
+   "desc": "Global growth is solid, with notable strength in the US, moderate but sustained growth in Europe, and a gradually fading deflationary cycle in China keeping growth there modest. In the US, Al-driven capex and high- income consumers are the key. In Europe, German fiscal impetus and growth in the periphery are generating momentum. The capex cycle is a global phenomenon, but across Asia, the capex cycle is broadening and becoming self- sustaining. Inflation has proven persistent, as the energy price shock has reignited headline inflation and raised the prospect of second-round inflation across the globe. While high energy costs will dampen growth in select economies, we see those headwinds receding by year-end 2027. One theme is that the energy shock creates growth-inflation dilemmas for central banks, especially in emerging markets. Consequently, we see global growth modestly softening in 2027 before recovering in 2028 to the 2026 pace. Energy remains volatile, and we see growing risks of nonlinear inflationary effects. Energy, food, and supply-chain pressures risk boosting core inflation along with headline. In current circumstances, the price of crude oil on screens is no longer a sufficient statistic; the historically-wide spread to refined products and geographical dispersion of delivered prices make for a heterogeneous outcome across the globe. Generally speaking, monetary policy is anticipating the inflation pressure by tightening policy into the new year. The risks to inflation are skewed to the upside, and the risks to inflation crimping growth are rising. We revisit this issue in a downside scenario. Capex on AI continues to be one key driver of growth. Two of our alternative scenarios explore how AI may affect the macro outcomes. In one case, more aggressive adoption leads to even greater near-term productivity gains, enabling stronger growth than the baseline and yet moderating inflation. Conversely, if Al-driven investment were to fall short, the drag on growth would be pronounced, though not to recessionary levels. As a base case, we expect gradual disinflation in developed markets, with core inflation near central bank targets by 4Q28. The speed of disinflation will drive market pricing of central banks. Our forecasts are for developed market policy rates to peak in 1Q27 (Fed at 4.25-4.5%; ECB at 3.0% and Bo) at 1.75%), and then as inflation ebbs, in most economies, we project a modest cutting cycle in 2028. In emerging markets, the inflationary pressures are stronger, so policy must lean harder in the other direction; growth softens more, before an eventual reversal. China is the main exception, where growth remains export driven and inflation soft."
+  },
   {
    "id": "9909068",
    "title": "Japan's PM Takaichi: No plans for phone call with President Trump",
@@ -139314,692 +140000,6 @@
    "title": "UK Average Weekly Earnings YoY Actual 3.9% (Forecast 3.9%, Previous 4.1%)",
    "link": "https://www.financialjuice.com/News/9763130/UK-Average-Weekly-Earnings-YoY-Actual-39-Forecast-39-Previous-41.aspx?xy=rss",
    "pubDate": "Tue, 15 Sep 2026 06:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763129",
-   "title": "UK Employment Change 3M/3M Actual 66k (Forecast 67k, Previous 83k)",
-   "link": "https://www.financialjuice.com/News/9763129/UK-Employment-Change-3M3M-Actual-66k-Forecast-67k-Previous-83k.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 06:00:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763128",
-   "title": "UK Unemployment Change Actual 27.8k (Forecast 5K, Previous -11.0k)",
-   "link": "https://www.financialjuice.com/News/9763128/UK-Unemployment-Change-Actual-278k-Forecast-5K-Previous--110k.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 06:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763127",
-   "title": "Japan Finance Minister Katayama: We expect a meaningful level of overshoot in tax revenue",
-   "link": "https://www.financialjuice.com/News/9763127/Japan-Finance-Minister-Katayama-We-expect-a-meaningful-level-of-overshoot-in-tax-revenue.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:59:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763126",
-   "title": "Japan finance minister Katayama: Will aim to secure enough funding through efforts to boost non-tax revenue",
-   "link": "https://www.financialjuice.com/News/9763126/Japan-finance-minister-Katayama-Will-aim-to-secure-enough-funding-through-efforts-to-boost-non-tax-revenue.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:58:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763125",
-   "title": "Japan's Fin. Min. Katayama: We won't issue debt to fund food sales tax cut",
-   "link": "https://www.financialjuice.com/News/9763125/Japans-Fin-Min-Katayama-We-wont-issue-debt-to-fund-food-sales-tax-cut.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:58:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763124",
-   "title": "Japan Finance Minister Katayama: We will ensure market credibility by reviewing both spending and revenue",
-   "link": "https://www.financialjuice.com/News/9763124/Japan-Finance-Minister-Katayama-We-will-ensure-market-credibility-by-reviewing-both-spending-and-revenue.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:57:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763123",
-   "title": "Japan's Fin. Min. Katayama: We will not rely on deficit-covering bonds to fund the tax cut",
-   "link": "https://www.financialjuice.com/News/9763123/Japans-Fin-Min-Katayama-We-will-not-rely-on-deficit-covering-bonds-to-fund-the-tax-cut.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:57:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763114",
-   "title": "South Korea to take steps to stabilize the bond market if needed",
-   "link": "https://www.financialjuice.com/News/9763114/South-Korea-to-take-steps-to-stabilize-the-bond-market-if-needed.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:45:54 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763111",
-   "title": "Korea finance chief Nominee: Bond market needs close monitoring",
-   "link": "https://www.financialjuice.com/News/9763111/Korea-finance-chief-Nominee-Bond-market-needs-close-monitoring.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:44:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763110",
-   "title": "BoE to overhaul debt sales amid bond market turmoil - The Telegraph",
-   "link": "https://www.financialjuice.com/News/9763110/BoE-to-overhaul-debt-sales-amid-bond-market-turmoil---The-Telegraph.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:39:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763088",
-   "title": "Japan said to eye reaching 3.5% spending target in the mid-term",
-   "link": "https://www.financialjuice.com/News/9763088/Japan-said-to-eye-reaching-35-spending-target-in-the-mid-term.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:15:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763087",
-   "title": "Japan told US officials it will raise defense spend.",
-   "link": "https://www.financialjuice.com/News/9763087/Japan-told-US-officials-it-will-raise-defense-spend.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 05:15:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762994",
-   "title": "Drone strike damages industrial plant in Russia's Samara region: authorities",
-   "link": "https://www.financialjuice.com/News/9762994/Drone-strike-damages-industrial-plant-in-Russias-Samara-region-authorities.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 03:09:02 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762982",
-   "title": "China statistics bureau: forecasts steady growth for economy despite structural pressures",
-   "link": "https://www.financialjuice.com/News/9762982/China-statistics-bureau-forecasts-steady-growth-for-economy-despite-structural-pressures.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 03:00:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762980",
-   "title": "S.Korea July M2 money supply rises 5.8% y/y vs 6.0% in June: central bank",
-   "link": "https://www.financialjuice.com/News/9762980/SKorea-July-M2-money-supply-rises-58-yy-vs-60-in-June-central-bank.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 03:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762979",
-   "title": "China statistics bureau: residents' spending ability and willingness need boosting, supply of quality goods and services should improve",
-   "link": "https://www.financialjuice.com/News/9762979/China-statistics-bureau-residents-spending-ability-and-willingness-need-boosting-supply-of-quality-goods-and-services-should-improve.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:54:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762978",
-   "title": "Missile strike damages ozone warehouse in Russia's Taganrog, regional governor says",
-   "link": "https://www.financialjuice.com/News/9762978/Missile-strike-damages-ozone-warehouse-in-Russias-Taganrog-regional-governor-says.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:46:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762972",
-   "title": "Explosion heard in Ukraine's Kyiv: source witness reports",
-   "link": "https://www.financialjuice.com/News/9762972/Explosion-heard-in-Ukraines-Kyiv-source-witness-reports.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:43:17 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762971",
-   "title": "Hormuz traffic declines after Middle East attacks escalate, shipping data shows",
-   "link": "https://www.financialjuice.com/News/9762971/Hormuz-traffic-declines-after-Middle-East-attacks-escalate-shipping-data-shows.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:35:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762957",
-   "title": "China's finance ministry plans 20 bln yuan auction of 28-day bills on Sept. 16",
-   "link": "https://www.financialjuice.com/News/9762957/Chinas-finance-ministry-plans-20-bln-yuan-auction-of-28-day-bills-on-Sept-16.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:31:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762956",
-   "title": "China's finance ministry reopens 130 billion yuan of 3-year bonds on Sept. 21",
-   "link": "https://www.financialjuice.com/News/9762956/Chinas-finance-ministry-reopens-130-billion-yuan-of-3-year-bonds-on-Sept-21.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:31:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762955",
-   "title": "China Aug industrial output rises 5.2% y/y, beats poll estimate of 4.8%",
-   "link": "https://www.financialjuice.com/News/9762955/China-Aug-industrial-output-rises-52-yy-beats-poll-estimate-of-48.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:24:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762954",
-   "title": "China August retail sales rise 0.4% year on year, below poll of 0.8%",
-   "link": "https://www.financialjuice.com/News/9762954/China-August-retail-sales-rise-04-year-on-year-below-poll-of-08.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:24:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762953",
-   "title": "China statistics bureau: China's economy demonstrates robust resilience and vitality despite challenging external environment",
-   "link": "https://www.financialjuice.com/News/9762953/China-statistics-bureau-Chinas-economy-demonstrates-robust-resilience-and-vitality-despite-challenging-external-environment.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:24:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762931",
-   "title": "China Jan-Aug fixed-asset investment declines 7.2% y/y, matching poll of 7.2% decline",
-   "link": "https://www.financialjuice.com/News/9762931/China-Jan-Aug-fixed-asset-investment-declines-72-yy-matching-poll-of-72-decline.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:11:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762930",
-   "title": "China aug retail sales rise 0.4% y/y, below poll forecast of 0.8% not 2.6%",
-   "link": "https://www.financialjuice.com/News/9762930/China-aug-retail-sales-rise-04-yy-below-poll-forecast-of-08-not-26.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:11:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762929",
-   "title": "China Aug industrial output rises 5.2% y/y, beating poll of 4.8%",
-   "link": "https://www.financialjuice.com/News/9762929/China-Aug-industrial-output-rises-52-yy-beating-poll-of-48.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:11:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762928",
-   "title": "Saudi civil defence: danger has passed in Yanbu, Jeddah, Taif, Jazan, Abha and AlUla – State TV",
-   "link": "https://www.financialjuice.com/News/9762928/Saudi-civil-defence-danger-has-passed-in-Yanbu-Jeddah-Taif-Jazan-Abha-and-AlUla--State-TV.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:10:38 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762927",
-   "title": "Dollar/yen rises 0.3% to 154.790",
-   "link": "https://www.financialjuice.com/News/9762927/Dollaryen-rises-03-to-154790.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:05:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762926",
-   "title": "Venezuela's acting leader Rodriguez plans UN visit; expected to hold high-level talks",
-   "link": "https://www.financialjuice.com/News/9762926/Venezuelas-acting-leader-Rodriguez-plans-UN-visit-expected-to-hold-high-level-talks.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:01:37 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762860",
-   "title": "S.Korea finmin nominee: supports pre-emptive management of huge liquidity inflows from chip boom",
-   "link": "https://www.financialjuice.com/News/9762860/SKorea-finmin-nominee-supports-pre-emptive-management-of-huge-liquidity-inflows-from-chip-boom.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762834",
-   "title": "China august survey-based urban unemployment rate in 31 major cities at 5.3%",
-   "link": "https://www.financialjuice.com/News/9762834/China-august-survey-based-urban-unemployment-rate-in-31-major-cities-at-53.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762833",
-   "title": "China new construction starts down 24.8% year-on-year Jan-Aug",
-   "link": "https://www.financialjuice.com/News/9762833/China-new-construction-starts-down-248-year-on-year-Jan-Aug.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762832",
-   "title": "China jan-aug infrastructure spending declines 4.0% y/y",
-   "link": "https://www.financialjuice.com/News/9762832/China-jan-aug-infrastructure-spending-declines-40-yy.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762831",
-   "title": "China Jan-Aug property sales by floor area decline 12.1% y/y",
-   "link": "https://www.financialjuice.com/News/9762831/China-Jan-Aug-property-sales-by-floor-area-decline-121-yy.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762830",
-   "title": "China Aug retail sales rise 0.4% y/y vs 2.6% forecast",
-   "link": "https://www.financialjuice.com/News/9762830/China-Aug-retail-sales-rise-04-yy-vs-26-forecast.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762829",
-   "title": "China property investment down 19.9% year-on-year Jan-Aug",
-   "link": "https://www.financialjuice.com/News/9762829/China-property-investment-down-199-year-on-year-Jan-Aug.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762828",
-   "title": "China Jan-Aug private sector fixed-asset investment falls 10.1% y/y",
-   "link": "https://www.financialjuice.com/News/9762828/China-Jan-Aug-private-sector-fixed-asset-investment-falls-101-yy.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762827",
-   "title": "China Aug industrial output rises 5.2% y/y, meets poll expectations",
-   "link": "https://www.financialjuice.com/News/9762827/China-Aug-industrial-output-rises-52-yy-meets-poll-expectations.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762826",
-   "title": "China stats bureau: August economic activity generally stable, but adverse effects from external environment intensifying",
-   "link": "https://www.financialjuice.com/News/9762826/China-stats-bureau-August-economic-activity-generally-stable-but-adverse-effects-from-external-environment-intensifying.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762825",
-   "title": "China jan-aug fixed-asset investment down 7.2% y/y versus poll of +3.9%",
-   "link": "https://www.financialjuice.com/News/9762825/China-jan-aug-fixed-asset-investment-down-72-yy-versus-poll-of-39.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762824",
-   "title": "China Jan-Aug funds raised by real estate developers fall 21% y/y",
-   "link": "https://www.financialjuice.com/News/9762824/China-Jan-Aug-funds-raised-by-real-estate-developers-fall-21-yy.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762823",
-   "title": "China Aug. nationwide survey-based unemployment rate at 5.3%",
-   "link": "https://www.financialjuice.com/News/9762823/China-Aug-nationwide-survey-based-unemployment-rate-at-53.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762822",
-   "title": "Chinese Unemployment Rate Actual 5.3% (Forecast 5.2%, Previous 5.200%)",
-   "link": "https://www.financialjuice.com/News/9762822/Chinese-Unemployment-Rate-Actual-53-Forecast-52-Previous-5200.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762821",
-   "title": "Chinese Urban Investment YTD YoY Actual -7.2% (Forecast -7.1%, Previous -6.7%)",
-   "link": "https://www.financialjuice.com/News/9762821/Chinese-Urban-Investment-YTD-YoY-Actual--72-Forecast--71-Previous--67.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762820",
-   "title": "Chinese Industrial Output YoY Actual 5.2% (Forecast 4.8%, Previous 4.5%)",
-   "link": "https://www.financialjuice.com/News/9762820/Chinese-Industrial-Output-YoY-Actual-52-Forecast-48-Previous-45.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762819",
-   "title": "Chinese Retail Sales YoY Actual 0.4% (Forecast 0.8%, Previous 0.6%)",
-   "link": "https://www.financialjuice.com/News/9762819/Chinese-Retail-Sales-YoY-Actual-04-Forecast-08-Previous-06.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 02:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762818",
-   "title": "S.Korea finance minister nominee: to consider strategic gains, values amid strong U.S.-S.Korea alliance",
-   "link": "https://www.financialjuice.com/News/9762818/SKorea-finance-minister-nominee-to-consider-strategic-gains-values-amid-strong-US-SKorea-alliance.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:55:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762817",
-   "title": "S.Korea finmin nominee: U.S. investment talks moving at pace not surpassing $20 billion annually, $200 billion total, per mou",
-   "link": "https://www.financialjuice.com/News/9762817/SKorea-finmin-nominee-US-investment-talks-moving-at-pace-not-surpassing-20-billion-annually-200-billion-total-per-mou.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:54:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762816",
-   "title": "Saudi Arabian civil defence issues emergency alert for AlUla: State TV",
-   "link": "https://www.financialjuice.com/News/9762816/Saudi-Arabian-civil-defence-issues-emergency-alert-for-AlUla-State-TV.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:50:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762815",
-   "title": "China Aug Shanghai new home prices rise 3.0% y/y (July 3.0%) : stats bureau",
-   "link": "https://www.financialjuice.com/News/9762815/China-Aug-Shanghai-new-home-prices-rise-30-yy-July-30--stats-bureau.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:50:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762814",
-   "title": "Saudi Arabian civil defence issues urgent alert for Abha and Jazan: state TV",
-   "link": "https://www.financialjuice.com/News/9762814/Saudi-Arabian-civil-defence-issues-urgent-alert-for-Abha-and-Jazan-state-TV.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:48:21 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762803",
-   "title": "China aug new home prices down 0.1% m/m (july -0.19%) - source calculation",
-   "link": "https://www.financialjuice.com/News/9762803/China-aug-new-home-prices-down-01-mm-july--019---source-calculation.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:44:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762802",
-   "title": "Saudi civil defence issues emergency alert for Taif: state TV",
-   "link": "https://www.financialjuice.com/News/9762802/Saudi-civil-defence-issues-emergency-alert-for-Taif-state-TV.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:44:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762801",
-   "title": "Saudi Arabian Civil Defence issues emergency alert for Yanbu on social media platform X",
-   "link": "https://www.financialjuice.com/News/9762801/Saudi-Arabian-Civil-Defence-issues-emergency-alert-for-Yanbu-on-social-media-platform-X.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:42:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762790",
-   "title": "China Aug Beijing new-home prices decline 0.2% m/m (July -0.3%): stats bureau",
-   "link": "https://www.financialjuice.com/News/9762790/China-Aug-Beijing-new-home-prices-decline-02-mm-July--03-stats-bureau.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:30:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762784",
-   "title": "Chinese New House Prices YoY Actual -3.0% (Forecast -, Previous -3.2%)",
-   "link": "https://www.financialjuice.com/News/9762784/Chinese-New-House-Prices-YoY-Actual--30-Forecast---Previous--32.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:30:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762789",
-   "title": "China Aug new home prices drop 3.0% y/y, July down 3.2% - source calculation",
-   "link": "https://www.financialjuice.com/News/9762789/China-Aug-new-home-prices-drop-30-yy-July-down-32---source-calculation.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:30:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762788",
-   "title": "China August Shenzhen new home prices fall 2.3% y/y (July -2.9%) : stats bureau",
-   "link": "https://www.financialjuice.com/News/9762788/China-August-Shenzhen-new-home-prices-fall-23-yy-July--29--stats-bureau.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:30:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762787",
-   "title": "China Aug Shanghai new home prices rise 0.4% m/m (July 0.2%): stats bureau",
-   "link": "https://www.financialjuice.com/News/9762787/China-Aug-Shanghai-new-home-prices-rise-04-mm-July-02-stats-bureau.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:30:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762786",
-   "title": "China Aug Guangzhou new home prices up 0.1% m/m (July 0.1%): stats bureau",
-   "link": "https://www.financialjuice.com/News/9762786/China-Aug-Guangzhou-new-home-prices-up-01-mm-July-01-stats-bureau.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:30:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762785",
-   "title": "China Aug Guangzhou new home prices fall 1.9% y/y after July 2.2% decline: stats bureau",
-   "link": "https://www.financialjuice.com/News/9762785/China-Aug-Guangzhou-new-home-prices-fall-19-yy-after-July-22-decline-stats-bureau.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:30:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762782",
-   "title": "China cbank injects 597 bln yuan via overnight reverse repos: statement",
-   "link": "https://www.financialjuice.com/News/9762782/China-cbank-injects-597-bln-yuan-via-overnight-reverse-repos-statement.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:21:56 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762781",
-   "title": "China cbank: 7-day reverse repo volume at zero Tuesday amid primary dealer demand - statement",
-   "link": "https://www.financialjuice.com/News/9762781/China-cbank-7-day-reverse-repo-volume-at-zero-Tuesday-amid-primary-dealer-demand---statement.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:21:47 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762780",
-   "title": "China sets yuan mid-point at strongest level since February 3, 2023",
-   "link": "https://www.financialjuice.com/News/9762780/China-sets-yuan-mid-point-at-strongest-level-since-February-3-2023.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:18:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762752",
-   "title": "Taiwan overnight interbank rate opens at 0.805% versus prior session opening of 0.805%",
-   "link": "https://www.financialjuice.com/News/9762752/Taiwan-overnight-interbank-rate-opens-at-0805-versus-prior-session-opening-of-0805.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 01:00:26 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762731",
-   "title": "China PBOC seen setting yuan midpoint at 6.7051 per dollar: estimate",
-   "link": "https://www.financialjuice.com/News/9762731/China-PBOC-seen-setting-yuan-midpoint-at-67051-per-dollar-estimate.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 00:26:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762718",
-   "title": "Microsoft CEO Satya Nadella urges AI industry to prioritize safety, maintain human control: Business Insider",
-   "link": "https://www.financialjuice.com/News/9762718/Microsoft-CEO-Satya-Nadella-urges-AI-industry-to-prioritize-safety-maintain-human-control-Business-Insider.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 00:07:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762717",
-   "title": "Unisound AI Technology Co releases U2-Flash, next-gen high-density intelligent model",
-   "link": "https://www.financialjuice.com/News/9762717/Unisound-AI-Technology-Co-releases-U2-Flash-next-gen-high-density-intelligent-model.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 00:05:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762716",
-   "title": "S. Korean Imports Revised Actual 22.4% (Forecast -, Previous 22.5%)",
-   "link": "https://www.financialjuice.com/News/9762716/S-Korean-Imports-Revised-Actual-224-Forecast---Previous-225.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 00:03:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762715",
-   "title": "S. Korean Trade Balance Revised Actual 34.79B (Forecast -, Previous 34.75B)",
-   "link": "https://www.financialjuice.com/News/9762715/S-Korean-Trade-Balance-Revised-Actual-3479B-Forecast---Previous-3475B.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 00:03:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762714",
-   "title": "S. Korean Exports Revised Actual 68.7% (Forecast -, Previous 68.7%)",
-   "link": "https://www.financialjuice.com/News/9762714/S-Korean-Exports-Revised-Actual-687-Forecast---Previous-687.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 00:03:42 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762707",
-   "title": "CanSemi Technology Inc plans to sell 512.64 million shares in Shenzhen listing",
-   "link": "https://www.financialjuice.com/News/9762707/CanSemi-Technology-Inc-plans-to-sell-51264-million-shares-in-Shenzhen-listing.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 23:49:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762696",
-   "title": "U.S. Supreme Court refuses Trump administration request to enforce postal service rule limiting mail-in voting",
-   "link": "https://www.financialjuice.com/News/9762696/US-Supreme-Court-refuses-Trump-administration-request-to-enforce-postal-service-rule-limiting-mail-in-voting.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 23:29:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762672",
-   "title": "Saudi-led coalition in Yemen: 13 civilians hurt in Houthis attacks on Saudi cities of Khamis Mushait, Abha and Taif on Monday",
-   "link": "https://www.financialjuice.com/News/9762672/Saudi-led-coalition-in-Yemen-13-civilians-hurt-in-Houthis-attacks-on-Saudi-cities-of-Khamis-Mushait-Abha-and-Taif-on-Monday.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 22:54:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762660",
-   "title": "NZ s/adj electronic card retail sales fall 0.9% in August versus prior month",
-   "link": "https://www.financialjuice.com/News/9762660/NZ-sadj-electronic-card-retail-sales-fall-09-in-August-versus-prior-month.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 22:45:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762659",
-   "title": "NZ actual electronic card retail sales up 0.2% in August from year earlier",
-   "link": "https://www.financialjuice.com/News/9762659/NZ-actual-electronic-card-retail-sales-up-02-in-August-from-year-earlier.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 22:45:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762658",
-   "title": "Google allows all engineers to access Anthropic's Claude - Business Insider",
-   "link": "https://www.financialjuice.com/News/9762658/Google-allows-all-engineers-to-access-Anthropics-Claude---Business-Insider.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 22:40:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762644",
-   "title": "Colombia congress endorses 2027 budget of 634.9 trillion pesos",
-   "link": "https://www.financialjuice.com/News/9762644/Colombia-congress-endorses-2027-budget-of-6349-trillion-pesos.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 22:26:43 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762630",
-   "title": "Saudi civil defence: danger has passed in Khamis Mushait and Abha - state TV",
-   "link": "https://www.financialjuice.com/News/9762630/Saudi-civil-defence-danger-has-passed-in-Khamis-Mushait-and-Abha---state-TV.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 22:07:55 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762629",
-   "title": "Saudi civil defense issues emergency alert for Khamis Mushait and Abha: state TV",
-   "link": "https://www.financialjuice.com/News/9762629/Saudi-civil-defense-issues-emergency-alert-for-Khamis-Mushait-and-Abha-state-TV.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 22:04:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762604",
-   "title": "Nato military fighter shoots down drone in Lithuanian airspace: national crisis management centre",
-   "link": "https://www.financialjuice.com/News/9762604/Nato-military-fighter-shoots-down-drone-in-Lithuanian-airspace-national-crisis-management-centre.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 21:32:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762564",
-   "title": "NATO military jets scrambled in Lithuania over possible drone near Vilnius: national crisis management centre",
-   "link": "https://www.financialjuice.com/News/9762564/NATO-military-jets-scrambled-in-Lithuania-over-possible-drone-near-Vilnius-national-crisis-management-centre.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 21:13:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762563",
-   "title": "World Bank's Banga: wants Senegal to undergo common framework debt restructuring faster than previous cases",
-   "link": "https://www.financialjuice.com/News/9762563/World-Banks-Banga-wants-Senegal-to-undergo-common-framework-debt-restructuring-faster-than-previous-cases.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 21:12:31 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762562",
-   "title": "S. Korea August export prices in won terms rise 42.4% y/y vs 48.9% in July: central bank",
-   "link": "https://www.financialjuice.com/News/9762562/S-Korea-August-export-prices-in-won-terms-rise-424-yy-vs-489-in-July-central-bank.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 21:12:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762561",
-   "title": "World Bank president banga: to meet Senegalese president in Washington on Monday",
-   "link": "https://www.financialjuice.com/News/9762561/World-Bank-president-banga-to-meet-Senegalese-president-in-Washington-on-Monday.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 21:12:07 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762532",
-   "title": "S. Korean Import Price YoY Actual 15.6% (Forecast -, Previous 18.7%)",
-   "link": "https://www.financialjuice.com/News/9762532/S-Korean-Import-Price-YoY-Actual-156-Forecast---Previous-187.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 21:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762531",
-   "title": "S. Korean Export Price YoY Actual 42.4% (Forecast -, Previous 49.1%)",
-   "link": "https://www.financialjuice.com/News/9762531/S-Korean-Export-Price-YoY-Actual-424-Forecast---Previous-491.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 21:00:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762530",
-   "title": "Trump called Nvidia's CEO Huang on Monday, and wanted to discuss AI - NYT. $NVDA",
-   "link": "https://www.financialjuice.com/News/9762530/Trump-called-Nvidias-CEO-Huang-on-Monday-and-wanted-to-discuss-AI---NYT-NVDA.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 20:51:37 GMT",
-   "desc": "Trump called Nvidia CEO Jensen Huang while Huang was speaking at a conference in Los Angeles, using the conversation to criticize growing calls for tighter AI regulation and efforts to slow the technology’s development. Trump’s intervention highlights the administration’s preference for keeping AI development moving quickly rather than imposing restrictions based on safety concerns, reinforcing the political support behind continued investment in the sector."
-  },
-  {
-   "id": "9762511",
-   "title": "Two Iranian fishing boats were hit by drones in Southern Iran, several fishermen are missing - State Broadcaster IRIB.",
-   "link": "https://www.financialjuice.com/News/9762511/Two-Iranian-fishing-boats-were-hit-by-drones-in-Southern-Iran-several-fishermen-are-missing---State-Broadcaster-IRIB.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 20:17:29 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762489",
-   "title": "OpenAI's top lobbyist is meeting with lawmakers today - Politico.",
-   "link": "https://www.financialjuice.com/News/9762489/OpenAIs-top-lobbyist-is-meeting-with-lawmakers-today---Politico.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:58:28 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762488",
-   "title": "MOC Imbalance",
-   "link": "https://www.financialjuice.com/News/9762488/MOC-Imbalance.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:50:30 GMT",
-   "desc": "S&amp;P 500: -167 mln Nasdaq 100: +120 mln Dow 30: -96 mln Mag 7: +365 mln"
-  },
-  {
-   "id": "9762482",
-   "title": "Houthis Spokesman: Yemeni Armed Forces successfully intercepted two Saudi Arabian fighter jets - IRIB.",
-   "link": "https://www.financialjuice.com/News/9762482/Houthis-Spokesman-Yemeni-Armed-Forces-successfully-intercepted-two-Saudi-Arabian-fighter-jets---IRIB.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:41:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762464",
-   "title": "Tuesday FX Option Expiries",
-   "link": "https://www.financialjuice.com/News/9762464/Tuesday-FX-Option-Expiries.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:26:19 GMT",
-   "desc": "EUR/USD: 1.1550 (EU1.69b), 1.1600 (EU1.13b), 1.2000 (EU1.1b) USD/JPY: 152.00 ($877.7m), 165.00 ($854m), 163.00 ($703.7m) AUD/USD: 0.7175 (AUD904.3m), 0.7045 (AUD706.5m), 0.7260 (AUD615.7m) USD/CAD: 1.4000 ($3.05b), 1.3800 ($599.4m), 1.3500 ($560m) EUR/GBP: 0.8550 (EU574.2m), 0.8650 (EU554m), 0.8670 (EU331m) USD/BRL: 5.0000 ($450m), 5.4650 ($335.6m), 5.1000 ($300.2m) USD/MXN: 16.75 ($400m), 16.90 ($307m) USD/KRW: 1355.00 ($399.6m), 1325.00 ($350m), 1420.00 ($325.5m)"
-  },
-  {
-   "id": "9762438",
-   "title": "Trump met with OpenAI’s Altman at the GOP Convention - MS Now.",
-   "link": "https://www.financialjuice.com/News/9762438/Trump-met-with-OpenAIs-Altman-at-the-GOP-Convention---MS-Now.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:15:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762437",
-   "title": "Iran's President Pezeshkian: Countries in the region can create security and a dynamic economy through cooperation.",
-   "link": "https://www.financialjuice.com/News/9762437/Irans-President-Pezeshkian-Countries-in-the-region-can-create-security-and-a-dynamic-economy-through-cooperation.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:11:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762436",
-   "title": "Iran's President Pezeshkian: We have no intention of going to war with Saudi Arabia.",
-   "link": "https://www.financialjuice.com/News/9762436/Irans-President-Pezeshkian-We-have-no-intention-of-going-to-war-with-Saudi-Arabia.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:11:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9762435",
-   "title": "Iran's President Pezeshkian: Our demands are the same as our previous demands.",
-   "link": "https://www.financialjuice.com/News/9762435/Irans-President-Pezeshkian-Our-demands-are-the-same-as-our-previous-demands.aspx?xy=rss",
-   "pubDate": "Mon, 14 Sep 2026 19:08:55 GMT",
    "desc": ""
   }
  ]
