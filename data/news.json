@@ -1,7 +1,231 @@
 {
- "updated_at": "2026-12-29T10:45:16.731541+00:00",
+ "updated_at": "2026-12-29T18:18:27.922586+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9910739",
+   "title": "US 7-Year Note Auction",
+   "link": "https://www.financialjuice.com/News/9910739/US-7-Year-Note-Auction.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 18:02:33 GMT",
+   "desc": "High yield 4.985%, 1.5bp tail (WI 4.970%) Bid-to-cover 2.30 Sells $44B Awarded at high 88.76% Primary dealers 15.46% Direct 34.01% Indirect 50.53%"
+  },
+  {
+   "id": "9910738",
+   "title": "US 7-Year Bid-to-Cover Actual 2.3 (Forecast -, Previous 2.430)",
+   "link": "https://www.financialjuice.com/News/9910738/US-7-Year-Bid-to-Cover-Actual-23-Forecast---Previous-2430.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 18:01:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910737",
+   "title": "US 7-Year High Yield Actual 4.985% (Forecast -, Previous 4.708%)",
+   "link": "https://www.financialjuice.com/News/9910737/US-7-Year-High-Yield-Actual-4985-Forecast---Previous-4708.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 18:01:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910735",
+   "title": "Treasury WI 7y yield 4.970% before the $44 billion auction",
+   "link": "https://www.financialjuice.com/News/9910735/Treasury-WI-7y-yield-4970-before-the-44-billion-auction.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 18:00:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910734",
+   "title": "Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka - Nikkei.",
+   "link": "https://www.financialjuice.com/News/9910734/Unless-China-approves-the-appointment-of-consul-general-in-Chongqing-no-approval-for-successor-to-consul-general-in-Osaka---Nikkei.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 17:55:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910733",
+   "title": "China submitted application to appoint successor to Xue Jian, Japan withholding approval - Nikkei citing multiple sources close to Japan Govt",
+   "link": "https://www.financialjuice.com/News/9910733/China-submitted-application-to-appoint-successor-to-Xue-Jian-Japan-withholding-approval---Nikkei-citing-multiple-sources-close-to-Japan-Govt.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 17:54:06 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910729",
+   "title": "Fed bids for 7-Year notes total $4.3 bln",
+   "link": "https://www.financialjuice.com/News/9910729/Fed-bids-for-7-Year-notes-total-43-bln.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 17:45:32 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910698",
+   "title": "Nvidia chip customers increasingly willing to discuss Google and Advanced Micro Devices as alternatives - Source. $NVDA $AMD $GOOGL",
+   "link": "https://www.financialjuice.com/News/9910698/Nvidia-chip-customers-increasingly-willing-to-discuss-Google-and-Advanced-Micro-Devices-as-alternatives---Source-NVDA-AMD-GOOGL.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 17:01:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910697",
+   "title": "Alphabet's Google expects to match Nvidia chip production volumes in 2027 - Sources. $GOOGL $NVDA",
+   "link": "https://www.financialjuice.com/News/9910697/Alphabets-Google-expects-to-match-Nvidia-chip-production-volumes-in-2027---Sources-GOOGL-NVDA.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 17:01:09 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910649",
+   "title": "US to sell $90 bln 4-Week bills on December 31, to settle on January 5.",
+   "link": "https://www.financialjuice.com/News/9910649/US-to-sell-90-bln-4-Week-bills-on-December-31-to-settle-on-January-5.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 16:00:43 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910648",
+   "title": "Trump is still weighing combat ops in Iran in the next few weeks - Axios.",
+   "link": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 15:54:16 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910647",
+   "title": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
+   "link": "https://www.financialjuice.com/News/9910647/US-VP-Vance-and-Israels-Alon-to-discuss-way-forward-in-Iran-war---Axios.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 15:52:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910644",
+   "title": "Vance to meet Israeli National Security Adviser on Tuesday - Axios.",
+   "link": "https://www.financialjuice.com/News/9910644/Vance-to-meet-Israeli-National-Security-Adviser-on-Tuesday---Axios.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 15:51:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910628",
+   "title": "Rep. Pallone: Dario Amodei, Pichai, Zuckerberg to testify Feb 9. Musk and Altman to also testify.",
+   "link": "https://www.financialjuice.com/News/9910628/Rep-Pallone-Dario-Amodei-Pichai-Zuckerberg-to-testify-Feb-9-Musk-and-Altman-to-also-testify.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 15:36:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910605",
+   "title": "Crypto Fear and Greed Index: 12/100 = Extreme Fear",
+   "link": "https://www.financialjuice.com/News/9910605/Crypto-Fear-and-Greed-Index-12100--Extreme-Fear.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 15:18:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910604",
+   "title": "Fear and Greed Index: 52/100 = Neutral",
+   "link": "https://www.financialjuice.com/News/9910604/Fear-and-Greed-Index-52100--Neutral.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 15:18:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910587",
+   "title": "Italy drops planned EU AI data center bid on demand concerns.",
+   "link": "https://www.financialjuice.com/News/9910587/Italy-drops-planned-EU-AI-data-center-bid-on-demand-concerns.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 15:06:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910541",
+   "title": "MOO Imbalance",
+   "link": "https://www.financialjuice.com/News/9910541/MOO-Imbalance.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 14:30:35 GMT",
+   "desc": "S&amp;P 500: -23 mln Nasdaq 100: -13 mln Dow 30: +16 mln Mag 7: +9 mln"
+  },
+  {
+   "id": "9910520",
+   "title": "Google: On December 24th and 25th, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models $GOOGL",
+   "link": "https://www.financialjuice.com/News/9910520/Google-On-December-24th-and-25th-2026-Google-experienced-a-cyber-intrusion-into-a-standalone-cloud-testing-environment-hosting-Gemini-models-GOOGL.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 14:14:44 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910519",
+   "title": "Google: Unauthorized exfiltration from a testing environment. Security teams saw cyber intrusion Dec. 24th and 25th $GOOGL",
+   "link": "https://www.financialjuice.com/News/9910519/Google-Unauthorized-exfiltration-from-a-testing-environment-Security-teams-saw-cyber-intrusion-Dec-24th-and-25th-GOOGL.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 14:14:09 GMT",
+   "desc": "No customer or training data accessed."
+  },
+  {
+   "id": "9910516",
+   "title": "Russia's Finance Ministry mulls adjusting fuel subsidy mechanism - TASS",
+   "link": "https://www.financialjuice.com/News/9910516/Russias-Finance-Ministry-mulls-adjusting-fuel-subsidy-mechanism---TASS.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 14:05:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910508",
+   "title": "US House Price Index YoY Actual 1.5% (Forecast -, Previous 2.5%)",
+   "link": "https://www.financialjuice.com/News/9910508/US-House-Price-Index-YoY-Actual-15-Forecast---Previous-25.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 14:00:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910506",
+   "title": "US CaseShiller 20 YoY Actual 2.45% (Forecast 2.4%, Previous 2.6%)",
+   "link": "https://www.financialjuice.com/News/9910506/US-CaseShiller-20-YoY-Actual-245-Forecast-24-Previous-26.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 14:00:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910505",
+   "title": "US House Price Index MoM Actual -0.6% (Forecast 0.1%, Previous 0.0%)",
+   "link": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 14:00:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910504",
+   "title": "Effective Fed Funds Rate 4.14% Dec. 28 vs 4.14% Dec. 24.",
+   "link": "https://www.financialjuice.com/News/9910504/Effective-Fed-Funds-Rate-414-Dec-28-vs-414-Dec-24.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 13:59:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910503",
+   "title": "US extends ban on American flights over Cuba until 7pm GMT - AFP",
+   "link": "https://www.financialjuice.com/News/9910503/US-extends-ban-on-American-flights-over-Cuba-until-7pm-GMT---AFP.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 13:56:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910502",
+   "title": "US Redbook YoY Actual 12.1% (Forecast , Previous 11.6%)",
+   "link": "https://www.financialjuice.com/News/9910502/US-Redbook-YoY-Actual-121-Forecast--Previous-116.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 13:55:38 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910501",
+   "title": "US Sentiment: Thin Volume & Light Calendar, But Plenty of Risk - FJElite",
+   "link": "https://www.financialjuice.com/News/9910501/US-Sentiment-Thin-Volume--Light-Calendar-But-Plenty-of-Risk---FJElite.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 13:53:41 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910450",
+   "title": "Secured overnight financing rate 4.22% December 28th vs 4.22% December 24th",
+   "link": "https://www.financialjuice.com/News/9910450/Secured-overnight-financing-rate-422-December-28th-vs-422-December-24th.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 13:00:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910448",
+   "title": "UKMTO gets report of incident in Hormuz on December 28th",
+   "link": "https://www.financialjuice.com/News/9910448/UKMTO-gets-report-of-incident-in-Hormuz-on-December-28th.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 12:58:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910391",
+   "title": "UKMTO received a report of an incident 42 nm south of Al Faw, Iraq. No damage, casualties or environmental impact reported",
+   "link": "https://www.financialjuice.com/News/9910391/UKMTO-received-a-report-of-an-incident-42-nm-south-of-Al-Faw-Iraq-No-damage-casualties-or-environmental-impact-reported.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 11:50:20 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9910329",
+   "title": "China to improve approaches on consumer goods trade-in",
+   "link": "https://www.financialjuice.com/News/9910329/China-to-improve-approaches-on-consumer-goods-trade-in.aspx?xy=rss",
+   "pubDate": "Tue, 29 Dec 2026 10:49:11 GMT",
+   "desc": ""
+  },
   {
    "id": "9910237",
    "title": "Iran's Foreign Minister: Misunderstandings occurred between Tehran and baghdad but Iran's position is clear - State Media.",
@@ -139776,230 +140000,6 @@
    "title": "French PM Lecornu aims to keep govt spending flat in 2027 budget - Echos",
    "link": "https://www.financialjuice.com/News/9763786/French-PM-Lecornu-aims-to-keep-govt-spending-flat-in-2027-budget---Echos.aspx?xy=rss",
    "pubDate": "Tue, 15 Sep 2026 13:26:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763785",
-   "title": "Canada's PM Carney: Two-thirds of all assets will now qualify for machinery, citing manufacturing equipment, software, patents, R&D, fiber, rail, pipelines, and other infrastructure",
-   "link": "https://www.financialjuice.com/News/9763785/Canadas-PM-Carney-Two-thirds-of-all-assets-will-now-qualify-for-machinery-citing-manufacturing-equipment-software-patents-RD-fiber-rail-pipelines-and-other-infrastructure.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:23:53 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763784",
-   "title": "Canada's PM Carney: Canada will allow immediate expensing for most new capital investment.",
-   "link": "https://www.financialjuice.com/News/9763784/Canadas-PM-Carney-Canada-will-allow-immediate-expensing-for-most-new-capital-investment.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:22:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763783",
-   "title": "US Sentiment: Market Gearing Up For Fed Hike, Trump's TruthMania - FJELite",
-   "link": "https://www.financialjuice.com/News/9763783/US-Sentiment-Market-Gearing-Up-For-Fed-Hike-Trumps-TruthMania---FJELite.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:22:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763762",
-   "title": "China and US Discuss Cutting Tariffs on Agriculture and Energy - People familiar with the matter.",
-   "link": "https://www.financialjuice.com/News/9763762/China-and-US-Discuss-Cutting-Tariffs-on-Agriculture-and-Energy---People-familiar-with-the-matter.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:14:05 GMT",
-   "desc": "The US and China are discussing slashing tariffs on certain goods, including on American energy and agricultural shipments - a potential sign the leaders’ summit next week will lead to an extension of the one-year trade truce. The meetings between the two sides are also likely to result in an agreement to lower duties on Chinese inputs for manufacturers, according to people familiar with the matter. The moves are expected to be carried out under an earlier plan for reciprocal tariff cuts on roughly $30 billion in trade."
-  },
-  {
-   "id": "9763761",
-   "title": "Fitch Ratings: Weaker AI pricing power undermines capex sustainability.",
-   "link": "https://www.financialjuice.com/News/9763761/Fitch-Ratings-Weaker-AI-pricing-power-undermines-capex-sustainability.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:10:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763760",
-   "title": "Micron sees 512GB RDIMMs in volume production in 2H 2027.",
-   "link": "https://www.financialjuice.com/News/9763760/Micron-sees-512GB-RDIMMs-in-volume-production-in-2H-2027.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:03:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763759",
-   "title": "Canada extends immediate tax write-offs to range of investments.",
-   "link": "https://www.financialjuice.com/News/9763759/Canada-extends-immediate-tax-write-offs-to-range-of-investments.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:02:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763744",
-   "title": "ECB: Forex reserves fell €100 mln to €350.0 bln",
-   "link": "https://www.financialjuice.com/News/9763744/ECB-Forex-reserves-fell-100-mln-to-3500-bln.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:01:08 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763742",
-   "title": "US destroyed two Iranian small boats Monday - Axios.",
-   "link": "https://www.financialjuice.com/News/9763742/US-destroyed-two-Iranian-small-boats-Monday---Axios.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:00:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763741",
-   "title": "ECB settled €216.3 bln corporate bond purchases",
-   "link": "https://www.financialjuice.com/News/9763741/ECB-settled-2163-bln-corporate-bond-purchases.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:00:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763740",
-   "title": "ECB settled €1,667.2 bln public-sector bond purchases.",
-   "link": "https://www.financialjuice.com/News/9763740/ECB-settled-16672-bln-public-sector-bond-purchases.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:00:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763731",
-   "title": "ECB bond holdings under PEPP €1.28 tln as of last week.",
-   "link": "https://www.financialjuice.com/News/9763731/ECB-bond-holdings-under-PEPP-128-tln-as-of-last-week.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 13:00:23 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763727",
-   "title": "Effective Fed funds rate 3.63% September 14th vs 3.63% September 11th",
-   "link": "https://www.financialjuice.com/News/9763727/Effective-Fed-funds-rate-363-September-14th-vs-363-September-11th.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:59:51 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763726",
-   "title": "Oman Foreign Minister, US Secretary of State discuss regional developments in phone call - Oman News Agency.",
-   "link": "https://www.financialjuice.com/News/9763726/Oman-Foreign-Minister-US-Secretary-of-State-discuss-regional-developments-in-phone-call---Oman-News-Agency.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:53:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763725",
-   "title": "Diplomatic sources confirm: Israel is assisting Saudi Arabia with intelligence gathering against the Houthis - Israel's Hayom News",
-   "link": "https://www.financialjuice.com/News/9763725/Diplomatic-sources-confirm-Israel-is-assisting-Saudi-Arabia-with-intelligence-gathering-against-the-Houthis---Israels-Hayom-News.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:53:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763710",
-   "title": "German Finance Minister Klingbeil on gasoline prices: We must now reduce the burden and find alternative funding.",
-   "link": "https://www.financialjuice.com/News/9763710/German-Finance-Minister-Klingbeil-on-gasoline-prices-We-must-now-reduce-the-burden-and-find-alternative-funding.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:45:39 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763681",
-   "title": "Canadian Wholesale Sales MoM Actual 0.3% (Forecast -0.5%, Previous 2.8%)",
-   "link": "https://www.financialjuice.com/News/9763681/Canadian-Wholesale-Sales-MoM-Actual-03-Forecast--05-Previous-28.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:30:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763680",
-   "title": "NY Fed Manufacturing Actual 7.6 (Forecast 15, Previous 20.60)",
-   "link": "https://www.financialjuice.com/News/9763680/NY-Fed-Manufacturing-Actual-76-Forecast-15-Previous-2060.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:30:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763679",
-   "title": "ADNOC has agreed to buy 72 million of barrels of discounted Iraqi crude in tenders for August through September - Iraq Energy Source",
-   "link": "https://www.financialjuice.com/News/9763679/ADNOC-has-agreed-to-buy-72-million-of-barrels-of-discounted-Iraqi-crude-in-tenders-for-August-through-September---Iraq-Energy-Source.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:28:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763678",
-   "title": "UAE's Adnoc buys millions of barrels of discounted Iraqi crude in tenders for August through September - Iraqi Energy Sources",
-   "link": "https://www.financialjuice.com/News/9763678/UAEs-Adnoc-buys-millions-of-barrels-of-discounted-Iraqi-crude-in-tenders-for-August-through-September---Iraqi-Energy-Sources.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:28:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763677",
-   "title": "Salesforce and Google Cloud expand enterprise AI pact $GOOGL",
-   "link": "https://www.financialjuice.com/News/9763677/Salesforce-and-Google-Cloud-expand-enterprise-AI-pact-GOOGL.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:21:58 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763676",
-   "title": "Wells Fargo's Santomassimo: Activity level in US economy staying strong.",
-   "link": "https://www.financialjuice.com/News/9763676/Wells-Fargos-Santomassimo-Activity-level-in-US-economy-staying-strong.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:19:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763675",
-   "title": "Wells Fargo’s Santomassimo: Not seeing changes in delinquency trends",
-   "link": "https://www.financialjuice.com/News/9763675/Wells-Fargos-Santomassimo-Not-seeing-changes-in-delinquency-trends.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:19:11 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763655",
-   "title": "US ADP Wkly Employment Change Actual 16.25k (Forecast -, Previous 12,000.0)",
-   "link": "https://www.financialjuice.com/News/9763655/US-ADP-Wkly-Employment-Change-Actual-1625k-Forecast---Previous-120000.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:15:00 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763654",
-   "title": "WH Sr. Adviser Hassett: Trump and I respect whatever warsh does tomorrow.",
-   "link": "https://www.financialjuice.com/News/9763654/WH-Sr-Adviser-Hassett-Trump-and-I-respect-whatever-warsh-does-tomorrow.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:14:13 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763650",
-   "title": "Bytedance LH revenue rises 30% YoY to $120b - Information",
-   "link": "https://www.financialjuice.com/News/9763650/Bytedance-LH-revenue-rises-30-YoY-to-120b---Information.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:04:06 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763649",
-   "title": "Bytedance’s first-half profit drops to $20 billion. weighed down by AI spending - The Information",
-   "link": "https://www.financialjuice.com/News/9763649/Bytedances-first-half-profit-drops-to-20-billion-weighed-down-by-AI-spending---The-Information.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 12:02:40 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763624",
-   "title": "Secured overnight financing rate 3.62% Sept. 14th vs 3.62% Sept. 11th",
-   "link": "https://www.financialjuice.com/News/9763624/Secured-overnight-financing-rate-362-Sept-14th-vs-362-Sept-11th.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 11:59:49 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763621",
-   "title": "UK's PM Starmer's Spokesman Wells: The government takes risks from advanced AI very seriously",
-   "link": "https://www.financialjuice.com/News/9763621/UKs-PM-Starmers-Spokesman-Wells-The-government-takes-risks-from-advanced-AI-very-seriously.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 11:46:01 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763620",
-   "title": "Wells Fargo CEO Scharf: UK Chancellor to set out pension tax details at budget.",
-   "link": "https://www.financialjuice.com/News/9763620/Wells-Fargo-CEO-Scharf-UK-Chancellor-to-set-out-pension-tax-details-at-budget.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 11:45:59 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763608",
-   "title": "German Chancellor Merz on fuel prices: We will react to price gouging; for many, the limit of what is bearable has been reached",
-   "link": "https://www.financialjuice.com/News/9763608/German-Chancellor-Merz-on-fuel-prices-We-will-react-to-price-gouging-for-many-the-limit-of-what-is-bearable-has-been-reached.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 11:40:35 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763601",
-   "title": "Azerbaijan's oil exports fall 8% to 14.7m tons in January-August",
-   "link": "https://www.financialjuice.com/News/9763601/Azerbaijans-oil-exports-fall-8-to-147m-tons-in-January-August.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 11:33:18 GMT",
    "desc": ""
   }
  ]
