@@ -1,7 +1,238 @@
 {
- "updated_at": "2026-12-30T03:45:29.447498+00:00",
+ "updated_at": "2026-12-30T11:18:13.311334+00:00",
  "count": 20000,
  "items": [
+  {
+   "id": "9911612",
+   "title": "ECB's Kocher: Markets are now somewhat calmer on French bonds",
+   "link": "https://www.financialjuice.com/News/9911612/ECBs-Kocher-Markets-are-now-somewhat-calmer-on-French-bonds.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 11:17:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911602",
+   "title": "ECB's Kocher: Over the longer term, the French government's deficit needs to be reduced - ORF Radio",
+   "link": "https://www.financialjuice.com/News/9911602/ECBs-Kocher-Over-the-longer-term-the-French-governments-deficit-needs-to-be-reduced---ORF-Radio.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 11:16:53 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911566",
+   "title": "ECB: 174 million euros borrowed through overnight loan facility, 1.85 trillion Euros deposited",
+   "link": "https://www.financialjuice.com/News/9911566/ECB-174-million-euros-borrowed-through-overnight-loan-facility-185-trillion-Euros-deposited.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 10:25:28 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911564",
+   "title": "ECB: banks took €174 million at marginal rate",
+   "link": "https://www.financialjuice.com/News/9911564/ECB-banks-took-174-million-at-marginal-rate.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 10:25:14 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911534",
+   "title": "Japan's currency intervention amounted to 0 Yen from November 27th to December 28th - MoF",
+   "link": "https://www.financialjuice.com/News/9911534/Japans-currency-intervention-amounted-to-0-Yen-from-November-27th-to-December-28th---MoF.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 10:00:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911525",
+   "title": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
+   "link": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 09:40:45 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911492",
+   "title": "Eurozone Loans to Households Actual 3% (Forecast -, Previous 3.1%)",
+   "link": "https://www.financialjuice.com/News/9911492/Eurozone-Loans-to-Households-Actual-3-Forecast---Previous-31.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 09:01:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911491",
+   "title": "Eurozone Loans to Non Financial Firms Actual 4.8% (Forecast -, Previous 4.5%)",
+   "link": "https://www.financialjuice.com/News/9911491/Eurozone-Loans-to-Non-Financial-Firms-Actual-48-Forecast---Previous-45.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 09:00:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911490",
+   "title": "Italian Mfg Business Confidence Actual 90.4 (Forecast 91.5, Previous 91.1)",
+   "link": "https://www.financialjuice.com/News/9911490/Italian-Mfg-Business-Confidence-Actual-904-Forecast-915-Previous-911.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 09:00:36 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911489",
+   "title": "Italian Consumer Confidence Actual 89.8 (Forecast 91.8, Previous 91.3)",
+   "link": "https://www.financialjuice.com/News/9911489/Italian-Consumer-Confidence-Actual-898-Forecast-918-Previous-913.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 09:00:35 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911488",
+   "title": "Eurozone Money-M3 Annual Growth Actual 2.9% (Forecast 3.5%, Previous 3.6%)",
+   "link": "https://www.financialjuice.com/News/9911488/Eurozone-Money-M3-Annual-Growth-Actual-29-Forecast-35-Previous-36.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 09:00:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911466",
+   "title": "UKMTO has received a report of an incident 5NM east of Fujairah.",
+   "link": "https://www.financialjuice.com/News/9911466/UKMTO-has-received-a-report-of-an-incident-5NM-east-of-Fujairah.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 08:33:23 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911449",
+   "title": "Currency Strength Chart: Strongest: JPY, CHF, EUR, USD, NZD, GBP, CAD, AUD - Weakest",
+   "link": "https://www.financialjuice.com/News/9911449/%09Currency-Strength-Chart-Strongest-JPY-CHF-EUR-USD-NZD-GBP-CAD-AUD---Weakest.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 08:04:01 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911434",
+   "title": "Swiss KOF Indicator Actual 103.9 (Forecast 105.5, Previous 106.1)",
+   "link": "https://www.financialjuice.com/News/9911434/Swiss-KOF-Indicator-Actual-1039-Forecast-1055-Previous-1061.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 08:00:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911394",
+   "title": "Japan's PM Takaichi: Stock momentum will benefit public via tax revenue.",
+   "link": "https://www.financialjuice.com/News/9911394/Japans-PM-Takaichi-Stock-momentum-will-benefit-public-via-tax-revenue.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:41:24 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911393",
+   "title": "Japan's PM Takaichi: Important to bring out Japanese economy's potential.",
+   "link": "https://www.financialjuice.com/News/9911393/Japans-PM-Takaichi-Important-to-bring-out-Japanese-economys-potential.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:40:05 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911392",
+   "title": "SNB Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911392/SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:32:55 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911390",
+   "title": "RBNZ Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911390/RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:32:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911387",
+   "title": "RBA Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911387/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:32:17 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911386",
+   "title": "BoJ Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911386/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:32:02 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911385",
+   "title": "BoC Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911385/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:31:40 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911384",
+   "title": "BoE Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911384/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:31:18 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911383",
+   "title": "ECB Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911383/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:31:00 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911382",
+   "title": "Fed Interest Rate Probabilities",
+   "link": "https://www.financialjuice.com/News/9911382/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:30:42 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911380",
+   "title": "Commodities Implied Volatility",
+   "link": "https://www.financialjuice.com/News/9911380/Commodities-Implied-Volatility.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:28:56 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911379",
+   "title": "FX Implied Volatility",
+   "link": "https://www.financialjuice.com/News/9911379/FX-Implied-Volatility.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:28:37 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911378",
+   "title": "US Index Futures Implied Volatility",
+   "link": "https://www.financialjuice.com/News/9911378/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:28:19 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911377",
+   "title": "Top S&P 500 Stock Names Implied Volatility",
+   "link": "https://www.financialjuice.com/News/9911377/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:27:57 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911376",
+   "title": "60-Day Correlation Matrix",
+   "link": "https://www.financialjuice.com/News/9911376/60-Day-Correlation-Matrix.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:26:13 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911375",
+   "title": "30-Day Correlation Matrix",
+   "link": "https://www.financialjuice.com/News/9911375/30-Day-Correlation-Matrix.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:25:54 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911348",
+   "title": "Finnish November GDP rises 0.4% year on year: Statistics Finland",
+   "link": "https://www.financialjuice.com/News/9911348/Finnish-November-GDP-rises-04-year-on-year-Statistics-Finland.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:00:22 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911347",
+   "title": "Russia S&P Global December services PMI drops to 47.6 from 49.2 in November",
+   "link": "https://www.financialjuice.com/News/9911347/Russia-SP-Global-December-services-PMI-drops-to-476-from-492-in-November.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 06:00:03 GMT",
+   "desc": ""
+  },
+  {
+   "id": "9911287",
+   "title": "Dollar/yen drops 0.27% to 162.3250",
+   "link": "https://www.financialjuice.com/News/9911287/Dollaryen-drops-027-to-1623250.aspx?xy=rss",
+   "pubDate": "Wed, 30 Dec 2026 04:49:38 GMT",
+   "desc": ""
+  },
   {
    "id": "9911253",
    "title": "UKMTO: crew reported safe, no environmental damage found",
@@ -139770,237 +140001,6 @@
    "link": "https://www.financialjuice.com/News/9764131/IAEA-Spokesperson-Kamalvandi-Iran-will-not-surrender-our-nuclear-program-is-peaceful.aspx?xy=rss",
    "pubDate": "Tue, 15 Sep 2026 17:13:04 GMT",
    "desc": ""
-  },
-  {
-   "id": "9764130",
-   "title": "Germany’s Chancellor Merz cancels trip to New York next week. To remain in Berlin - Govt Officials",
-   "link": "https://www.financialjuice.com/News/9764130/Germanys-Chancellor-Merz-cancels-trip-to-New-York-next-week-To-remain-in-Berlin---Govt-Officials.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:08:12 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764129",
-   "title": "Israel's Chief of Staff met with military commanders from Gulf countries - Israel's N12 News",
-   "link": "https://www.financialjuice.com/News/9764129/Israels-Chief-of-Staff-met-with-military-commanders-from-Gulf-countries---Israels-N12-News.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:07:20 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764128",
-   "title": "US prepares sale of 2,000-pound bombs to Israel - WaPo",
-   "link": "https://www.financialjuice.com/News/9764128/US-prepares-sale-of-2000-pound-bombs-to-Israel---WaPo.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:06:46 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764127",
-   "title": "US 20 Yr Bond Auction",
-   "link": "https://www.financialjuice.com/News/9764127/US-20-Yr-Bond-Auction.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:03:36 GMT",
-   "desc": "High Yield 5.42% (Tail of 2 BPS) Bid-to-Cover&nbsp;2.57 Sells $13 bln Awards 30.14% of bids at high Primary dealers take 16.85% Direct 30.68% Indirect 52.47%"
-  },
-  {
-   "id": "9764126",
-   "title": "US 20-Year Bond Bid-to-Cover Actual 2.570 (Forecast -, Previous 2.530)",
-   "link": "https://www.financialjuice.com/News/9764126/US-20-Year-Bond-Bid-to-Cover-Actual-2570-Forecast---Previous-2530.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:02:14 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764125",
-   "title": "US 20-Year Bond High Yield Actual 5.42% (Forecast -, Previous 5.204%)",
-   "link": "https://www.financialjuice.com/News/9764125/US-20-Year-Bond-High-Yield-Actual-542-Forecast---Previous-5204.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:02:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764111",
-   "title": "US Treasury Secretary Bessent hearing at House Financial Services panel concludes.",
-   "link": "https://www.financialjuice.com/News/9764111/US-Treasury-Secretary-Bessent-hearing-at-House-Financial-Services-panel-concludes.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:00:34 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764106",
-   "title": "Treasury WI 20 Yr yield 5.400% before $13 billion auction",
-   "link": "https://www.financialjuice.com/News/9764106/Treasury-WI-20-Yr-yield-5400-before-13-billion-auction.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 17:00:16 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764091",
-   "title": "French Central Bank forecasts 2026 HICP inflation at 2.3% (vs 2.5% in June), sees 1.9% in 2027 (vs 1.7%) and 1.6% in 2028 (vs 1.7%).",
-   "link": "https://www.financialjuice.com/News/9764091/French-Central-Bank-forecasts-2026-HICP-inflation-at-23-vs-25-in-June-sees-19-in-2027-vs-17-and-16-in-2028-vs-17.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:39:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764075",
-   "title": "US and Israeli and Arab military chiefs held secret meeting on Iran - Axios",
-   "link": "https://www.financialjuice.com/News/9764075/US-and-Israeli-and-Arab-military-chiefs-held-secret-meeting-on-Iran---Axios.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:24:24 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764074",
-   "title": "Bank of France trims 2026 GDP forecast, sees pickup next year.",
-   "link": "https://www.financialjuice.com/News/9764074/Bank-of-France-trims-2026-GDP-forecast-sees-pickup-next-year.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:22:36 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764073",
-   "title": "Bank of France survey indicates 3Q GDP to rise 0.1%",
-   "link": "https://www.financialjuice.com/News/9764073/Bank-of-France-survey-indicates-3Q-GDP-to-rise-01.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:22:27 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764072",
-   "title": "Bank of France sees economy expanding 0.4% in 2026",
-   "link": "https://www.financialjuice.com/News/9764072/Bank-of-France-sees-economy-expanding-04-in-2026.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:22:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764071",
-   "title": "FOMC Past Market Reactions & Deviations - FJElite",
-   "link": "https://www.financialjuice.com/News/9764071/FOMC-Past-Market-Reactions--Deviations---FJElite.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:22:03 GMT",
-   "desc": "Fed Rate Statement Fed vote in favor of policy was 9-3, with Fed&#39;s Hammack, Kashkari and Logan dissenting in favor of a 25 BPS increase. Inflation remains elevated relative to the 2% goal, in part reflecting supply shocks in certain sectors, including energy. Sentiment Fed swaps no longer fully price in a September rate hike Warsh Press Conference Warsh: inflation cannot be cured in 9 weeks. We got some encouraging inflation data, and we will be watching over the period ahead. Don&#39;t want to leave the impression we are breathlessly waiting for incoming data."
-  },
-  {
-   "id": "9764070",
-   "title": "FOMC Cribsheet - FJElite",
-   "link": "https://www.financialjuice.com/News/9764070/FOMC-Cribsheet---FJElite.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:18:19 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764036",
-   "title": "US Treasury Secretary Bessent: The need to address deficit is one factor affecting 10-year treasury bond yield",
-   "link": "https://www.financialjuice.com/News/9764036/US-Treasury-Secretary-Bessent-The-need-to-address-deficit-is-one-factor-affecting-10-year-treasury-bond-yield.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 16:01:04 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764035",
-   "title": "US Treasury Secretary Bessent: We do not set equilibrium price for yield levels.",
-   "link": "https://www.financialjuice.com/News/9764035/US-Treasury-Secretary-Bessent-We-do-not-set-equilibrium-price-for-yield-levels.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:58:41 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764034",
-   "title": "US Energy Secretary Wright's interview on CNBC ends",
-   "link": "https://www.financialjuice.com/News/9764034/US-Energy-Secretary-Wrights-interview-on-CNBC-ends.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:54:30 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764033",
-   "title": "US Treasury Secretary Bessent: For a nominal amount, US Treasury was able to signal support for Japanese policies",
-   "link": "https://www.financialjuice.com/News/9764033/US-Treasury-Secretary-Bessent-For-a-nominal-amount-US-Treasury-was-able-to-signal-support-for-Japanese-policies.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:52:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764032",
-   "title": "US Energy Secretary Wright: I think pipeline opening will be measured in days.",
-   "link": "https://www.financialjuice.com/News/9764032/US-Energy-Secretary-Wright-I-think-pipeline-opening-will-be-measured-in-days.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:51:18 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764031",
-   "title": "US Energy Secretary Wright on Saudis and oil: I think will see pipeline running again very soon - CNBC Interview",
-   "link": "https://www.financialjuice.com/News/9764031/US-Energy-Secretary-Wright-on-Saudis-and-oil-I-think-will-see-pipeline-running-again-very-soon---CNBC-Interview.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:50:57 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764030",
-   "title": "US Treasury Secretary Bessent: US made tens of mlns of dollars on yen intervention.",
-   "link": "https://www.financialjuice.com/News/9764030/US-Treasury-Secretary-Bessent-US-made-tens-of-mlns-of-dollars-on-yen-intervention.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:50:03 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764029",
-   "title": "US Treasury's Bessent: Stronger yen is better for US exporters.",
-   "link": "https://www.financialjuice.com/News/9764029/US-Treasurys-Bessent-Stronger-yen-is-better-for-US-exporters.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:49:50 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764025",
-   "title": "US Treasury Secretary Bessent: US used nominal amount for yen intervention.",
-   "link": "https://www.financialjuice.com/News/9764025/US-Treasury-Secretary-Bessent-US-used-nominal-amount-for-yen-intervention.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:49:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764024",
-   "title": "US Treasury Secretary Bessent: We had been in constant dialog on Japan interventions.",
-   "link": "https://www.financialjuice.com/News/9764024/US-Treasury-Secretary-Bessent-We-had-been-in-constant-dialog-on-Japan-interventions.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:49:15 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764013",
-   "title": "Bessent signals work in process on offsets for $5,000 checks",
-   "link": "https://www.financialjuice.com/News/9764013/Bessent-signals-work-in-process-on-offsets-for-5000-checks.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:43:10 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764012",
-   "title": "US Treasury Secretary Bessent: We've had two of the most successful Treasury auctions in 20 Yrs, recently",
-   "link": "https://www.financialjuice.com/News/9764012/US-Treasury-Secretary-Bessent-Weve-had-two-of-the-most-successful-Treasury-auctions-in-20-Yrs-recently.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:34:52 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9764011",
-   "title": "US Treasury Secretary Bessent: Treasury's bond buyback intervention was successful.",
-   "link": "https://www.financialjuice.com/News/9764011/US-Treasury-Secretary-Bessent-Treasurys-bond-buyback-intervention-was-successful.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:34:32 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763986",
-   "title": "US Treasury Secretary Bessent: There are ways to do $5,000 checks without affecting deficit.",
-   "link": "https://www.financialjuice.com/News/9763986/US-Treasury-Secretary-Bessent-There-are-ways-to-do-5000-checks-without-affecting-deficit.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:22:25 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763985",
-   "title": "US Treasury Secretary Bessent: Examining $5,000 check proposal at Treasury",
-   "link": "https://www.financialjuice.com/News/9763985/US-Treasury-Secretary-Bessent-Examining-5000-check-proposal-at-Treasury.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:21:05 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763984",
-   "title": "US Treasury Secretary Bessent: Stablecoins will boost demand for US dollar assets.",
-   "link": "https://www.financialjuice.com/News/9763984/US-Treasury-Secretary-Bessent-Stablecoins-will-boost-demand-for-US-dollar-assets.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:18:09 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763972",
-   "title": "US Treasury Secretary Bessent: Iran officials say their economy is in dire straits.",
-   "link": "https://www.financialjuice.com/News/9763972/US-Treasury-Secretary-Bessent-Iran-officials-say-their-economy-is-in-dire-straits.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:04:48 GMT",
-   "desc": ""
-  },
-  {
-   "id": "9763970",
-   "title": "Meta Launches Meta One Subscription Plans Globally $META",
-   "link": "https://www.financialjuice.com/News/9763970/Meta-Launches-Meta-One-Subscription-Plans-Globally-META.aspx?xy=rss",
-   "pubDate": "Tue, 15 Sep 2026 15:01:40 GMT",
-   "desc": "Meta: Meta One plans now available globally Meta One pricing starts at $2.99 per month for single products, $7.99 per month for individual bundles and $14.99 per month for creator and business bundles Meta: Core experiences across Meta apps and Meta AI will remain free"
   }
  ]
 }
