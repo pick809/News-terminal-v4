@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T16:56:07.503179+00:00",
+ "updated_at": "2027-01-01T22:30:07.026410+00:00",
  "count": 20000,
  "items": [
   {
@@ -785,6 +785,13 @@
    "link": "https://www.financialjuice.com/News/9912918/Secured-overnight-Financing-rate-420-December-30th-vs-421-Dec-29th.aspx?xy=rss",
    "pubDate": "Thu, 31 Dec 2026 13:00:14 GMT",
    "desc": ""
+  },
+  {
+   "id": "fj-rss-closed-2026-12",
+   "title": "This RSS feed has closed. Use the FinancialJuice API instead",
+   "link": "https://www.financialjuice.com/developers",
+   "pubDate": "Thu, 31 Dec 2026 12:00:00 GMT",
+   "desc": "Our headlines and economic calendar are now on the FinancialJuice API. See the plans, read the guide and get your key at https://www.financialjuice.com/developers"
   },
   {
    "id": "9912824",
@@ -139994,13 +140001,6 @@
    "link": "https://www.financialjuice.com/News/9765936/AWS-Desantis-Next-Tranium-chip-to-be-very-differentiated-AMZN.aspx?xy=rss",
    "pubDate": "Wed, 16 Sep 2026 16:35:03 GMT",
    "desc": ""
-  },
-  {
-   "id": "9765916",
-   "title": "FOMC Past Market Reactions & Deviations - FJElite",
-   "link": "https://www.financialjuice.com/News/9765916/FOMC-Past-Market-Reactions--Deviations---FJElite.aspx?xy=rss",
-   "pubDate": "Wed, 16 Sep 2026 16:26:06 GMT",
-   "desc": "Fed Rate Statement &nbsp; Fed vote in favor of policy was 9-3, with Fed&#39;s Hammack, Kashkari and Logan dissenting in favor of a 25 BPS increase. Inflation remains elevated relative to the 2% goal, in part reflecting supply shocks in certain sectors, including energy. Sentiment Fed swaps no longer fully price in a September rate hike Warsh Press Conference Warsh: inflation cannot be cured in 9 weeks. We got some encouraging inflation data, and we will be watching over the period ahead. Don&#39;t want to leave the impression we are breathlessly waiting for incoming data."
   }
  ]
 }
